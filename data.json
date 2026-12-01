@@ -1,8 +1,19 @@
 {
-  "updatedAt": "2026-11-30T07:27:31.916Z",
+  "updatedAt": "2026-12-01T08:22:39.270Z",
   "news": [
     {
       "id": "Carbon Brief-0",
+      "type": "news",
+      "region": "Global",
+      "source": "Carbon Brief",
+      "date": "30 Nov 2026",
+      "readTime": "4 min read",
+      "title": "Q&#038;A: What does right-wing victory in Spain mean for climate and energy?",
+      "summary": "After a snap election in Spain, the centre-left government of prime minister Pedro Sánchez is set to be replaced by&#8230;\nThe post Q&amp;A: What does right-wing victory in Spain mean for climate and energy? appeared fir...",
+      "url": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy"
+    },
+    {
+      "id": "Carbon Brief-1",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -13,7 +24,7 @@
       "url": "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050"
     },
     {
-      "id": "Carbon Brief-1",
+      "id": "Carbon Brief-2",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -24,7 +35,7 @@
       "url": "https://www.carbonbrief.org/media-reaction-who-is-to-blame-for-cop31-failure"
     },
     {
-      "id": "Carbon Brief-2",
+      "id": "Carbon Brief-3",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -35,62 +46,73 @@
       "url": "https://www.carbonbrief.org/cb-live-carbon-brief-journalists-discuss-key-cop31-outcomes"
     },
     {
-      "id": "Carbon Brief-3",
-      "type": "news",
-      "region": "Global",
-      "source": "Carbon Brief",
-      "date": "24 Nov 2026",
-      "readTime": "4 min read",
-      "title": "COP31: Key outcomes for food, forests, oceans and nature at the UN climate talks in Antalya",
-      "summary": "The COP31 climate talks in Antalya, Turkey, failed to agree on a “pact” that – despite making no clear reference&#8230;\nThe post COP31: Key outcomes for food, forests, oceans and nature at the UN climate talks in Antalya...",
-      "url": "https://www.carbonbrief.org/cop31-key-outcomes-for-food-forests-oceans-and-nature-at-the-un-climate-talks-in-antalya"
-    },
-    {
       "id": "The Guardian UK-0",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "29 Nov 2026",
+      "date": "30 Nov 2026",
       "readTime": "4 min read",
-      "title": "Blue Planet fund honouring David Attenborough appears to be cut by £200m",
-      "summary": "&lt;p&gt;Campaigners say drop in climate finance calls into question UK goal of protecting 30% of land and sea by 2030&lt;/p&gt;&lt;p&gt;A fund set up after &lt;a href=\"https://www.theguardian.com/tv-and-radio/2017/sep/2...",
-      "url": "https://www.theguardian.com/environment/2026/nov/29/blue-planet-fund-honouring-david-attenborough-appears-cut"
+      "title": "‘A sense of history’: Chelsea flower show to celebrate endangered Scottish forest",
+      "summary": "&lt;p&gt;Garden featuring Scots pine and Highland bothy to be relocated to rewilding centre after 2027 event&lt;/p&gt;&lt;p&gt;A pine forest will take root in west London next year when a new Chelsea flower show garden c...",
+      "url": "https://www.theguardian.com/environment/2026/nov/30/chelsea-flower-show-garden-scotland-highlands-endangered-caledonian-forest-highlands"
     },
     {
       "id": "The Guardian UK-1",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "28 Nov 2026",
+      "date": "30 Nov 2026",
       "readTime": "4 min read",
-      "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
-      "summary": "&lt;p&gt;Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain&lt;/p&gt;&lt;p&gt;Rivers overflowed across northern Peru and coastal Ecuador on Saturday, prompti...",
-      "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region"
+      "title": "El Niño drives drought in Amazon as parts of Europe brace for -15C cold snap",
+      "summary": "&lt;p&gt;Meanwhile, Australian authorities issue heatwave warning with temperatures as high as 45C forecast &lt;/p&gt;&lt;p&gt;The powerful El Niño observed in the tropical Pacific Ocean this year has been a driving forc...",
+      "url": "https://www.theguardian.com/environment/2026/nov/30/el-nino-drought-amazon-europe-brace-minus-15-cold-snap"
     },
     {
       "id": "The Guardian UK-2",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "27 Nov 2026",
+      "date": "30 Nov 2026",
       "readTime": "4 min read",
-      "title": "Labour row over Rosebank deepens as dozens of MPs warn PM not to block oilfield",
-      "summary": "&lt;p&gt;Warning of ‘lights out for Labour in Scotland’ as Burnham faces choice between warring factions over North Sea drilling project&lt;/p&gt;&lt;p&gt;Dozens of Labour MPs in favour of Rosebank are putting pressure o...",
-      "url": "https://www.theguardian.com/politics/2026/nov/27/rosebank-supporting-mps-warn-pm-blocking-the-oilfield-would-mean-lights-out-for-labour-in-scotland"
+      "title": "‘On the ocean, you can’t doubt yourself’: first Hawaiian women traditional navigators on sailing, storms and kuleana",
+      "summary": "&lt;p&gt;Four women have become the first to be granted &lt;em&gt;pwo&lt;/em&gt; in Hawaii, a sacred role that involves steering much more than a canoe&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Squalls roil...",
+      "url": "https://www.theguardian.com/environment/2026/nov/30/pacific-hawaii-polynesia-micronesia-female-traditional-navigators-women-pwo"
     },
     {
       "id": "The Guardian UK-3",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "28 Nov 2026",
+      "date": "30 Nov 2026",
       "readTime": "4 min read",
-      "title": "Stunted sprouts: heatwaves and drought take toll on festive vegetable",
-      "summary": "&lt;p&gt;The Christmas staple is smaller this year after a hot, dry summer hit the water-loving – but versatile – brassica&lt;/p&gt;&lt;p&gt;They are a key ingredient in many Christmas dinners, but brussels sprouts appea...",
-      "url": "https://www.theguardian.com/business/2026/nov/28/sprouts-smaller-than-usual-heatwaves-drought-festive-vegetable"
+      "title": "Shark photographer of the year 2026 – in pictures",
+      "summary": "&lt;p&gt;The Shark Trust has announced the winners of its shark photographer of the year 2026 competition, which celebrates the diversity and beauty of sharks, rays and chimaeras through underwater photography. Almost 40...",
+      "url": "https://www.theguardian.com/environment/gallery/2026/nov/30/shark-photographer-of-the-year-2026-in-pictures"
     },
     {
       "id": "Inside Climate News-0",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "30 Nov 2026",
+      "readTime": "4 min read",
+      "title": "Global Temperatures Surpass 2 Degrees Above Pre-Industrial Levels for First Consecutive Week on Record",
+      "summary": "Average global temperatures surged to over 2 degrees Celsius above pre-industrial levels for the first consecutive week on record in late November, according to data from the European Union’s Copernicus Climate Change Se...",
+      "url": "https://insideclimatenews.org/news/30112026/november-warmest-global-temperatures/"
+    },
+    {
+      "id": "Inside Climate News-1",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "30 Nov 2026",
+      "readTime": "4 min read",
+      "title": "Damaging Rains in Florida Cap One of the Quietest Hurricane Seasons on Record",
+      "summary": "Damaging back-to-back rain events that swamped Florida this month coincided with the end of one of the quietest hurricane seasons on record, with only one storm, Isaias, reaching hurricane strength—the fewest since 1925....",
+      "url": "https://insideclimatenews.org/news/30112026/florida-quiet-hurricane-season/"
+    },
+    {
+      "id": "Inside Climate News-2",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -101,7 +123,7 @@
       "url": "https://insideclimatenews.org/news/29112026/olive-ridley-sea-turtles-nesting-north/"
     },
     {
-      "id": "Inside Climate News-1",
+      "id": "Inside Climate News-3",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -110,28 +132,6 @@
       "title": "Some Hawaiian Birds Face Extinction as Mosquitoes Spread Avian Malaria to Higher Forests",
       "summary": "Deep in the Alaka‘i plateau, 4,000 feet high in the mountains of the remote Hawaiian island of Kaua‘i, the forest is quiet.&#160; For conservationists at the Kaua‘i Forest Bird Recovery Project, this silence is both a so...",
       "url": "https://insideclimatenews.org/news/28112026/kauai-honeycreepers-mosquito-risk/"
-    },
-    {
-      "id": "Inside Climate News-2",
-      "type": "news",
-      "region": "Global",
-      "source": "Inside Climate News",
-      "date": "28 Nov 2026",
-      "readTime": "4 min read",
-      "title": "The Climate Hero Hiding Beneath the Ocean’s Surface",
-      "summary": "From our collaborating partner “Living on Earth,” public radio&#8217;s environmental news magazine, an interview by host Steve Curwood with author David Helvarg.&#160; Kelp forests are one of the most productive ecosyste...",
-      "url": "https://insideclimatenews.org/news/28112026/kelp-forest-climate-hero/"
-    },
-    {
-      "id": "Inside Climate News-3",
-      "type": "news",
-      "region": "Global",
-      "source": "Inside Climate News",
-      "date": "27 Nov 2026",
-      "readTime": "4 min read",
-      "title": "The Scientist Who Kickstarted Pennsylvania’s Fracking Boom Thought Gas Would Be a ‘Bridge Fuel’",
-      "summary": "Almost 20 years ago, a Penn State University geoscientist named Terry Engelder published an eye-popping estimate of the volume of gas sitting beneath Pennsylvania. That calculation helped trigger the state’s fracking boo...",
-      "url": "https://insideclimatenews.org/news/27112026/marcellus-shale-geoscientist-pennsylvania-fracking-boom/"
     },
     {
       "id": "paper-0",
@@ -332,10 +332,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "29 Nov 2026",
+      "timestamp": "01 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "If we mostly or entirely eliminate fossil fuels from society, you will be formally and legally allowed to fly kick in the head anyone who tries to pull this &#34;it would&#39;ve just fixed itself anyway&#34; dogshit&#xA;...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n3hvjiig7k2t"
+      "excerpt": "Sorry is THIS what journalists have been freaking out about the past week???&#xA;&#xA;[contains quote post or other embedded content]...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n3lm2tmxsk2s"
     },
     {
       "id": "voice-Ketan Joshi-1",
@@ -344,10 +344,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "29 Nov 2026",
+      "timestamp": "30 Nov 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "As I have been saying now for *ages* now: per-query energy / emissions estimates can be used to wildly understate + greenwash AI use. &#xA;&#xA;This preprint adds to the evidence for that, finding Aus universities could ...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n3holxz72e2v"
+      "excerpt": "Shocking new work from @climateintegrityau.bsky.social @ausconservation.bsky.social out on the ABC - revealing Inpex&#39;s shocking air pollution using specialised cameras&#xA;&#xA;“I would strongly suspect that health i...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n3kumxh7w22r"
     }
   ]
 }
