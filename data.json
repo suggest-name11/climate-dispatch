@@ -1,8 +1,19 @@
 {
-  "updatedAt": "2026-12-01T08:22:39.270Z",
+  "updatedAt": "2026-12-02T08:17:17.779Z",
   "news": [
     {
       "id": "Carbon Brief-0",
+      "type": "news",
+      "region": "Global",
+      "source": "Carbon Brief",
+      "date": "01 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Climate change has made powerful El Niño ‘6.5 times more likely’",
+      "summary": "The “super El Niño” currently underway in the Pacific Ocean has been made stronger and more likely by human-caused climate&#8230;\nThe post Climate change has made powerful El Niño ‘6.5 times more likely’ appeared first o...",
+      "url": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely"
+    },
+    {
+      "id": "Carbon Brief-1",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -13,7 +24,7 @@
       "url": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy"
     },
     {
-      "id": "Carbon Brief-1",
+      "id": "Carbon Brief-2",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -24,7 +35,7 @@
       "url": "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050"
     },
     {
-      "id": "Carbon Brief-2",
+      "id": "Carbon Brief-3",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -35,18 +46,40 @@
       "url": "https://www.carbonbrief.org/media-reaction-who-is-to-blame-for-cop31-failure"
     },
     {
-      "id": "Carbon Brief-3",
+      "id": "The Guardian UK-0",
       "type": "news",
-      "region": "Global",
-      "source": "Carbon Brief",
-      "date": "24 Nov 2026",
+      "region": "UK",
+      "source": "The Guardian UK",
+      "date": "01 Dec 2026",
       "readTime": "4 min read",
-      "title": "CB Live: Carbon Brief journalists discuss key COP31 outcomes",
-      "summary": "Following the close of COP31 in Antalya, Turkey, Carbon Brief’s journalists answered a range of questions in a CB Live&#8230;\nThe post CB Live: Carbon Brief journalists discuss key COP31 outcomes appeared first on Carbon...",
-      "url": "https://www.carbonbrief.org/cb-live-carbon-brief-journalists-discuss-key-cop31-outcomes"
+      "title": "Global heating makes current El Niño six times more likely and more intense, study finds",
+      "summary": "&lt;p&gt;Techniques from emerging field of climate attribution science determine that ‘we’re changing something very intrinsic to the climate system’, says researcher&lt;/p&gt;&lt;p&gt;The climate crisis has made the cur...",
+      "url": "https://www.theguardian.com/environment/2026/dec/02/global-heating-makes-current-el-nino-six-times-more-likely-and-more-intense-study-finds"
     },
     {
-      "id": "The Guardian UK-0",
+      "id": "The Guardian UK-1",
+      "type": "news",
+      "region": "UK",
+      "source": "The Guardian UK",
+      "date": "01 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Wildfires pose high risk to a third of England’s critical infrastructure, research shows",
+      "summary": "&lt;p&gt;Exclusive: Charity calls for nature-based solutions to protect roads, railways, power stations and homes&lt;/p&gt;&lt;p&gt;A third of England’s critical infrastructure including roads, railways and power station...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/01/wildfires-high-risk-third-england-critical-infrastructure-research"
+    },
+    {
+      "id": "The Guardian UK-2",
+      "type": "news",
+      "region": "UK",
+      "source": "The Guardian UK",
+      "date": "01 Dec 2026",
+      "readTime": "4 min read",
+      "title": "‘This civilisation is going to collapse’: the philosopher rethinking the fight against climate catastrophe",
+      "summary": "&lt;p&gt;Worried that the future will be full of floods, fires, famines and wars? So is the former Extinction Rebellion activist Rupert Read. But he has some ideas for averting dystopia – even if populist politicians won...",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/01/civilisation-is-going-to-collapse-philosopher-rethinking-fight-against-climate-catastrophe"
+    },
+    {
+      "id": "The Guardian UK-3",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
@@ -57,84 +90,68 @@
       "url": "https://www.theguardian.com/environment/2026/nov/30/chelsea-flower-show-garden-scotland-highlands-endangered-caledonian-forest-highlands"
     },
     {
-      "id": "The Guardian UK-1",
-      "type": "news",
-      "region": "UK",
-      "source": "The Guardian UK",
-      "date": "30 Nov 2026",
-      "readTime": "4 min read",
-      "title": "El Niño drives drought in Amazon as parts of Europe brace for -15C cold snap",
-      "summary": "&lt;p&gt;Meanwhile, Australian authorities issue heatwave warning with temperatures as high as 45C forecast &lt;/p&gt;&lt;p&gt;The powerful El Niño observed in the tropical Pacific Ocean this year has been a driving forc...",
-      "url": "https://www.theguardian.com/environment/2026/nov/30/el-nino-drought-amazon-europe-brace-minus-15-cold-snap"
-    },
-    {
-      "id": "The Guardian UK-2",
-      "type": "news",
-      "region": "UK",
-      "source": "The Guardian UK",
-      "date": "30 Nov 2026",
-      "readTime": "4 min read",
-      "title": "‘On the ocean, you can’t doubt yourself’: first Hawaiian women traditional navigators on sailing, storms and kuleana",
-      "summary": "&lt;p&gt;Four women have become the first to be granted &lt;em&gt;pwo&lt;/em&gt; in Hawaii, a sacred role that involves steering much more than a canoe&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Squalls roil...",
-      "url": "https://www.theguardian.com/environment/2026/nov/30/pacific-hawaii-polynesia-micronesia-female-traditional-navigators-women-pwo"
-    },
-    {
-      "id": "The Guardian UK-3",
-      "type": "news",
-      "region": "UK",
-      "source": "The Guardian UK",
-      "date": "30 Nov 2026",
-      "readTime": "4 min read",
-      "title": "Shark photographer of the year 2026 – in pictures",
-      "summary": "&lt;p&gt;The Shark Trust has announced the winners of its shark photographer of the year 2026 competition, which celebrates the diversity and beauty of sharks, rays and chimaeras through underwater photography. Almost 40...",
-      "url": "https://www.theguardian.com/environment/gallery/2026/nov/30/shark-photographer-of-the-year-2026-in-pictures"
-    },
-    {
       "id": "Inside Climate News-0",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
-      "date": "30 Nov 2026",
+      "date": "01 Dec 2026",
       "readTime": "4 min read",
-      "title": "Global Temperatures Surpass 2 Degrees Above Pre-Industrial Levels for First Consecutive Week on Record",
-      "summary": "Average global temperatures surged to over 2 degrees Celsius above pre-industrial levels for the first consecutive week on record in late November, according to data from the European Union’s Copernicus Climate Change Se...",
-      "url": "https://insideclimatenews.org/news/30112026/november-warmest-global-temperatures/"
+      "title": "Permitting Bill Clears Congress Amid Deep Divisions",
+      "summary": "Congress cleared the way Tuesday for a monumental build-out of energy infrastructure, with the U.S. House passing bipartisan legislation that makes it easier for projects to obtain federal permits. President Donald Trump...",
+      "url": "https://insideclimatenews.org/news/01122026/bipartisan-permitting-bill-moves-through-congress/"
     },
     {
       "id": "Inside Climate News-1",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
-      "date": "30 Nov 2026",
+      "date": "01 Dec 2026",
       "readTime": "4 min read",
-      "title": "Damaging Rains in Florida Cap One of the Quietest Hurricane Seasons on Record",
-      "summary": "Damaging back-to-back rain events that swamped Florida this month coincided with the end of one of the quietest hurricane seasons on record, with only one storm, Isaias, reaching hurricane strength—the fewest since 1925....",
-      "url": "https://insideclimatenews.org/news/30112026/florida-quiet-hurricane-season/"
+      "title": "A Dam Outside Birmingham Could Collapse, Experts Have Said. Hundreds of People Are at Risk.",
+      "summary": "The Dam Next Door: First in a series about structural stability and safety issues at the Lake Purdy Dam in Jefferson County, Alabama. This is how the experts said the dam could fail.&#160; It’s a sunny Saturday, and boat...",
+      "url": "https://insideclimatenews.org/news/01122026/alabama-lake-purdy-dam-failure-risk/"
     },
     {
       "id": "Inside Climate News-2",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
-      "date": "29 Nov 2026",
+      "date": "01 Dec 2026",
       "readTime": "4 min read",
-      "title": "What’s Bringing Tropical Sea Turtle Nests North?",
-      "summary": "In May, on a dark stretch of beach on the Atlantic coast of Florida, Bo Huff came upon a sea turtle doing something seemingly normal. A moment later, he realized it was actually one of the odder things to happen on this ...",
-      "url": "https://insideclimatenews.org/news/29112026/olive-ridley-sea-turtles-nesting-north/"
+      "title": "EPA Won’t Tell North Carolina What It Knows About a Chemical Polluting Drinking Water in the State",
+      "summary": "GARLAND, N.C.—As the crow flies, Wendy Graczyk lives 23 miles east of a Chemours chemical plant, seemingly far enough to avoid the toxic PFAS compounds that have streamed from the site for decades. She wasn’t.&#160; Last...",
+      "url": "https://insideclimatenews.org/news/01122026/epa-north-carolina-drinking-water-pollution-forever-chemicals/"
     },
     {
       "id": "Inside Climate News-3",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
-      "date": "28 Nov 2026",
+      "date": "01 Dec 2026",
       "readTime": "4 min read",
-      "title": "Some Hawaiian Birds Face Extinction as Mosquitoes Spread Avian Malaria to Higher Forests",
-      "summary": "Deep in the Alaka‘i plateau, 4,000 feet high in the mountains of the remote Hawaiian island of Kaua‘i, the forest is quiet.&#160; For conservationists at the Kaua‘i Forest Bird Recovery Project, this silence is both a so...",
-      "url": "https://insideclimatenews.org/news/28112026/kauai-honeycreepers-mosquito-risk/"
+      "title": "A Lack of Data on Rusting Rivers Means We Don’t Know the Risk to Fish",
+      "summary": "On her very first day of fieldwork for her doctorate, biogeochemist and graduate student Taylor Evinger was already in a helicopter, flying from her team’s base camp in Kotzebue, Alaska, to sampling sites throughout the ...",
+      "url": "https://insideclimatenews.org/news/01122026/alaska-rivers-climate-threats/"
     },
     {
       "id": "paper-0",
+      "type": "paper",
+      "region": "Global",
+      "source": "Zenodo (CERN European Organization for Nuclear Research)",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2027-12-01",
+      "readTime": "Paper + Summary",
+      "title": "Supplementary material for \"Runoff projection for alpine basin using combined hydrological models: A case study of Datong River Basin on the northeast Tibetan Plateau, China\"",
+      "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
+      "url": "https://doi.org/10.5281/zenodo.21234800",
+      "aiSummary": {
+        "keyFinding": "Published in Zenodo (CERN European Organization for Nuclear Research) (2027-12-01). Open the full DOI link to inspect datasets and methodology.",
+        "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
+        "confidence": "Indexed via OpenAlex · 0 citations"
+      }
+    },
+    {
+      "id": "paper-1",
       "type": "paper",
       "region": "Global",
       "source": "University of the Sunshine Coast",
@@ -151,7 +168,7 @@
       }
     },
     {
-      "id": "paper-1",
+      "id": "paper-2",
       "type": "paper",
       "region": "Global",
       "source": "Zenodo (CERN European Organization for Nuclear Research)",
@@ -168,7 +185,7 @@
       }
     },
     {
-      "id": "paper-2",
+      "id": "paper-3",
       "type": "paper",
       "region": "Global",
       "source": "Water and Environmental Sustainability",
@@ -178,23 +195,6 @@
       "title": "Sustainability Pathways and Policy Efficacy in a Rapidly Urbanizing Megacity",
       "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
       "url": "https://doi.org/10.52293/wes.1206.1119",
-      "aiSummary": {
-        "keyFinding": "Published in Water and Environmental Sustainability (2027-09-30). Open the full DOI link to inspect datasets and methodology.",
-        "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
-        "confidence": "Indexed via OpenAlex · 0 citations"
-      }
-    },
-    {
-      "id": "paper-3",
-      "type": "paper",
-      "region": "Global",
-      "source": "Water and Environmental Sustainability",
-      "journal": "Water and Environmental Sustainability",
-      "date": "2027-09-30",
-      "readTime": "Paper + Summary",
-      "title": "Developing Resilient Water Supplies for Great Plains Native American Reservations: Rosebud Sioux Tribe (South Dakota, USA) Challenges",
-      "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
-      "url": "https://doi.org/10.52293/wes.1206.1126",
       "aiSummary": {
         "keyFinding": "Published in Water and Environmental Sustainability (2027-09-30). Open the full DOI link to inspect datasets and methodology.",
         "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
@@ -284,10 +284,10 @@
       "platform": "Substack",
       "region": "Global",
       "avatar": "EA",
-      "timestamp": "24 Nov 2026",
-      "title": "Climate scientists come out against BAAJA — and Sheldon Whitehouse",
-      "excerpt": "A new letter signed by more than 100 climate researchers argues the bipartisan permitting bill now headed to the House would be a net negative for the climate....",
-      "url": "https://heated.world/p/climate-scientists-come-out-against"
+      "timestamp": "01 Dec 2026",
+      "title": "The gas billionaire fueling BAAJA",
+      "excerpt": "John Arnold, the &#8220;king of natural gas,&#8221; has poured millions into groups championing the controversial permitting bill. His own investments could benefit from its passage....",
+      "url": "https://heated.world/p/the-gas-billionaire-fueling-baaja"
     },
     {
       "id": "voice-Emily Atkin-1",
@@ -296,10 +296,10 @@
       "platform": "Substack",
       "region": "Global",
       "avatar": "EA",
-      "timestamp": "17 Nov 2026",
-      "title": "The BAAJA media blackout",
-      "excerpt": "A bill that would rewrite some of the country&#8217;s oldest environmental laws is expected to pass the Senate this week. Cable news has been mostly silent....",
-      "url": "https://heated.world/p/the-baaja-media-blackout"
+      "timestamp": "24 Nov 2026",
+      "title": "Climate scientists come out against BAAJA — and Sheldon Whitehouse",
+      "excerpt": "A new letter signed by more than 100 climate researchers argues the bipartisan permitting bill now headed to the House would be a net negative for the climate....",
+      "url": "https://heated.world/p/climate-scientists-come-out-against"
     },
     {
       "id": "voice-Katharine Hayhoe-0",
@@ -334,8 +334,8 @@
       "avatar": "KJ",
       "timestamp": "01 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "Sorry is THIS what journalists have been freaking out about the past week???&#xA;&#xA;[contains quote post or other embedded content]...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n3lm2tmxsk2s"
+      "excerpt": "There is a fantastic section in the @earthjustice.org BYOP report on fuel cells, which will still cause carbon pollution at a massive scale. &#xA;&#xA;https://www.reuters.com/legal/litigation/bloom-energy-jumps-report-sp...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n3n32tgaas2k"
     },
     {
       "id": "voice-Ketan Joshi-1",
@@ -344,10 +344,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "30 Nov 2026",
+      "timestamp": "01 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "Shocking new work from @climateintegrityau.bsky.social @ausconservation.bsky.social out on the ABC - revealing Inpex&#39;s shocking air pollution using specialised cameras&#xA;&#xA;“I would strongly suspect that health i...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n3kumxh7w22r"
+      "excerpt": "They are going to drop the pretense of caring about climate outcomes and they&#39;re going to 100x their attacks on environmental groups&#xA;&#xA;[contains quote post or other embedded content]...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n3mzbdnapc2x"
     }
   ]
 }
