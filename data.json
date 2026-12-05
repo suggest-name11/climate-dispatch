@@ -1,8 +1,19 @@
 {
-  "updatedAt": "2026-12-04T07:12:14.651Z",
+  "updatedAt": "2026-12-05T07:02:22.344Z",
   "news": [
     {
       "id": "Carbon Brief-0",
+      "type": "news",
+      "region": "Global",
+      "source": "Carbon Brief",
+      "date": "04 Dec 2026",
+      "readTime": "4 min read",
+      "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
+      "summary": "The ongoing Hormuz crisis has triggered the “largest energy shock in history”, according to the International Energy Agency (IEA). Dr&#8230;\nThe post IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrificat...",
+      "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification"
+    },
+    {
+      "id": "Carbon Brief-1",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -13,7 +24,7 @@
       "url": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely"
     },
     {
-      "id": "Carbon Brief-1",
+      "id": "Carbon Brief-2",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -24,7 +35,7 @@
       "url": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy"
     },
     {
-      "id": "Carbon Brief-2",
+      "id": "Carbon Brief-3",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -35,62 +46,73 @@
       "url": "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050"
     },
     {
-      "id": "Carbon Brief-3",
-      "type": "news",
-      "region": "Global",
-      "source": "Carbon Brief",
-      "date": "25 Nov 2026",
-      "readTime": "4 min read",
-      "title": "Media reaction: Who is to blame for COP31 ‘failure’?",
-      "summary": "COP31 came to a dramatic close last weekend when a coalition of nations rejected the proposed “Antalya pact”, citing its&#8230;\nThe post Media reaction: Who is to blame for COP31 ‘failure’? appeared first on Carbon Brief...",
-      "url": "https://www.carbonbrief.org/media-reaction-who-is-to-blame-for-cop31-failure"
-    },
-    {
       "id": "The Guardian UK-0",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "03 Dec 2026",
+      "date": "04 Dec 2026",
       "readTime": "4 min read",
-      "title": "Thames Water reports rise in serious pollution at sewage works as heatwaves hit profits",
-      "summary": "&lt;p&gt;Utility firm, which is struggling to avoid being taken into government control, says extreme heat added to costs&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;a href=\"https://www.theguardian.com/business/nils-pratle...",
-      "url": "https://www.theguardian.com/business/2026/dec/03/thames-water-pollution-heatwaves-profits"
+      "title": "Cop31 host Turkey leads push to sink shipping carbon levy",
+      "summary": "&lt;p&gt;Decade-long plan to tax maritime emissions faces collapse at talks in London as countries perform climate U-turn under US pressure&lt;/p&gt;&lt;p&gt;Turkey is one of the countries threatening to thwart plans for...",
+      "url": "https://www.theguardian.com/environment/2026/dec/04/turkey-global-shipping-carbon-levy"
     },
     {
       "id": "The Guardian UK-1",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "03 Dec 2026",
+      "date": "04 Dec 2026",
       "readTime": "4 min read",
-      "title": "Why Norway’s retailers are picking up the tab for coastal cleanups in one of the most remote places in the world",
-      "summary": "&lt;p&gt;The job of removing tonnes of plastic waste is being paid for by plastic bag sales. But does the scheme work?&lt;/p&gt;&lt;p&gt;The crew of the PolarXplorer, an ice-class expedition vessel, are unloading cargo g...",
-      "url": "https://www.theguardian.com/environment/2026/dec/03/why-norways-retailers-are-picking-up-the-tab-for-coastal-cleanups-in-one-of-the-most-remote-places-in-the-world"
+      "title": "The climate crisis is devastating lives across the world. Help us make a difference",
+      "summary": "&lt;p&gt;The Guardian’s 2026 charity appeal is supporting people in some of the countries worst affected by extreme weather&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;a href=\"https://guardian.ctdonate.org/\"&gt;Donate to t...",
+      "url": "https://www.theguardian.com/society/2026/dec/04/climate-crisis-charity-appeal-2026"
     },
     {
       "id": "The Guardian UK-2",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "03 Dec 2026",
+      "date": "04 Dec 2026",
       "readTime": "4 min read",
-      "title": "Thousands missing since Nepal flood disaster declared dead",
-      "summary": "&lt;p&gt;Announcement by Nepali authorities brings death toll from August catastrophe to more than 5,000&lt;/p&gt;&lt;p&gt;Nepal has declared dead thousands of people who went missing during the catastrophic floods in Au...",
-      "url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead"
+      "title": "Plans for 140 datacentres in UK could see sector consume half country’s 2025 electricity use",
+      "summary": "&lt;p&gt;The UK’s datacentre pipeline is the biggest in Europe and could consume 153TWh of electricity each year, analysis finds&lt;/p&gt;&lt;p&gt;Plans to build 140 datacentres in the UK could leave the sector using mor...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals"
     },
     {
       "id": "The Guardian UK-3",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "03 Dec 2026",
+      "date": "04 Dec 2026",
       "readTime": "4 min read",
-      "title": "What is causing UK’s warmest start to winter, and is it likely to continue?",
-      "summary": "&lt;p&gt;Eight key questions answered as temperatures outstrip averages for the time of year&lt;/p&gt; &lt;a href=\"https://www.theguardian.com/uk-news/2026/dec/03/uk-warmest-start-to-winter\"&gt;Continue reading...&lt;/a&...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/03/uk-warmest-start-to-winter"
+      "title": "Week in wildlife: a waving seal, nesting owls and beautiful sharks",
+      "summary": "&lt;p&gt;This week’s best wildlife photographs from around the world&lt;/p&gt; &lt;a href=\"https://www.theguardian.com/environment/gallery/2026/dec/04/week-in-wildlife-a-waving-seal-nesting-owls-and-beautiful-sharks\"&gt;...",
+      "url": "https://www.theguardian.com/environment/gallery/2026/dec/04/week-in-wildlife-a-waving-seal-nesting-owls-and-beautiful-sharks"
     },
     {
       "id": "Inside Climate News-0",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "05 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Negotiations Over Illinois Data Center Regulations Stall",
+      "summary": "Illinois lawmakers failed to pass legislation to regulate hyperscale data centers this week after negotiations stalled during the state’s veto session. The main bill in question, dubbed the POWER Act, seeks to curb massi...",
+      "url": "https://insideclimatenews.org/news/04122026/illinois-power-act-stalls/"
+    },
+    {
+      "id": "Inside Climate News-1",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "04 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Line 5 Pipeline Permit Challenges Continue Across the Great Lakes",
+      "summary": "Groups on both sides of Lake Michigan are continuing to challenge construction projects associated with Enbridge Energy’s Line 5 oil pipeline, arguing that the projects violate several state environmental statutes. State...",
+      "url": "https://insideclimatenews.org/news/04122026/line-5-pipeline-permit-challenges/"
+    },
+    {
+      "id": "Inside Climate News-2",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -101,7 +123,7 @@
       "url": "https://insideclimatenews.org/news/03122026/congress-plastic-bills-promote-greenwashing/"
     },
     {
-      "id": "Inside Climate News-1",
+      "id": "Inside Climate News-3",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -110,28 +132,6 @@
       "title": "UN Climate Chief Says Global Talks Need a Reset",
       "summary": "As global warming accelerates and impacts intensify, calls to reform the United Nations framework for climate negotiations are growing louder. In separate statements published Thursday, Simon Stiell, executive secretary ...",
       "url": "https://insideclimatenews.org/news/03122026/un-climate-chief-cop-reform/"
-    },
-    {
-      "id": "Inside Climate News-2",
-      "type": "news",
-      "region": "Global",
-      "source": "Inside Climate News",
-      "date": "03 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Effects of the Strongest El Niño on Record Will Last Well Into 2027",
-      "summary": "The World Meteorological Organization said Thursday that the record-breaking “super” El Niño, which has already stoked temperatures and natural disasters around the world, will continue well into next year, longer than p...",
-      "url": "https://insideclimatenews.org/news/03122026/el-nino-weather-extremes/"
-    },
-    {
-      "id": "Inside Climate News-3",
-      "type": "news",
-      "region": "Global",
-      "source": "Inside Climate News",
-      "date": "03 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Could Hot Bricks Make Data Centers Cleaner?",
-      "summary": "Data centers’ ravenous appetite for electricity could create an opportunity to showcase a new kind of battery that stores energy as heat rather than electricity, according to recent research. The technology converts elec...",
-      "url": "https://insideclimatenews.org/news/03122026/inside-clean-energy-thermal-batteries-data-centers/"
     },
     {
       "id": "paper-0",
@@ -332,10 +332,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "03 Dec 2026",
+      "timestamp": "04 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "I cannot process how an environmental historian is not in direct connection with the fact enviro groups were a primary driving force behind government policies that helped build wind and solar over the past three decades...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n3sfvxgjxs2o"
+      "excerpt": "Absolutely gigantic new fossil gas data centre facility just announced for South Australia, formerly the clean power state. Bigger than the NSW Cloud Carrier project. Bigger (and more polluting) than any gas-fired power ...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n3ux2w2ujq2l"
     },
     {
       "id": "voice-Ketan Joshi-1",
@@ -344,10 +344,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "03 Dec 2026",
+      "timestamp": "04 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "Trump announces the Keystone XL pipeline will be completed under the new #BAAJA permitting reform: &#xA;&#xA;https://www.youtube.com/watch?v=SFtna3i0axw...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n3sdurljoc2n"
+      "excerpt": "Fantastic piece here&#xA;&#xA;[contains quote post or other embedded content]...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n3uuqsaenk22"
     }
   ]
 }
