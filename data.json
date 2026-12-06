@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T07:02:22.344Z",
+  "updatedAt": "2026-12-06T07:02:19.030Z",
   "news": [
     {
       "id": "Carbon Brief-0",
@@ -50,14 +50,36 @@
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "04 Dec 2026",
+      "date": "05 Dec 2026",
       "readTime": "4 min read",
-      "title": "Cop31 host Turkey leads push to sink shipping carbon levy",
-      "summary": "&lt;p&gt;Decade-long plan to tax maritime emissions faces collapse at talks in London as countries perform climate U-turn under US pressure&lt;/p&gt;&lt;p&gt;Turkey is one of the countries threatening to thwart plans for...",
-      "url": "https://www.theguardian.com/environment/2026/dec/04/turkey-global-shipping-carbon-levy"
+      "title": "Fire chiefs in England call for funding to tackle floods amid big rise in callouts",
+      "summary": "&lt;p&gt;Crews attending nearly 20% more floods than a decade ago, data shows, but water rescues are not a statutory duty&lt;/p&gt;&lt;p&gt;Firefighters in England are attending nearly 20% more floods than a decade ago, ...",
+      "url": "https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding"
     },
     {
       "id": "The Guardian UK-1",
+      "type": "news",
+      "region": "UK",
+      "source": "The Guardian UK",
+      "date": "05 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
+      "summary": "&lt;p&gt;Exclusive: Dorset council tells ministers Unesco heritage site at risk amid storms and threat of retaliatory strike  &lt;/p&gt;&lt;p&gt;A fully laden Russia-linked oil tanker seized by Royal Marines is a threat ...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset"
+    },
+    {
+      "id": "The Guardian UK-2",
+      "type": "news",
+      "region": "UK",
+      "source": "The Guardian UK",
+      "date": "04 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Burnham delays water industry bill after demanding route to public ownership",
+      "summary": "&lt;p&gt;Exclusive: PM demands more radical version of legislation that will reshape regulation in England and Wales and make it easier to take control of failing firms &lt;/p&gt;&lt;p&gt;Ministers have delayed a long-aw...",
+      "url": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership"
+    },
+    {
+      "id": "The Guardian UK-3",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
@@ -68,29 +90,29 @@
       "url": "https://www.theguardian.com/society/2026/dec/04/climate-crisis-charity-appeal-2026"
     },
     {
-      "id": "The Guardian UK-2",
-      "type": "news",
-      "region": "UK",
-      "source": "The Guardian UK",
-      "date": "04 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Plans for 140 datacentres in UK could see sector consume half country’s 2025 electricity use",
-      "summary": "&lt;p&gt;The UK’s datacentre pipeline is the biggest in Europe and could consume 153TWh of electricity each year, analysis finds&lt;/p&gt;&lt;p&gt;Plans to build 140 datacentres in the UK could leave the sector using mor...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals"
-    },
-    {
-      "id": "The Guardian UK-3",
-      "type": "news",
-      "region": "UK",
-      "source": "The Guardian UK",
-      "date": "04 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Week in wildlife: a waving seal, nesting owls and beautiful sharks",
-      "summary": "&lt;p&gt;This week’s best wildlife photographs from around the world&lt;/p&gt; &lt;a href=\"https://www.theguardian.com/environment/gallery/2026/dec/04/week-in-wildlife-a-waving-seal-nesting-owls-and-beautiful-sharks\"&gt;...",
-      "url": "https://www.theguardian.com/environment/gallery/2026/dec/04/week-in-wildlife-a-waving-seal-nesting-owls-and-beautiful-sharks"
-    },
-    {
       "id": "Inside Climate News-0",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "05 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Federal Agency Pauses Controversial Dam Project on the Edge of Zion National Park",
+      "summary": "ZION NATIONAL PARK, Utah—On the east fork of the Virgin River, just outside this renowned national park, two water conservancy districts have long advocated for the construction of a dam and reservoir that would divert w...",
+      "url": "https://insideclimatenews.org/news/05122026/utah-cove-reservoir-dam-project-paused/"
+    },
+    {
+      "id": "Inside Climate News-1",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "05 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Humans Once Rallied to Save Ospreys From DDT—but Fresh Challenges Loom",
+      "summary": "From our collaborating partner “Living on Earth,” public radio’s environmental news magazine, an interview by Jenni Doering with author David Gessner.&#160; Humans have created many messes on this planet, but there are b...",
+      "url": "https://insideclimatenews.org/news/05122026/osprey-population-challenges/"
+    },
+    {
+      "id": "Inside Climate News-2",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -101,7 +123,7 @@
       "url": "https://insideclimatenews.org/news/04122026/illinois-power-act-stalls/"
     },
     {
-      "id": "Inside Climate News-1",
+      "id": "Inside Climate News-3",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -110,28 +132,6 @@
       "title": "Line 5 Pipeline Permit Challenges Continue Across the Great Lakes",
       "summary": "Groups on both sides of Lake Michigan are continuing to challenge construction projects associated with Enbridge Energy’s Line 5 oil pipeline, arguing that the projects violate several state environmental statutes. State...",
       "url": "https://insideclimatenews.org/news/04122026/line-5-pipeline-permit-challenges/"
-    },
-    {
-      "id": "Inside Climate News-2",
-      "type": "news",
-      "region": "Global",
-      "source": "Inside Climate News",
-      "date": "03 Dec 2026",
-      "readTime": "4 min read",
-      "title": "New Bills Could Entrench ‘False Solutions’ to Plastic Pollution",
-      "summary": "Congress may soon consider legislation that would lock in unsustainable rates of plastic production by promoting false claims about recycling, environmental advocates warn. Legislators could act on two “terrible anti-env...",
-      "url": "https://insideclimatenews.org/news/03122026/congress-plastic-bills-promote-greenwashing/"
-    },
-    {
-      "id": "Inside Climate News-3",
-      "type": "news",
-      "region": "Global",
-      "source": "Inside Climate News",
-      "date": "03 Dec 2026",
-      "readTime": "4 min read",
-      "title": "UN Climate Chief Says Global Talks Need a Reset",
-      "summary": "As global warming accelerates and impacts intensify, calls to reform the United Nations framework for climate negotiations are growing louder. In separate statements published Thursday, Simon Stiell, executive secretary ...",
-      "url": "https://insideclimatenews.org/news/03122026/un-climate-chief-cop-reform/"
     },
     {
       "id": "paper-0",
@@ -332,10 +332,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "04 Dec 2026",
+      "timestamp": "05 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "Absolutely gigantic new fossil gas data centre facility just announced for South Australia, formerly the clean power state. Bigger than the NSW Cloud Carrier project. Bigger (and more polluting) than any gas-fired power ...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n3ux2w2ujq2l"
+      "excerpt": "read out version w/ classical music accompaniment&#xA;&#xA;[contains quote post or other embedded content]...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n3xh6cxmfk2q"
     },
     {
       "id": "voice-Ketan Joshi-1",
@@ -344,10 +344,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "04 Dec 2026",
+      "timestamp": "05 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "Fantastic piece here&#xA;&#xA;[contains quote post or other embedded content]...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n3uuqsaenk22"
+      "excerpt": "Seriously sad to see @skepticalscience.bsky.social promoting the extremely incorrect claim (and centre-right climate lukewarmist meme) that climate / enviro groups are somehow opposed to or unsupportive of clean power gr...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n3x4qmdlcs26"
     }
   ]
 }
