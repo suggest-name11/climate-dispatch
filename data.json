@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T07:02:19.030Z",
+  "updatedAt": "2026-12-07T07:30:12.148Z",
   "news": [
     {
       "id": "Carbon Brief-0",
@@ -52,45 +52,56 @@
       "source": "The Guardian UK",
       "date": "05 Dec 2026",
       "readTime": "4 min read",
-      "title": "Fire chiefs in England call for funding to tackle floods amid big rise in callouts",
-      "summary": "&lt;p&gt;Crews attending nearly 20% more floods than a decade ago, data shows, but water rescues are not a statutory duty&lt;/p&gt;&lt;p&gt;Firefighters in England are attending nearly 20% more floods than a decade ago, ...",
-      "url": "https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding"
+      "title": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
+      "summary": "&lt;p&gt;Exclusive: Under proposed changes to SFI initiative, only farmers with ‘ambitious, joined-up plans’ would get payments&lt;/p&gt;&lt;p&gt;Payments to farmers in England for restoring nature could be cut under pla...",
+      "url": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding"
     },
     {
       "id": "The Guardian UK-1",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "05 Dec 2026",
+      "date": "06 Dec 2026",
       "readTime": "4 min read",
-      "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
-      "summary": "&lt;p&gt;Exclusive: Dorset council tells ministers Unesco heritage site at risk amid storms and threat of retaliatory strike  &lt;/p&gt;&lt;p&gt;A fully laden Russia-linked oil tanker seized by Royal Marines is a threat ...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset"
+      "title": "‘Dying a silent death’: the lotus flowers are back in Kashmir’s Wular Lake – so why are other species struggling?",
+      "summary": "&lt;p&gt;The return of the plants appeared to herald the success of a programme to restore the lake. But beneath the blooms, a different story is unfolding&lt;/p&gt;&lt;p&gt;On summer mornings in Indian-administered Kash...",
+      "url": "https://www.theguardian.com/environment/2026/dec/06/wular-lake-kashmir-ecological-collapse-lotus-flowers-oxygen-starved-aoe"
     },
     {
       "id": "The Guardian UK-2",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "04 Dec 2026",
+      "date": "06 Dec 2026",
       "readTime": "4 min read",
-      "title": "Burnham delays water industry bill after demanding route to public ownership",
-      "summary": "&lt;p&gt;Exclusive: PM demands more radical version of legislation that will reshape regulation in England and Wales and make it easier to take control of failing firms &lt;/p&gt;&lt;p&gt;Ministers have delayed a long-aw...",
-      "url": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership"
+      "title": "Bringing London’s rivers back: the drive to ‘daylight’ a city’s buried waterways",
+      "summary": "&lt;p&gt;About 240 miles of largely forgotten watercourses have been identified under the UK capital. A growing movement aims to reclaim them&lt;/p&gt;&lt;p&gt;You can’t see most of London’s lost rivers, but – if you kno...",
+      "url": "https://www.theguardian.com/environment/2026/dec/06/london-buried-rivers-should-we-dig-them-up-daylight"
     },
     {
       "id": "The Guardian UK-3",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "04 Dec 2026",
+      "date": "05 Dec 2026",
       "readTime": "4 min read",
-      "title": "The climate crisis is devastating lives across the world. Help us make a difference",
-      "summary": "&lt;p&gt;The Guardian’s 2026 charity appeal is supporting people in some of the countries worst affected by extreme weather&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;a href=\"https://guardian.ctdonate.org/\"&gt;Donate to t...",
-      "url": "https://www.theguardian.com/society/2026/dec/04/climate-crisis-charity-appeal-2026"
+      "title": "Fire chiefs in England call for funding to tackle floods amid big rise in callouts",
+      "summary": "&lt;p&gt;Crews attending nearly 20% more floods than a decade ago, data shows, but water rescues are not a statutory duty&lt;/p&gt;&lt;p&gt;Firefighters in England are attending nearly 20% more floods than a decade ago, ...",
+      "url": "https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding"
     },
     {
       "id": "Inside Climate News-0",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "06 Dec 2026",
+      "readTime": "4 min read",
+      "title": "The Toxic Toll of Burning Plastic Waste",
+      "summary": "This story was supported by the Pulitzer Center. Lisa Thompson was studying the hazards of cooking on open wood fires in Guatemala’s highlands about a decade ago when a chance sighting led her to the epicenter of a globa...",
+      "url": "https://insideclimatenews.org/news/06122026/plastic-waste-burning-pollution/"
+    },
+    {
+      "id": "Inside Climate News-1",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -101,7 +112,7 @@
       "url": "https://insideclimatenews.org/news/05122026/utah-cove-reservoir-dam-project-paused/"
     },
     {
-      "id": "Inside Climate News-1",
+      "id": "Inside Climate News-2",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -112,7 +123,7 @@
       "url": "https://insideclimatenews.org/news/05122026/osprey-population-challenges/"
     },
     {
-      "id": "Inside Climate News-2",
+      "id": "Inside Climate News-3",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -121,85 +132,6 @@
       "title": "Negotiations Over Illinois Data Center Regulations Stall",
       "summary": "Illinois lawmakers failed to pass legislation to regulate hyperscale data centers this week after negotiations stalled during the state’s veto session. The main bill in question, dubbed the POWER Act, seeks to curb massi...",
       "url": "https://insideclimatenews.org/news/04122026/illinois-power-act-stalls/"
-    },
-    {
-      "id": "Inside Climate News-3",
-      "type": "news",
-      "region": "Global",
-      "source": "Inside Climate News",
-      "date": "04 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Line 5 Pipeline Permit Challenges Continue Across the Great Lakes",
-      "summary": "Groups on both sides of Lake Michigan are continuing to challenge construction projects associated with Enbridge Energy’s Line 5 oil pipeline, arguing that the projects violate several state environmental statutes. State...",
-      "url": "https://insideclimatenews.org/news/04122026/line-5-pipeline-permit-challenges/"
-    },
-    {
-      "id": "paper-0",
-      "type": "paper",
-      "region": "Global",
-      "source": "Zenodo (CERN European Organization for Nuclear Research)",
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "date": "2027-12-01",
-      "readTime": "Paper + Summary",
-      "title": "Supplementary material for \"Runoff projection for alpine basin using combined hydrological models: A case study of Datong River Basin on the northeast Tibetan Plateau, China\"",
-      "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
-      "url": "https://doi.org/10.5281/zenodo.21234800",
-      "aiSummary": {
-        "keyFinding": "Published in Zenodo (CERN European Organization for Nuclear Research) (2027-12-01). Open the full DOI link to inspect datasets and methodology.",
-        "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
-        "confidence": "Indexed via OpenAlex · 0 citations"
-      }
-    },
-    {
-      "id": "paper-1",
-      "type": "paper",
-      "region": "Global",
-      "source": "University of the Sunshine Coast",
-      "journal": "University of the Sunshine Coast",
-      "date": "2027-11-23",
-      "readTime": "Paper + Summary",
-      "title": "New Methodologies in Measuring Carbon Flux and Wetland Resilience to Climate Change – Implications for Blue Carbon Sequestration in Restoring Wetlands and the Impact of Sea Level Rise",
-      "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
-      "url": "https://doi.org/10.25907/01142",
-      "aiSummary": {
-        "keyFinding": "Published in University of the Sunshine Coast (2027-11-23). Open the full DOI link to inspect datasets and methodology.",
-        "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
-        "confidence": "Indexed via OpenAlex · 0 citations"
-      }
-    },
-    {
-      "id": "paper-2",
-      "type": "paper",
-      "region": "Global",
-      "source": "Zenodo (CERN European Organization for Nuclear Research)",
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "date": "2027-11-03",
-      "readTime": "Paper + Summary",
-      "title": "WGBS dataset for wild-type and gsnor1-3 Arabidopsis thaliana grown under future climate scenarios across generations G1, G3, and G5",
-      "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
-      "url": "https://doi.org/10.5281/zenodo.23912794",
-      "aiSummary": {
-        "keyFinding": "Published in Zenodo (CERN European Organization for Nuclear Research) (2027-11-03). Open the full DOI link to inspect datasets and methodology.",
-        "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
-        "confidence": "Indexed via OpenAlex · 0 citations"
-      }
-    },
-    {
-      "id": "paper-3",
-      "type": "paper",
-      "region": "Global",
-      "source": "Water and Environmental Sustainability",
-      "journal": "Water and Environmental Sustainability",
-      "date": "2027-09-30",
-      "readTime": "Paper + Summary",
-      "title": "Sustainability Pathways and Policy Efficacy in a Rapidly Urbanizing Megacity",
-      "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
-      "url": "https://doi.org/10.52293/wes.1206.1119",
-      "aiSummary": {
-        "keyFinding": "Published in Water and Environmental Sustainability (2027-09-30). Open the full DOI link to inspect datasets and methodology.",
-        "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
-        "confidence": "Indexed via OpenAlex · 0 citations"
-      }
     }
   ],
   "events": [
@@ -332,10 +264,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "05 Dec 2026",
+      "timestamp": "07 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "read out version w/ classical music accompaniment&#xA;&#xA;[contains quote post or other embedded content]...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n3xh6cxmfk2q"
+      "excerpt": "Aussie gas for Aussies&#xA;&#xA;[contains quote post or other embedded content]...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n42miokjyc2c"
     },
     {
       "id": "voice-Ketan Joshi-1",
@@ -344,10 +276,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "05 Dec 2026",
+      "timestamp": "06 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "Seriously sad to see @skepticalscience.bsky.social promoting the extremely incorrect claim (and centre-right climate lukewarmist meme) that climate / enviro groups are somehow opposed to or unsupportive of clean power gr...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n3x4qmdlcs26"
+      "excerpt": "Head of EQT says #BAAJA is going to unlock new fossil fuels:&#xA;&#xA;&#34;Rice said permitting reform would help to underpin a 20 to 40 per cent rise in demand for natural gas over the coming decade, driven by the rollo...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n3ziwyzbjk2j"
     }
   ]
 }
