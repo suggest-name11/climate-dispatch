@@ -1,8 +1,30 @@
 {
-  "updatedAt": "2026-12-07T07:30:12.148Z",
+  "updatedAt": "2026-12-08T07:11:19.627Z",
   "news": [
     {
       "id": "Carbon Brief-0",
+      "type": "news",
+      "region": "Global",
+      "source": "Carbon Brief",
+      "date": "07 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 2100",
+      "summary": "More than one-third of “currently safe” land on atolls – low-lying, tropical islands ringed by coral reefs – could be&#8230;\nThe post Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 21...",
+      "url": "https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100"
+    },
+    {
+      "id": "Carbon Brief-1",
+      "type": "news",
+      "region": "Global",
+      "source": "Carbon Brief",
+      "date": "07 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Q&#038;A: How the IPCC narrowly avoided a financial &#8216;precipice&#8217; – and what happens next",
+      "summary": "The Intergovernmental Panel on Climate Change (IPCC) has agreed on a partial budget for 2027, in what chair Prof Jim&#8230;\nThe post Q&amp;A: How the IPCC narrowly avoided a financial &#8216;precipice&#8217; – and what h...",
+      "url": "https://www.carbonbrief.org/qa-how-the-ipcc-narrowly-avoided-a-financial-precipice-and-what-happens-next"
+    },
+    {
+      "id": "Carbon Brief-2",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -13,7 +35,7 @@
       "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification"
     },
     {
-      "id": "Carbon Brief-1",
+      "id": "Carbon Brief-3",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -24,48 +46,26 @@
       "url": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely"
     },
     {
-      "id": "Carbon Brief-2",
-      "type": "news",
-      "region": "Global",
-      "source": "Carbon Brief",
-      "date": "30 Nov 2026",
-      "readTime": "4 min read",
-      "title": "Q&#038;A: What does right-wing victory in Spain mean for climate and energy?",
-      "summary": "After a snap election in Spain, the centre-left government of prime minister Pedro Sánchez is set to be replaced by&#8230;\nThe post Q&amp;A: What does right-wing victory in Spain mean for climate and energy? appeared fir...",
-      "url": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy"
-    },
-    {
-      "id": "Carbon Brief-3",
-      "type": "news",
-      "region": "Global",
-      "source": "Carbon Brief",
-      "date": "27 Nov 2026",
-      "readTime": "4 min read",
-      "title": "‘Sinking’ African megacities will expose seven million people to flooding by 2050",
-      "summary": "Sinking land and rising seas could expose more than seven million people living in Africa’s coastal “megacities” to flooding by&#8230;\nThe post ‘Sinking’ African megacities will expose seven million people to flooding by...",
-      "url": "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050"
-    },
-    {
       "id": "The Guardian UK-0",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "05 Dec 2026",
+      "date": "07 Dec 2026",
       "readTime": "4 min read",
-      "title": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
-      "summary": "&lt;p&gt;Exclusive: Under proposed changes to SFI initiative, only farmers with ‘ambitious, joined-up plans’ would get payments&lt;/p&gt;&lt;p&gt;Payments to farmers in England for restoring nature could be cut under pla...",
-      "url": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding"
+      "title": "Salmon-farming firms in Scotland accused of using legal ‘bullyboy tactics’",
+      "summary": "&lt;p&gt;Attempts by Mowi and Bakkafrost to ban two activists from their sites criticised as new low from ‘a shameless industry’&lt;/p&gt;&lt;p&gt;Fish-farming multinationals in Scotland have been accused of using “bully...",
+      "url": "https://www.theguardian.com/environment/2026/dec/07/salmon-fish-farming-multinationals-scotland-accused-using-legal-bullyboy-tactics"
     },
     {
       "id": "The Guardian UK-1",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "06 Dec 2026",
+      "date": "07 Dec 2026",
       "readTime": "4 min read",
-      "title": "‘Dying a silent death’: the lotus flowers are back in Kashmir’s Wular Lake – so why are other species struggling?",
-      "summary": "&lt;p&gt;The return of the plants appeared to herald the success of a programme to restore the lake. But beneath the blooms, a different story is unfolding&lt;/p&gt;&lt;p&gt;On summer mornings in Indian-administered Kash...",
-      "url": "https://www.theguardian.com/environment/2026/dec/06/wular-lake-kashmir-ecological-collapse-lotus-flowers-oxygen-starved-aoe"
+      "title": "Could wild beavers be reintroduced to a post-industrial landscape in Wigan?",
+      "summary": "&lt;p&gt;Council and conservation bodies say their proposal for former site of Bickershaw colliery would help tackle flooding and encourage biodiversity&lt;/p&gt;&lt;p&gt;The small group huddled against the rain in water...",
+      "url": "https://www.theguardian.com/environment/2026/dec/07/could-wild-beavers-be-reintroduced-to-a-post-industrial-landscape-in-wigan"
     },
     {
       "id": "The Guardian UK-2",
@@ -74,23 +74,56 @@
       "source": "The Guardian UK",
       "date": "06 Dec 2026",
       "readTime": "4 min read",
-      "title": "Bringing London’s rivers back: the drive to ‘daylight’ a city’s buried waterways",
-      "summary": "&lt;p&gt;About 240 miles of largely forgotten watercourses have been identified under the UK capital. A growing movement aims to reclaim them&lt;/p&gt;&lt;p&gt;You can’t see most of London’s lost rivers, but – if you kno...",
-      "url": "https://www.theguardian.com/environment/2026/dec/06/london-buried-rivers-should-we-dig-them-up-daylight"
+      "title": "‘Untapped potential’: How households can use natural solutions to plug the flood adaptation gap",
+      "summary": "&lt;p&gt;Flood threat is rising in the UK but campaigners say risk awareness lags behind and management is fragmented&lt;/p&gt;&lt;p&gt;Nature-based flood mitigation schemes range from restoring wetlands to reconnecting ...",
+      "url": "https://www.theguardian.com/environment/2026/dec/06/how-households-can-use-natural-solutions-flood-adaptation-gap"
     },
     {
       "id": "The Guardian UK-3",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "05 Dec 2026",
+      "date": "07 Dec 2026",
       "readTime": "4 min read",
-      "title": "Fire chiefs in England call for funding to tackle floods amid big rise in callouts",
-      "summary": "&lt;p&gt;Crews attending nearly 20% more floods than a decade ago, data shows, but water rescues are not a statutory duty&lt;/p&gt;&lt;p&gt;Firefighters in England are attending nearly 20% more floods than a decade ago, ...",
-      "url": "https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding"
+      "title": "Norway’s towering ‘queen of the forest’ comes to London for Christmas",
+      "summary": "&lt;p&gt;Every year Oslo fells a giant spruce for Trafalgar Square. But as bark beetles spread through Europe’s warming forests, how long can the tradition survive?&lt;/p&gt;&lt;p&gt;A few steps into Oslomarka forest, fr...",
+      "url": "https://www.theguardian.com/environment/2026/dec/07/trafalgar-square-london-christmas-tree-norway-queen-of-forest-in-pictures-aoe"
     },
     {
       "id": "Inside Climate News-0",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "08 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Existentially Threatened by a Data Center, This Colorful Fish Moves One Step Closer to Federal Protection",
+      "summary": "BESSEMER, Ala.—The U.S. Fish and Wildlife Service plans to move forward on a petition seeking protections under the Endangered Species Act for the Birmingham darter, a newly discovered species of fish found only in a few...",
+      "url": "https://insideclimatenews.org/news/07122026/birmingham-darter-closer-to-endangered-species-status/"
+    },
+    {
+      "id": "Inside Climate News-1",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "07 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Abandoned",
+      "summary": "Welcome to Inside Climate, a podcast from the staff of Inside Climate News. The American oil industry traces its roots to western Pennsylvania. It brought a specific kind of development to the region but also left behind...",
+      "url": "https://insideclimatenews.org/news/07122026/inside-climate-podcast-pennsylvania-abandoned-wells/"
+    },
+    {
+      "id": "Inside Climate News-2",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "07 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Exotic Animal Cafes Are Leapfrogging From Asia to the US—and Causing Problems",
+      "summary": "In South America, capybaras—the world’s largest rodents—roam freely in herds across tropical wetlands, grazing on grass or taking a dip in lakes and ponds to escape the heat.&#160; In St. Augustine, Florida, the animals ...",
+      "url": "https://insideclimatenews.org/news/07122026/exotic-animal-cafes-in-america/"
+    },
+    {
+      "id": "Inside Climate News-3",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -101,37 +134,72 @@
       "url": "https://insideclimatenews.org/news/06122026/plastic-waste-burning-pollution/"
     },
     {
-      "id": "Inside Climate News-1",
-      "type": "news",
+      "id": "paper-0",
+      "type": "paper",
       "region": "Global",
-      "source": "Inside Climate News",
-      "date": "05 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Federal Agency Pauses Controversial Dam Project on the Edge of Zion National Park",
-      "summary": "ZION NATIONAL PARK, Utah—On the east fork of the Virgin River, just outside this renowned national park, two water conservancy districts have long advocated for the construction of a dam and reservoir that would divert w...",
-      "url": "https://insideclimatenews.org/news/05122026/utah-cove-reservoir-dam-project-paused/"
+      "source": "Zenodo (CERN European Organization for Nuclear Research)",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2027-12-01",
+      "readTime": "Paper + Summary",
+      "title": "Supplementary material for \"Runoff projection for alpine basin using combined hydrological models: A case study of Datong River Basin on the northeast Tibetan Plateau, China\"",
+      "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
+      "url": "https://doi.org/10.5281/zenodo.21234800",
+      "aiSummary": {
+        "keyFinding": "Published in Zenodo (CERN European Organization for Nuclear Research) (2027-12-01). Open the full DOI link to inspect datasets and methodology.",
+        "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
+        "confidence": "Indexed via OpenAlex · 0 citations"
+      }
     },
     {
-      "id": "Inside Climate News-2",
-      "type": "news",
+      "id": "paper-1",
+      "type": "paper",
       "region": "Global",
-      "source": "Inside Climate News",
-      "date": "05 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Humans Once Rallied to Save Ospreys From DDT—but Fresh Challenges Loom",
-      "summary": "From our collaborating partner “Living on Earth,” public radio’s environmental news magazine, an interview by Jenni Doering with author David Gessner.&#160; Humans have created many messes on this planet, but there are b...",
-      "url": "https://insideclimatenews.org/news/05122026/osprey-population-challenges/"
+      "source": "University of the Sunshine Coast",
+      "journal": "University of the Sunshine Coast",
+      "date": "2027-11-23",
+      "readTime": "Paper + Summary",
+      "title": "New Methodologies in Measuring Carbon Flux and Wetland Resilience to Climate Change – Implications for Blue Carbon Sequestration in Restoring Wetlands and the Impact of Sea Level Rise",
+      "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
+      "url": "https://doi.org/10.25907/01142",
+      "aiSummary": {
+        "keyFinding": "Published in University of the Sunshine Coast (2027-11-23). Open the full DOI link to inspect datasets and methodology.",
+        "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
+        "confidence": "Indexed via OpenAlex · 0 citations"
+      }
     },
     {
-      "id": "Inside Climate News-3",
-      "type": "news",
+      "id": "paper-2",
+      "type": "paper",
       "region": "Global",
-      "source": "Inside Climate News",
-      "date": "05 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Negotiations Over Illinois Data Center Regulations Stall",
-      "summary": "Illinois lawmakers failed to pass legislation to regulate hyperscale data centers this week after negotiations stalled during the state’s veto session. The main bill in question, dubbed the POWER Act, seeks to curb massi...",
-      "url": "https://insideclimatenews.org/news/04122026/illinois-power-act-stalls/"
+      "source": "Zenodo (CERN European Organization for Nuclear Research)",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2027-11-03",
+      "readTime": "Paper + Summary",
+      "title": "WGBS dataset for wild-type and gsnor1-3 Arabidopsis thaliana grown under future climate scenarios across generations G1, G3, and G5",
+      "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
+      "url": "https://doi.org/10.5281/zenodo.23912794",
+      "aiSummary": {
+        "keyFinding": "Published in Zenodo (CERN European Organization for Nuclear Research) (2027-11-03). Open the full DOI link to inspect datasets and methodology.",
+        "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
+        "confidence": "Indexed via OpenAlex · 0 citations"
+      }
+    },
+    {
+      "id": "paper-3",
+      "type": "paper",
+      "region": "Global",
+      "source": "Water and Environmental Sustainability",
+      "journal": "Water and Environmental Sustainability",
+      "date": "2027-09-30",
+      "readTime": "Paper + Summary",
+      "title": "Sustainability Pathways and Policy Efficacy in a Rapidly Urbanizing Megacity",
+      "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
+      "url": "https://doi.org/10.52293/wes.1206.1119",
+      "aiSummary": {
+        "keyFinding": "Published in Water and Environmental Sustainability (2027-09-30). Open the full DOI link to inspect datasets and methodology.",
+        "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
+        "confidence": "Indexed via OpenAlex · 0 citations"
+      }
     }
   ],
   "events": [
@@ -266,8 +334,8 @@
       "avatar": "KJ",
       "timestamp": "07 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "Aussie gas for Aussies&#xA;&#xA;[contains quote post or other embedded content]...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n42miokjyc2c"
+      "excerpt": "I was sort of blown away to see Australia&#39;s biggest ever gas-fired power station just proposed without any fanfare (and barely any media coverage). &#xA;&#xA;It&#39;s for a data centre, and it would do shocking thing...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n44j7eq62c2m"
     },
     {
       "id": "voice-Ketan Joshi-1",
@@ -276,10 +344,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "06 Dec 2026",
+      "timestamp": "07 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "Head of EQT says #BAAJA is going to unlock new fossil fuels:&#xA;&#xA;&#34;Rice said permitting reform would help to underpin a 20 to 40 per cent rise in demand for natural gas over the coming decade, driven by the rollo...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n3ziwyzbjk2j"
+      "excerpt": "HEY!! New blog post!! &#xA;&#xA;I did an analysis of Amazon&#39;s new climate target and found something wild: THEY PROBABLY &#34;ACHIEVED&#34; IT FOUR YEARS AGO&#xA;&#xA;Why set a target they&#39;re already in front of?...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n43ipzxbrc2u"
     }
   ]
 }
