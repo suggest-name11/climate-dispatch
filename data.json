@@ -1,8 +1,19 @@
 {
-  "updatedAt": "2026-12-08T07:11:19.627Z",
+  "updatedAt": "2026-12-09T07:40:49.109Z",
   "news": [
     {
       "id": "Carbon Brief-0",
+      "type": "news",
+      "region": "Global",
+      "source": "Carbon Brief",
+      "date": "08 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Explainer: How climate change is affecting the Earth’s ‘carbon sinks’",
+      "summary": "Every year, billions of tonnes of carbon move between the land, atmosphere and ocean in a set of processes called&#8230;\nThe post Explainer: How climate change is affecting the Earth’s ‘carbon sinks’ appeared first on Ca...",
+      "url": "https://interactive.carbonbrief.org/carbon-sinks-explainer/index.html"
+    },
+    {
+      "id": "Carbon Brief-1",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -13,7 +24,7 @@
       "url": "https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100"
     },
     {
-      "id": "Carbon Brief-1",
+      "id": "Carbon Brief-2",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -24,7 +35,7 @@
       "url": "https://www.carbonbrief.org/qa-how-the-ipcc-narrowly-avoided-a-financial-precipice-and-what-happens-next"
     },
     {
-      "id": "Carbon Brief-2",
+      "id": "Carbon Brief-3",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -35,26 +46,15 @@
       "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification"
     },
     {
-      "id": "Carbon Brief-3",
-      "type": "news",
-      "region": "Global",
-      "source": "Carbon Brief",
-      "date": "01 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Climate change has made powerful El Niño ‘6.5 times more likely’",
-      "summary": "The “super El Niño” currently underway in the Pacific Ocean has been made stronger and more likely by human-caused climate&#8230;\nThe post Climate change has made powerful El Niño ‘6.5 times more likely’ appeared first o...",
-      "url": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely"
-    },
-    {
       "id": "The Guardian UK-0",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "07 Dec 2026",
+      "date": "08 Dec 2026",
       "readTime": "4 min read",
-      "title": "Salmon-farming firms in Scotland accused of using legal ‘bullyboy tactics’",
-      "summary": "&lt;p&gt;Attempts by Mowi and Bakkafrost to ban two activists from their sites criticised as new low from ‘a shameless industry’&lt;/p&gt;&lt;p&gt;Fish-farming multinationals in Scotland have been accused of using “bully...",
-      "url": "https://www.theguardian.com/environment/2026/dec/07/salmon-fish-farming-multinationals-scotland-accused-using-legal-bullyboy-tactics"
+      "title": "Government failing to protect homes in England from chronic flooding, green groups say",
+      "summary": "&lt;p&gt;New climate-resilience plan criticised as one in four properties projected to be vulnerable to flooding or coastal erosion by 2050&lt;/p&gt;&lt;p&gt;The government is failing to protect households from chronic f...",
+      "url": "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups"
     },
     {
       "id": "The Guardian UK-1",
@@ -63,75 +63,75 @@
       "source": "The Guardian UK",
       "date": "07 Dec 2026",
       "readTime": "4 min read",
-      "title": "Could wild beavers be reintroduced to a post-industrial landscape in Wigan?",
-      "summary": "&lt;p&gt;Council and conservation bodies say their proposal for former site of Bickershaw colliery would help tackle flooding and encourage biodiversity&lt;/p&gt;&lt;p&gt;The small group huddled against the rain in water...",
-      "url": "https://www.theguardian.com/environment/2026/dec/07/could-wild-beavers-be-reintroduced-to-a-post-industrial-landscape-in-wigan"
+      "title": "How Guy Fieri the wolf could revolutionize our understanding of animal elders",
+      "summary": "&lt;p&gt;Most wolves’ lives are short. But one long-lived male, with white tufts of fur on his head, points to intriguing new possibilities&lt;/p&gt;&lt;p&gt;The life of a wolf in North America is nasty, brutish and shor...",
+      "url": "https://www.theguardian.com/environment/2026/dec/07/guy-fieri-wolf-north-america-ageing-research"
     },
     {
       "id": "The Guardian UK-2",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "06 Dec 2026",
+      "date": "08 Dec 2026",
       "readTime": "4 min read",
-      "title": "‘Untapped potential’: How households can use natural solutions to plug the flood adaptation gap",
-      "summary": "&lt;p&gt;Flood threat is rising in the UK but campaigners say risk awareness lags behind and management is fragmented&lt;/p&gt;&lt;p&gt;Nature-based flood mitigation schemes range from restoring wetlands to reconnecting ...",
-      "url": "https://www.theguardian.com/environment/2026/dec/06/how-households-can-use-natural-solutions-flood-adaptation-gap"
+      "title": "100 experts wargamed climate breakdown. Here's what happened",
+      "summary": "&lt;p&gt;European officials, defence experts and aid workers recently wargamed a near-term weakening or collapse of Amoc, a vital Atlantic current that brings warm tropical water to Europe. The current has already weaken...",
+      "url": "https://www.theguardian.com/science/video/2026/dec/08/100-experts-wargamed-climate-breakdown-heres-what-happened"
     },
     {
       "id": "The Guardian UK-3",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "07 Dec 2026",
+      "date": "08 Dec 2026",
       "readTime": "4 min read",
-      "title": "Norway’s towering ‘queen of the forest’ comes to London for Christmas",
-      "summary": "&lt;p&gt;Every year Oslo fells a giant spruce for Trafalgar Square. But as bark beetles spread through Europe’s warming forests, how long can the tradition survive?&lt;/p&gt;&lt;p&gt;A few steps into Oslomarka forest, fr...",
-      "url": "https://www.theguardian.com/environment/2026/dec/07/trafalgar-square-london-christmas-tree-norway-queen-of-forest-in-pictures-aoe"
+      "title": "‘Fishing is an art’: as catches dwindle in Cape Verde, a centuries-old craft is under threat",
+      "summary": "&lt;p&gt;Industrial fleets, the climate crisis and a growing shark population have increased pressure on those seeking to make a living from the sea&lt;/p&gt;&lt;p&gt;At Fogo’s main fishing harbour, two soaked men trudge...",
+      "url": "https://www.theguardian.com/environment/2026/dec/08/cape-verde-fogo-artisanal-fishing-climate-shark"
     },
     {
       "id": "Inside Climate News-0",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
-      "date": "08 Dec 2026",
+      "date": "09 Dec 2026",
       "readTime": "4 min read",
-      "title": "Existentially Threatened by a Data Center, This Colorful Fish Moves One Step Closer to Federal Protection",
-      "summary": "BESSEMER, Ala.—The U.S. Fish and Wildlife Service plans to move forward on a petition seeking protections under the Endangered Species Act for the Birmingham darter, a newly discovered species of fish found only in a few...",
-      "url": "https://insideclimatenews.org/news/07122026/birmingham-darter-closer-to-endangered-species-status/"
+      "title": "An Electric Grid Auction Will Let Data Centers Further Push Up Your Bills, Consumer Advocate Warns",
+      "summary": "The Maryland Office of People’s Counsel warns that Maryland residential electricity customers could pay an additional $10 to $20 a month beginning in June 2029 because of data center demand. The agency is basing that est...",
+      "url": "https://insideclimatenews.org/news/08122026/maryland-pjm-data-centers-electric-bills/"
     },
     {
       "id": "Inside Climate News-1",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
-      "date": "07 Dec 2026",
+      "date": "08 Dec 2026",
       "readTime": "4 min read",
-      "title": "Abandoned",
-      "summary": "Welcome to Inside Climate, a podcast from the staff of Inside Climate News. The American oil industry traces its roots to western Pennsylvania. It brought a specific kind of development to the region but also left behind...",
-      "url": "https://insideclimatenews.org/news/07122026/inside-climate-podcast-pennsylvania-abandoned-wells/"
+      "title": "What Color Is the Ocean?",
+      "summary": "Pantone has just announced their newest color of the year for 2027. “Aqua Splash” is a bright blue-green that the company intends to be interpreted as refreshing and allows viewers to take a step away from the hustle and...",
+      "url": "https://insideclimatenews.org/news/08122026/what-color-is-the-ocean/"
     },
     {
       "id": "Inside Climate News-2",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
-      "date": "07 Dec 2026",
+      "date": "08 Dec 2026",
       "readTime": "4 min read",
-      "title": "Exotic Animal Cafes Are Leapfrogging From Asia to the US—and Causing Problems",
-      "summary": "In South America, capybaras—the world’s largest rodents—roam freely in herds across tropical wetlands, grazing on grass or taking a dip in lakes and ponds to escape the heat.&#160; In St. Augustine, Florida, the animals ...",
-      "url": "https://insideclimatenews.org/news/07122026/exotic-animal-cafes-in-america/"
+      "title": "Alabama’s Largest Water Utility Halted Major Dam Repairs. Engineers Say Serious Risks Remain.",
+      "summary": "The Dam Next Door: Second in a partnership with WBHM and Birmingham Watch about structural stability and safety issues at the Lake Purdy Dam in Jefferson County, Alabama. Read the first story here. Larry Ward says he was...",
+      "url": "https://insideclimatenews.org/news/08122026/central-alabama-water-halted-lake-purdy-dam-repairs/"
     },
     {
       "id": "Inside Climate News-3",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
-      "date": "06 Dec 2026",
+      "date": "08 Dec 2026",
       "readTime": "4 min read",
-      "title": "The Toxic Toll of Burning Plastic Waste",
-      "summary": "This story was supported by the Pulitzer Center. Lisa Thompson was studying the hazards of cooking on open wood fires in Guatemala’s highlands about a decade ago when a chance sighting led her to the epicenter of a globa...",
-      "url": "https://insideclimatenews.org/news/06122026/plastic-waste-burning-pollution/"
+      "title": "A Leading Gas Exporter Eyes a New Market: Data Centers",
+      "summary": "As the nation’s output of natural gas reaches record highs, one company wants to consume an increasing share of the fuel. Venture Global has charted an ambitious course for growth, with plans to become the nation’s large...",
+      "url": "https://insideclimatenews.org/news/08122026/venture-global-wants-to-power-data-centers/"
     },
     {
       "id": "paper-0",
@@ -332,10 +332,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "07 Dec 2026",
+      "timestamp": "08 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "I was sort of blown away to see Australia&#39;s biggest ever gas-fired power station just proposed without any fanfare (and barely any media coverage). &#xA;&#xA;It&#39;s for a data centre, and it would do shocking thing...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n44j7eq62c2m"
+      "excerpt": "It&#39;s worth watching the full clip, bc in the first breath, he&#39;s like &#34;Yep, this will increase the volume of fossil fuels burned for data centres&#34; and then &#34;this doesn&#39;t impact environmental concer...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n46vms67js2f"
     },
     {
       "id": "voice-Ketan Joshi-1",
@@ -344,10 +344,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "07 Dec 2026",
+      "timestamp": "08 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "HEY!! New blog post!! &#xA;&#xA;I did an analysis of Amazon&#39;s new climate target and found something wild: THEY PROBABLY &#34;ACHIEVED&#34; IT FOUR YEARS AGO&#xA;&#xA;Why set a target they&#39;re already in front of?...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n43ipzxbrc2u"
+      "excerpt": "Extremely funny that NVIDIA&#39;s stock price gains from rehiring Jensen Huang have been nearly wiped out already. &#xA;&#xA;Sure they didn&#39;t gain anything in terms of share price but at least they&#39;ve been burden...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n46k5wg7ms2u"
     }
   ]
 }
