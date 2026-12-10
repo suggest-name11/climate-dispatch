@@ -1,8 +1,30 @@
 {
-  "updatedAt": "2026-12-09T07:40:49.109Z",
+  "updatedAt": "2026-12-10T07:50:04.637Z",
   "news": [
     {
       "id": "Carbon Brief-0",
+      "type": "news",
+      "region": "Global",
+      "source": "Carbon Brief",
+      "date": "10 Dec 2026",
+      "readTime": "4 min read",
+      "title": "UN land report: Five key takeaways for climate, food, nature and people",
+      "summary": "Land degradation and desertification pose a “grave and immediate threat” to people and nature, according to a new UN report.&#8230;\nThe post UN land report: Five key takeaways for climate, food, nature and people appeare...",
+      "url": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people"
+    },
+    {
+      "id": "Carbon Brief-1",
+      "type": "news",
+      "region": "Global",
+      "source": "Carbon Brief",
+      "date": "09 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
+      "summary": "Fossil-fuel importing nations looking for new oil-and-gas supplies from volatile international markets in the wake of the Hormuz crisis “reminds&#8230;\nThe post Seeking new fossil-fuel imports after Hormuz ‘like Stockhol...",
+      "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol"
+    },
+    {
+      "id": "Carbon Brief-2",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -13,7 +35,7 @@
       "url": "https://interactive.carbonbrief.org/carbon-sinks-explainer/index.html"
     },
     {
-      "id": "Carbon Brief-1",
+      "id": "Carbon Brief-3",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -24,73 +46,73 @@
       "url": "https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100"
     },
     {
-      "id": "Carbon Brief-2",
-      "type": "news",
-      "region": "Global",
-      "source": "Carbon Brief",
-      "date": "07 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Q&#038;A: How the IPCC narrowly avoided a financial &#8216;precipice&#8217; – and what happens next",
-      "summary": "The Intergovernmental Panel on Climate Change (IPCC) has agreed on a partial budget for 2027, in what chair Prof Jim&#8230;\nThe post Q&amp;A: How the IPCC narrowly avoided a financial &#8216;precipice&#8217; – and what h...",
-      "url": "https://www.carbonbrief.org/qa-how-the-ipcc-narrowly-avoided-a-financial-precipice-and-what-happens-next"
-    },
-    {
-      "id": "Carbon Brief-3",
-      "type": "news",
-      "region": "Global",
-      "source": "Carbon Brief",
-      "date": "04 Dec 2026",
-      "readTime": "4 min read",
-      "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
-      "summary": "The ongoing Hormuz crisis has triggered the “largest energy shock in history”, according to the International Energy Agency (IEA). Dr&#8230;\nThe post IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrificat...",
-      "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification"
-    },
-    {
       "id": "The Guardian UK-0",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "08 Dec 2026",
+      "date": "09 Dec 2026",
       "readTime": "4 min read",
-      "title": "Government failing to protect homes in England from chronic flooding, green groups say",
-      "summary": "&lt;p&gt;New climate-resilience plan criticised as one in four properties projected to be vulnerable to flooding or coastal erosion by 2050&lt;/p&gt;&lt;p&gt;The government is failing to protect households from chronic f...",
-      "url": "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups"
+      "title": "Global carbon emissions from fossil fuel companies hit record high last year, data shows",
+      "summary": "&lt;p&gt;Emissions from burning and producing gas had risen by more than 10% since 2015 and coal use also grew, study finds&lt;/p&gt;&lt;p&gt;Global carbon emissions from fossil fuel majors were the highest ever recorded...",
+      "url": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas"
     },
     {
       "id": "The Guardian UK-1",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "07 Dec 2026",
+      "date": "09 Dec 2026",
       "readTime": "4 min read",
-      "title": "How Guy Fieri the wolf could revolutionize our understanding of animal elders",
-      "summary": "&lt;p&gt;Most wolves’ lives are short. But one long-lived male, with white tufts of fur on his head, points to intriguing new possibilities&lt;/p&gt;&lt;p&gt;The life of a wolf in North America is nasty, brutish and shor...",
-      "url": "https://www.theguardian.com/environment/2026/dec/07/guy-fieri-wolf-north-america-ageing-research"
+      "title": "Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister",
+      "summary": "&lt;p&gt;Other governments urged to take risk of weakening Amoc seriously as it would ‘hit almost everything we depend on’&lt;/p&gt;&lt;p&gt;The collapse of the key Atlantic current that warms western Europe is an “exist...",
+      "url": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate"
     },
     {
       "id": "The Guardian UK-2",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "08 Dec 2026",
+      "date": "09 Dec 2026",
       "readTime": "4 min read",
-      "title": "100 experts wargamed climate breakdown. Here's what happened",
-      "summary": "&lt;p&gt;European officials, defence experts and aid workers recently wargamed a near-term weakening or collapse of Amoc, a vital Atlantic current that brings warm tropical water to Europe. The current has already weaken...",
-      "url": "https://www.theguardian.com/science/video/2026/dec/08/100-experts-wargamed-climate-breakdown-heres-what-happened"
+      "title": "A rare glimpse of a pallid harrier – a bird with a near-mythical reputation",
+      "summary": "&lt;p&gt;Birders have learned how to distinguish these birds from other harrier species, leading to more sightings in Britain&lt;/p&gt;&lt;p&gt;My birding buddy Graeme spotted it first: a slender-winged, long-tailed rapt...",
+      "url": "https://www.theguardian.com/environment/2026/dec/09/pallid-harrier-rare-bird-watching"
     },
     {
       "id": "The Guardian UK-3",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "08 Dec 2026",
+      "date": "09 Dec 2026",
       "readTime": "4 min read",
-      "title": "‘Fishing is an art’: as catches dwindle in Cape Verde, a centuries-old craft is under threat",
-      "summary": "&lt;p&gt;Industrial fleets, the climate crisis and a growing shark population have increased pressure on those seeking to make a living from the sea&lt;/p&gt;&lt;p&gt;At Fogo’s main fishing harbour, two soaked men trudge...",
-      "url": "https://www.theguardian.com/environment/2026/dec/08/cape-verde-fogo-artisanal-fishing-climate-shark"
+      "title": "UK climate adviser says she has ‘real worry’ ministers will weaken pledges",
+      "summary": "&lt;p&gt;Julia King says Britain must show global leadership, as CCC says Scottish government failing to act quickly enough on extreme weather&lt;/p&gt;&lt;p&gt;​A leading member of the UK’s climate advisory body has a “...",
+      "url": "https://www.theguardian.com/environment/2026/dec/09/uk-climate-adviser-says-she-has-real-worry-ministers-will-weaken-pledges"
     },
     {
       "id": "Inside Climate News-0",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "09 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Trump Administration Takes Landowners to Court Over Big Bend Wall",
+      "summary": "EL PASO, Texas—The Trump administration is seeking access to seven properties along the Rio Grande in Texas’ Big Bend region for border wall surveying, according to recent legal filings. The Department of Justice filed t...",
+      "url": "https://insideclimatenews.org/news/09122026/trump-administration-sues-landowners-over-border-wall-access/"
+    },
+    {
+      "id": "Inside Climate News-1",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "09 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Sea Otters Could Help Restore Oregon’s Kelp Forests. But Crab Fishers Have Concerns.",
+      "summary": "NEWPORT, Ore.—Sea otters are hard to avoid in this coastal city. You’ll find them depicted in public sculptures, gracing gift shop windows and appearing on an array of postcards. Eight miles to the north, the unincorpora...",
+      "url": "https://insideclimatenews.org/news/09122026/oregon-sea-otter-reintroduction/"
+    },
+    {
+      "id": "Inside Climate News-2",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -101,7 +123,7 @@
       "url": "https://insideclimatenews.org/news/08122026/maryland-pjm-data-centers-electric-bills/"
     },
     {
-      "id": "Inside Climate News-1",
+      "id": "Inside Climate News-3",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -112,29 +134,24 @@
       "url": "https://insideclimatenews.org/news/08122026/what-color-is-the-ocean/"
     },
     {
-      "id": "Inside Climate News-2",
-      "type": "news",
-      "region": "Global",
-      "source": "Inside Climate News",
-      "date": "08 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Alabama’s Largest Water Utility Halted Major Dam Repairs. Engineers Say Serious Risks Remain.",
-      "summary": "The Dam Next Door: Second in a partnership with WBHM and Birmingham Watch about structural stability and safety issues at the Lake Purdy Dam in Jefferson County, Alabama. Read the first story here. Larry Ward says he was...",
-      "url": "https://insideclimatenews.org/news/08122026/central-alabama-water-halted-lake-purdy-dam-repairs/"
-    },
-    {
-      "id": "Inside Climate News-3",
-      "type": "news",
-      "region": "Global",
-      "source": "Inside Climate News",
-      "date": "08 Dec 2026",
-      "readTime": "4 min read",
-      "title": "A Leading Gas Exporter Eyes a New Market: Data Centers",
-      "summary": "As the nation’s output of natural gas reaches record highs, one company wants to consume an increasing share of the fuel. Venture Global has charted an ambitious course for growth, with plans to become the nation’s large...",
-      "url": "https://insideclimatenews.org/news/08122026/venture-global-wants-to-power-data-centers/"
-    },
-    {
       "id": "paper-0",
+      "type": "paper",
+      "region": "Global",
+      "source": "Zenodo (CERN European Organization for Nuclear Research)",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2027-12-08",
+      "readTime": "Paper + Summary",
+      "title": "Nowhere to climb, nowhere to go: climate velocity, summit traps and protection gaps for threatened amphibians",
+      "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
+      "url": "https://doi.org/10.5281/zenodo.24945759",
+      "aiSummary": {
+        "keyFinding": "Published in Zenodo (CERN European Organization for Nuclear Research) (2027-12-08). Open the full DOI link to inspect datasets and methodology.",
+        "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
+        "confidence": "Indexed via OpenAlex · 0 citations"
+      }
+    },
+    {
+      "id": "paper-1",
       "type": "paper",
       "region": "Global",
       "source": "Zenodo (CERN European Organization for Nuclear Research)",
@@ -151,7 +168,7 @@
       }
     },
     {
-      "id": "paper-1",
+      "id": "paper-2",
       "type": "paper",
       "region": "Global",
       "source": "University of the Sunshine Coast",
@@ -168,7 +185,7 @@
       }
     },
     {
-      "id": "paper-2",
+      "id": "paper-3",
       "type": "paper",
       "region": "Global",
       "source": "Zenodo (CERN European Organization for Nuclear Research)",
@@ -180,23 +197,6 @@
       "url": "https://doi.org/10.5281/zenodo.23912794",
       "aiSummary": {
         "keyFinding": "Published in Zenodo (CERN European Organization for Nuclear Research) (2027-11-03). Open the full DOI link to inspect datasets and methodology.",
-        "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
-        "confidence": "Indexed via OpenAlex · 0 citations"
-      }
-    },
-    {
-      "id": "paper-3",
-      "type": "paper",
-      "region": "Global",
-      "source": "Water and Environmental Sustainability",
-      "journal": "Water and Environmental Sustainability",
-      "date": "2027-09-30",
-      "readTime": "Paper + Summary",
-      "title": "Sustainability Pathways and Policy Efficacy in a Rapidly Urbanizing Megacity",
-      "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
-      "url": "https://doi.org/10.52293/wes.1206.1119",
-      "aiSummary": {
-        "keyFinding": "Published in Water and Environmental Sustainability (2027-09-30). Open the full DOI link to inspect datasets and methodology.",
         "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
         "confidence": "Indexed via OpenAlex · 0 citations"
       }
@@ -308,10 +308,10 @@
       "platform": "Substack",
       "region": "Global",
       "avatar": "KH",
-      "timestamp": "03 Dec 2026",
-      "title": "Facebook trolls explain climate change to a climate scientist",
-      "excerpt": "Climate dismissives would like to know whether I have &#8220;considered the sun.&#8221;...",
-      "url": "https://www.talkingclimate.ca/p/facebook-trolls-explain-climate-change"
+      "timestamp": "09 Dec 2026",
+      "title": "Climate models didn’t expect this",
+      "excerpt": "Building back on thawing ground, a record El Ni&#241;o on a warming planet, and the real-vs-fake Christmas tree debate...",
+      "url": "https://www.talkingclimate.ca/p/climate-models-didnt-expect-this"
     },
     {
       "id": "voice-Katharine Hayhoe-1",
@@ -320,10 +320,10 @@
       "platform": "Substack",
       "region": "Global",
       "avatar": "KH",
-      "timestamp": "02 Dec 2026",
-      "title": "Two surprising secrets about fossil fuels",
-      "excerpt": "The hidden waste of fossil fuels, the chemicals disrupting our health, and a city adopting its trees...",
-      "url": "https://www.talkingclimate.ca/p/two-surprising-secrets-about-fossil"
+      "timestamp": "03 Dec 2026",
+      "title": "Facebook trolls explain climate change to a climate scientist",
+      "excerpt": "Climate dismissives would like to know whether I have &#8220;considered the sun.&#8221;...",
+      "url": "https://www.talkingclimate.ca/p/facebook-trolls-explain-climate-change"
     },
     {
       "id": "voice-Ketan Joshi-0",
@@ -332,10 +332,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "08 Dec 2026",
+      "timestamp": "10 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "It&#39;s worth watching the full clip, bc in the first breath, he&#39;s like &#34;Yep, this will increase the volume of fossil fuels burned for data centres&#34; and then &#34;this doesn&#39;t impact environmental concer...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n46vms67js2f"
+      "excerpt": "The company developing this 1.5 - 3 gigawatt fossil gas powered data centre is &#34;clean holding company&#34; (CHC)&#xA;&#xA;https://www.datacenterdynamics.com/en/news/clean-holding-company-plots-up-to-125bn-data-center...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n4cegqyazx2u"
     },
     {
       "id": "voice-Ketan Joshi-1",
@@ -344,10 +344,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "08 Dec 2026",
+      "timestamp": "10 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "Extremely funny that NVIDIA&#39;s stock price gains from rehiring Jensen Huang have been nearly wiped out already. &#xA;&#xA;Sure they didn&#39;t gain anything in terms of share price but at least they&#39;ve been burden...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n46k5wg7ms2u"
+      "excerpt": "&#34;The United States ‌asked South Korea for $7.6 ‌billion in a second round of funding to help build a massive gas-fired power plant to power AI data centres in ‌Texas, South Korea&#39;s Finance Ministry said in a stat...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n4cdlw56zg2u"
     }
   ]
 }
