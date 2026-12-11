@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T07:50:04.637Z",
+  "updatedAt": "2026-12-11T07:41:25.509Z",
   "news": [
     {
       "id": "Carbon Brief-0",
@@ -50,156 +50,88 @@
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "09 Dec 2026",
+      "date": "10 Dec 2026",
       "readTime": "4 min read",
-      "title": "Global carbon emissions from fossil fuel companies hit record high last year, data shows",
-      "summary": "&lt;p&gt;Emissions from burning and producing gas had risen by more than 10% since 2015 and coal use also grew, study finds&lt;/p&gt;&lt;p&gt;Global carbon emissions from fossil fuel majors were the highest ever recorded...",
-      "url": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas"
+      "title": "‘Truly alarming’: Met Office forecasts 2027 will be hottest year on record",
+      "summary": "&lt;p&gt;Global temperatures expected to average 1.7C above preindustrial levels, with El Niño adding to warming caused by greenhouse gases&lt;/p&gt;&lt;p&gt;Next year is forecast to be the hottest on record, with global...",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record"
     },
     {
       "id": "The Guardian UK-1",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "09 Dec 2026",
+      "date": "10 Dec 2026",
       "readTime": "4 min read",
-      "title": "Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister",
-      "summary": "&lt;p&gt;Other governments urged to take risk of weakening Amoc seriously as it would ‘hit almost everything we depend on’&lt;/p&gt;&lt;p&gt;The collapse of the key Atlantic current that warms western Europe is an “exist...",
-      "url": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate"
+      "title": "‘Dolls’ heads are weirdly common’: the man who spent seven years touring Portugal’s coast picking up plastic",
+      "summary": "&lt;p&gt;Andreas Noe, AKA the Trash Traveller, hopes his epic mission will send a message to the world about protecting the ocean&lt;/p&gt;&lt;p&gt;Walking vast stretches of Portugal’s coastline, Andreas Noe would someti...",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/walked-portugal-coastline-plastic-andreas-noe-trash-traveller"
     },
     {
       "id": "The Guardian UK-2",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "09 Dec 2026",
+      "date": "10 Dec 2026",
       "readTime": "4 min read",
-      "title": "A rare glimpse of a pallid harrier – a bird with a near-mythical reputation",
-      "summary": "&lt;p&gt;Birders have learned how to distinguish these birds from other harrier species, leading to more sightings in Britain&lt;/p&gt;&lt;p&gt;My birding buddy Graeme spotted it first: a slender-winged, long-tailed rapt...",
-      "url": "https://www.theguardian.com/environment/2026/dec/09/pallid-harrier-rare-bird-watching"
+      "title": "Microplastics and ‘forever chemicals’ increasingly detected in food, says UN report",
+      "summary": "&lt;p&gt;Pollutants enter food chain through soil and water before being absorbed by crops and consumed by livestock&lt;/p&gt;&lt;p&gt;Tiny plastic fragments, “forever chemicals” and traces of the metals used in phones a...",
+      "url": "https://www.theguardian.com/world/2026/dec/10/microplastics-and-forever-chemicals-increasingly-detected-in-food-says-un-report"
     },
     {
       "id": "The Guardian UK-3",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "09 Dec 2026",
+      "date": "10 Dec 2026",
       "readTime": "4 min read",
-      "title": "UK climate adviser says she has ‘real worry’ ministers will weaken pledges",
-      "summary": "&lt;p&gt;Julia King says Britain must show global leadership, as CCC says Scottish government failing to act quickly enough on extreme weather&lt;/p&gt;&lt;p&gt;​A leading member of the UK’s climate advisory body has a “...",
-      "url": "https://www.theguardian.com/environment/2026/dec/09/uk-climate-adviser-says-she-has-real-worry-ministers-will-weaken-pledges"
+      "title": "Meet the toktokkie, the fog-basking beetle teaching researchers to harvest water",
+      "summary": "&lt;p&gt;Also known as the head-stander beetle, the toktokkie goes out at night to get water by immersing itself in fog &lt;/p&gt;&lt;p&gt;Nobody really likes fog, with the exception of the toktokkie or head-stander beet...",
+      "url": "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water"
     },
     {
       "id": "Inside Climate News-0",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
-      "date": "09 Dec 2026",
+      "date": "10 Dec 2026",
       "readTime": "4 min read",
-      "title": "Trump Administration Takes Landowners to Court Over Big Bend Wall",
-      "summary": "EL PASO, Texas—The Trump administration is seeking access to seven properties along the Rio Grande in Texas’ Big Bend region for border wall surveying, according to recent legal filings. The Department of Justice filed t...",
-      "url": "https://insideclimatenews.org/news/09122026/trump-administration-sues-landowners-over-border-wall-access/"
+      "title": "Southern California Will Make 90 Percent of Water Cuts State Needs to Meet Colorado River Plan",
+      "summary": "LAS VEGAS—The Metropolitan Water District of Southern California announced Wednesday it will shoulder more than 90 percent of California&#8217;s cuts in water allocations from the Colorado River over the next two years.&...",
+      "url": "https://insideclimatenews.org/news/10122026/colorado-river-plan-southern-california-water-cuts/"
     },
     {
       "id": "Inside Climate News-1",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
-      "date": "09 Dec 2026",
+      "date": "10 Dec 2026",
       "readTime": "4 min read",
-      "title": "Sea Otters Could Help Restore Oregon’s Kelp Forests. But Crab Fishers Have Concerns.",
-      "summary": "NEWPORT, Ore.—Sea otters are hard to avoid in this coastal city. You’ll find them depicted in public sculptures, gracing gift shop windows and appearing on an array of postcards. Eight miles to the north, the unincorpora...",
-      "url": "https://insideclimatenews.org/news/09122026/oregon-sea-otter-reintroduction/"
+      "title": "What to Expect, From Good to Dreadful, Under the New Permitting Law",
+      "summary": "The new federal permitting reform bill has become law, and now the implementation begins.&#160; Things will move quickly, with the Trump administration already citing the law in a court case involving a Washington, D.C.,...",
+      "url": "https://insideclimatenews.org/news/10122026/inside-clean-energy-bipartisan-american-affordability-and-jobs-act/"
     },
     {
       "id": "Inside Climate News-2",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
-      "date": "09 Dec 2026",
+      "date": "10 Dec 2026",
       "readTime": "4 min read",
-      "title": "An Electric Grid Auction Will Let Data Centers Further Push Up Your Bills, Consumer Advocate Warns",
-      "summary": "The Maryland Office of People’s Counsel warns that Maryland residential electricity customers could pay an additional $10 to $20 a month beginning in June 2029 because of data center demand. The agency is basing that est...",
-      "url": "https://insideclimatenews.org/news/08122026/maryland-pjm-data-centers-electric-bills/"
+      "title": "Emboldened by Election Gains, Pennsylvania Democrats Launch 100-Day Solar Strategy",
+      "summary": "On a Tuesday morning in early December, students at South Philadelphia’s Furness High School assembled in the century-old school’s auditorium. On stage, state Rep. Elizabeth Fiedler, the Democratic chair of the Pennsylva...",
+      "url": "https://insideclimatenews.org/news/10122026/pennsylvania-democrats-100-day-solar-strategy/"
     },
     {
       "id": "Inside Climate News-3",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
-      "date": "08 Dec 2026",
+      "date": "10 Dec 2026",
       "readTime": "4 min read",
-      "title": "What Color Is the Ocean?",
-      "summary": "Pantone has just announced their newest color of the year for 2027. “Aqua Splash” is a bright blue-green that the company intends to be interpreted as refreshing and allows viewers to take a step away from the hustle and...",
-      "url": "https://insideclimatenews.org/news/08122026/what-color-is-the-ocean/"
-    },
-    {
-      "id": "paper-0",
-      "type": "paper",
-      "region": "Global",
-      "source": "Zenodo (CERN European Organization for Nuclear Research)",
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "date": "2027-12-08",
-      "readTime": "Paper + Summary",
-      "title": "Nowhere to climb, nowhere to go: climate velocity, summit traps and protection gaps for threatened amphibians",
-      "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
-      "url": "https://doi.org/10.5281/zenodo.24945759",
-      "aiSummary": {
-        "keyFinding": "Published in Zenodo (CERN European Organization for Nuclear Research) (2027-12-08). Open the full DOI link to inspect datasets and methodology.",
-        "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
-        "confidence": "Indexed via OpenAlex · 0 citations"
-      }
-    },
-    {
-      "id": "paper-1",
-      "type": "paper",
-      "region": "Global",
-      "source": "Zenodo (CERN European Organization for Nuclear Research)",
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "date": "2027-12-01",
-      "readTime": "Paper + Summary",
-      "title": "Supplementary material for \"Runoff projection for alpine basin using combined hydrological models: A case study of Datong River Basin on the northeast Tibetan Plateau, China\"",
-      "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
-      "url": "https://doi.org/10.5281/zenodo.21234800",
-      "aiSummary": {
-        "keyFinding": "Published in Zenodo (CERN European Organization for Nuclear Research) (2027-12-01). Open the full DOI link to inspect datasets and methodology.",
-        "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
-        "confidence": "Indexed via OpenAlex · 0 citations"
-      }
-    },
-    {
-      "id": "paper-2",
-      "type": "paper",
-      "region": "Global",
-      "source": "University of the Sunshine Coast",
-      "journal": "University of the Sunshine Coast",
-      "date": "2027-11-23",
-      "readTime": "Paper + Summary",
-      "title": "New Methodologies in Measuring Carbon Flux and Wetland Resilience to Climate Change – Implications for Blue Carbon Sequestration in Restoring Wetlands and the Impact of Sea Level Rise",
-      "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
-      "url": "https://doi.org/10.25907/01142",
-      "aiSummary": {
-        "keyFinding": "Published in University of the Sunshine Coast (2027-11-23). Open the full DOI link to inspect datasets and methodology.",
-        "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
-        "confidence": "Indexed via OpenAlex · 0 citations"
-      }
-    },
-    {
-      "id": "paper-3",
-      "type": "paper",
-      "region": "Global",
-      "source": "Zenodo (CERN European Organization for Nuclear Research)",
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "date": "2027-11-03",
-      "readTime": "Paper + Summary",
-      "title": "WGBS dataset for wild-type and gsnor1-3 Arabidopsis thaliana grown under future climate scenarios across generations G1, G3, and G5",
-      "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
-      "url": "https://doi.org/10.5281/zenodo.23912794",
-      "aiSummary": {
-        "keyFinding": "Published in Zenodo (CERN European Organization for Nuclear Research) (2027-11-03). Open the full DOI link to inspect datasets and methodology.",
-        "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
-        "confidence": "Indexed via OpenAlex · 0 citations"
-      }
+      "title": "Peatland Drainage Has Been a Major Contributor to Climate Change Since 1800",
+      "summary": "Thomas Biebighauser was in the seventh grade when he fell in love with wetlands. Soon after, he became obsessed with how they’re drained. Biking through the Minnesotan countryside in the 1960s, he would see sodden, water...",
+      "url": "https://insideclimatenews.org/news/10122026/peatland-drainage-global-warming/"
     }
   ],
   "events": [
@@ -332,10 +264,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "10 Dec 2026",
+      "timestamp": "11 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "The company developing this 1.5 - 3 gigawatt fossil gas powered data centre is &#34;clean holding company&#34; (CHC)&#xA;&#xA;https://www.datacenterdynamics.com/en/news/clean-holding-company-plots-up-to-125bn-data-center...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n4cegqyazx2u"
+      "excerpt": "Good news: SpaceX seems set to remove the massive temporary high-polluting gas turbines at their Memphis site&#xA;&#xA;Bad news: SpaceX is installing a collection of massive, permanent high-polluting gas turbines at thei...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n4eu2u63322u"
     },
     {
       "id": "voice-Ketan Joshi-1",
@@ -346,8 +278,8 @@
       "avatar": "KJ",
       "timestamp": "10 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "&#34;The United States ‌asked South Korea for $7.6 ‌billion in a second round of funding to help build a massive gas-fired power plant to power AI data centres in ‌Texas, South Korea&#39;s Finance Ministry said in a stat...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n4cdlw56zg2u"
+      "excerpt": "from the guys who claim to be the only ones who REALLY care about climate, unlike those &#34;legacy enviros&#34; who just oppose everything&#xA;&#xA;[contains quote post or other embedded content]...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n4dhx6vpws2f"
     }
   ]
 }
