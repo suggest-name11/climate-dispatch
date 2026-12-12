@@ -1,8 +1,19 @@
 {
-  "updatedAt": "2026-12-11T07:41:25.509Z",
+  "updatedAt": "2026-12-12T07:24:37.778Z",
   "news": [
     {
       "id": "Carbon Brief-0",
+      "type": "news",
+      "region": "Global",
+      "source": "Carbon Brief",
+      "date": "11 Dec 2026",
+      "readTime": "4 min read",
+      "title": "‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks?",
+      "summary": "Panamanian environment minister Juan Carlos Navarro earned international praise for calling out the “petroleum mafia” at the COP31 climate summit.&#160;&#8230;\nThe post ‘Petroleum mafia’: What drove Panama’s contrary pos...",
+      "url": "https://www.carbonbrief.org/petroleum-mafia-what-drove-panamas-contrary-positions-at-cop31-and-shipping-talks"
+    },
+    {
+      "id": "Carbon Brief-1",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -13,7 +24,7 @@
       "url": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people"
     },
     {
-      "id": "Carbon Brief-1",
+      "id": "Carbon Brief-2",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -24,7 +35,7 @@
       "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol"
     },
     {
-      "id": "Carbon Brief-2",
+      "id": "Carbon Brief-3",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -33,17 +44,6 @@
       "title": "Explainer: How climate change is affecting the Earth’s ‘carbon sinks’",
       "summary": "Every year, billions of tonnes of carbon move between the land, atmosphere and ocean in a set of processes called&#8230;\nThe post Explainer: How climate change is affecting the Earth’s ‘carbon sinks’ appeared first on Ca...",
       "url": "https://interactive.carbonbrief.org/carbon-sinks-explainer/index.html"
-    },
-    {
-      "id": "Carbon Brief-3",
-      "type": "news",
-      "region": "Global",
-      "source": "Carbon Brief",
-      "date": "07 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 2100",
-      "summary": "More than one-third of “currently safe” land on atolls – low-lying, tropical islands ringed by coral reefs – could be&#8230;\nThe post Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 21...",
-      "url": "https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100"
     },
     {
       "id": "The Guardian UK-0",
@@ -61,36 +61,69 @@
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "10 Dec 2026",
+      "date": "11 Dec 2026",
       "readTime": "4 min read",
-      "title": "‘Dolls’ heads are weirdly common’: the man who spent seven years touring Portugal’s coast picking up plastic",
-      "summary": "&lt;p&gt;Andreas Noe, AKA the Trash Traveller, hopes his epic mission will send a message to the world about protecting the ocean&lt;/p&gt;&lt;p&gt;Walking vast stretches of Portugal’s coastline, Andreas Noe would someti...",
-      "url": "https://www.theguardian.com/environment/2026/dec/10/walked-portugal-coastline-plastic-andreas-noe-trash-traveller"
+      "title": "Why more failed talks leave a sinking feeling about the state of our seas",
+      "summary": "&lt;p&gt;In this week’s newsletter: The US, Russia and Saudi Arabia have been accused of weaponising science and holding hostage the progress in key climate conversations.&lt;br&gt;&lt;br&gt;• &lt;a href=\"https://www.the...",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/why-more-failed-talks-leave-a-sinking-feeling-about-the-state-of-our-seas"
     },
     {
       "id": "The Guardian UK-2",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "10 Dec 2026",
+      "date": "11 Dec 2026",
       "readTime": "4 min read",
-      "title": "Microplastics and ‘forever chemicals’ increasingly detected in food, says UN report",
-      "summary": "&lt;p&gt;Pollutants enter food chain through soil and water before being absorbed by crops and consumed by livestock&lt;/p&gt;&lt;p&gt;Tiny plastic fragments, “forever chemicals” and traces of the metals used in phones a...",
-      "url": "https://www.theguardian.com/world/2026/dec/10/microplastics-and-forever-chemicals-increasingly-detected-in-food-says-un-report"
+      "title": "Fossil fuel industry banned from recruitment fairs at one in eight UK universities",
+      "summary": "&lt;p&gt;‘Incredible wins’ for student campaigns as survey finds most institutions have committed to divest from big oil&lt;/p&gt;&lt;p&gt;A growing number of UK universities have cut ties with fossil fuel companies in t...",
+      "url": "https://www.theguardian.com/education/2026/dec/11/fossil-fuel-industry-recruitment-fairs-uk-universities"
     },
     {
       "id": "The Guardian UK-3",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "10 Dec 2026",
+      "date": "11 Dec 2026",
       "readTime": "4 min read",
-      "title": "Meet the toktokkie, the fog-basking beetle teaching researchers to harvest water",
-      "summary": "&lt;p&gt;Also known as the head-stander beetle, the toktokkie goes out at night to get water by immersing itself in fog &lt;/p&gt;&lt;p&gt;Nobody really likes fog, with the exception of the toktokkie or head-stander beet...",
-      "url": "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water"
+      "title": "Week in wildlife: a swooping squirrel, a bison rescue and the world’s oldest gopher tortoise",
+      "summary": "&lt;p&gt;This week’s best wildlife photographs from around the world&lt;/p&gt; &lt;a href=\"https://www.theguardian.com/environment/gallery/2026/dec/11/week-in-wildlife-swooping-squirrel-bison-rescue-oldest-gopher-tortois...",
+      "url": "https://www.theguardian.com/environment/gallery/2026/dec/11/week-in-wildlife-swooping-squirrel-bison-rescue-oldest-gopher-tortoise"
     },
     {
       "id": "Inside Climate News-0",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "11 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Long-Awaited Permits Would Allow Discharges of Treated Oilfield Waste in Texas Rivers",
+      "summary": "Texas regulators released draft permits this week to treat oilfield wastewater, known as produced water, for discharge into the Pecos River watershed. The draft permits were issued to two Texas-based companies, Texas Pac...",
+      "url": "https://insideclimatenews.org/news/11122026/texas-oilfield-waste-discharge-permits/"
+    },
+    {
+      "id": "Inside Climate News-1",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "11 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Lakes Across the Globe Face an ‘Unprecedented’ Rate of Warming",
+      "summary": "Lakes worldwide are warming at a rate approximately 10 times faster now than average warming over the last 20,000 years, a study published Friday in the journal Science Advances concludes. The findings provide key contex...",
+      "url": "https://insideclimatenews.org/news/11122026/global-lakes-warming-at-unprecedented-rate/"
+    },
+    {
+      "id": "Inside Climate News-2",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "11 Dec 2026",
+      "readTime": "4 min read",
+      "title": "El Niños Can Trigger Disease Outbreaks. Can Surveillance Get Ahead of It?",
+      "summary": "Rainboots streaked the soggy mud path as Assaf Anyamba and Kenneth Linthicum walked the dirt road on a farm outside the city center in Nairobi, Kenya. They were headed to the dambos—shallow depressions in grassy wetlands...",
+      "url": "https://insideclimatenews.org/news/11122026/el-nino-disease-outbreaks/"
+    },
+    {
+      "id": "Inside Climate News-3",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -101,37 +134,72 @@
       "url": "https://insideclimatenews.org/news/10122026/colorado-river-plan-southern-california-water-cuts/"
     },
     {
-      "id": "Inside Climate News-1",
-      "type": "news",
+      "id": "paper-0",
+      "type": "paper",
       "region": "Global",
-      "source": "Inside Climate News",
-      "date": "10 Dec 2026",
-      "readTime": "4 min read",
-      "title": "What to Expect, From Good to Dreadful, Under the New Permitting Law",
-      "summary": "The new federal permitting reform bill has become law, and now the implementation begins.&#160; Things will move quickly, with the Trump administration already citing the law in a court case involving a Washington, D.C.,...",
-      "url": "https://insideclimatenews.org/news/10122026/inside-clean-energy-bipartisan-american-affordability-and-jobs-act/"
+      "source": "Zenodo (CERN European Organization for Nuclear Research)",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2027-12-08",
+      "readTime": "Paper + Summary",
+      "title": "Nowhere to climb, nowhere to go: climate velocity, summit traps and protection gaps for threatened amphibians",
+      "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
+      "url": "https://doi.org/10.5281/zenodo.24945759",
+      "aiSummary": {
+        "keyFinding": "Published in Zenodo (CERN European Organization for Nuclear Research) (2027-12-08). Open the full DOI link to inspect datasets and methodology.",
+        "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
+        "confidence": "Indexed via OpenAlex · 0 citations"
+      }
     },
     {
-      "id": "Inside Climate News-2",
-      "type": "news",
+      "id": "paper-1",
+      "type": "paper",
       "region": "Global",
-      "source": "Inside Climate News",
-      "date": "10 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Emboldened by Election Gains, Pennsylvania Democrats Launch 100-Day Solar Strategy",
-      "summary": "On a Tuesday morning in early December, students at South Philadelphia’s Furness High School assembled in the century-old school’s auditorium. On stage, state Rep. Elizabeth Fiedler, the Democratic chair of the Pennsylva...",
-      "url": "https://insideclimatenews.org/news/10122026/pennsylvania-democrats-100-day-solar-strategy/"
+      "source": "Zenodo (CERN European Organization for Nuclear Research)",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2027-12-01",
+      "readTime": "Paper + Summary",
+      "title": "Supplementary material for \"Runoff projection for alpine basin using combined hydrological models: A case study of Datong River Basin on the northeast Tibetan Plateau, China\"",
+      "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
+      "url": "https://doi.org/10.5281/zenodo.21234800",
+      "aiSummary": {
+        "keyFinding": "Published in Zenodo (CERN European Organization for Nuclear Research) (2027-12-01). Open the full DOI link to inspect datasets and methodology.",
+        "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
+        "confidence": "Indexed via OpenAlex · 0 citations"
+      }
     },
     {
-      "id": "Inside Climate News-3",
-      "type": "news",
+      "id": "paper-2",
+      "type": "paper",
       "region": "Global",
-      "source": "Inside Climate News",
-      "date": "10 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Peatland Drainage Has Been a Major Contributor to Climate Change Since 1800",
-      "summary": "Thomas Biebighauser was in the seventh grade when he fell in love with wetlands. Soon after, he became obsessed with how they’re drained. Biking through the Minnesotan countryside in the 1960s, he would see sodden, water...",
-      "url": "https://insideclimatenews.org/news/10122026/peatland-drainage-global-warming/"
+      "source": "University of the Sunshine Coast",
+      "journal": "University of the Sunshine Coast",
+      "date": "2027-11-23",
+      "readTime": "Paper + Summary",
+      "title": "New Methodologies in Measuring Carbon Flux and Wetland Resilience to Climate Change – Implications for Blue Carbon Sequestration in Restoring Wetlands and the Impact of Sea Level Rise",
+      "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
+      "url": "https://doi.org/10.25907/01142",
+      "aiSummary": {
+        "keyFinding": "Published in University of the Sunshine Coast (2027-11-23). Open the full DOI link to inspect datasets and methodology.",
+        "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
+        "confidence": "Indexed via OpenAlex · 0 citations"
+      }
+    },
+    {
+      "id": "paper-3",
+      "type": "paper",
+      "region": "Global",
+      "source": "Zenodo (CERN European Organization for Nuclear Research)",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2027-11-03",
+      "readTime": "Paper + Summary",
+      "title": "WGBS dataset for wild-type and gsnor1-3 Arabidopsis thaliana grown under future climate scenarios across generations G1, G3, and G5",
+      "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
+      "url": "https://doi.org/10.5281/zenodo.23912794",
+      "aiSummary": {
+        "keyFinding": "Published in Zenodo (CERN European Organization for Nuclear Research) (2027-11-03). Open the full DOI link to inspect datasets and methodology.",
+        "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
+        "confidence": "Indexed via OpenAlex · 0 citations"
+      }
     }
   ],
   "events": [
@@ -240,10 +308,10 @@
       "platform": "Substack",
       "region": "Global",
       "avatar": "KH",
-      "timestamp": "09 Dec 2026",
-      "title": "Climate models didn’t expect this",
-      "excerpt": "Building back on thawing ground, a record El Ni&#241;o on a warming planet, and the real-vs-fake Christmas tree debate...",
-      "url": "https://www.talkingclimate.ca/p/climate-models-didnt-expect-this"
+      "timestamp": "11 Dec 2026",
+      "title": "[UN]Filtered with Xiye Bastida and Charitie Ropati",
+      "excerpt": "Watch now (66 mins) | Indigenous perspectives on the future of climate and water...",
+      "url": "https://www.talkingclimate.ca/p/unfiltered-with-xiye-bastida-and"
     },
     {
       "id": "voice-Katharine Hayhoe-1",
@@ -252,10 +320,10 @@
       "platform": "Substack",
       "region": "Global",
       "avatar": "KH",
-      "timestamp": "03 Dec 2026",
-      "title": "Facebook trolls explain climate change to a climate scientist",
-      "excerpt": "Climate dismissives would like to know whether I have &#8220;considered the sun.&#8221;...",
-      "url": "https://www.talkingclimate.ca/p/facebook-trolls-explain-climate-change"
+      "timestamp": "09 Dec 2026",
+      "title": "Climate models didn’t expect this",
+      "excerpt": "Building back on thawing ground, a record El Ni&#241;o on a warming planet, and the real-vs-fake Christmas tree debate...",
+      "url": "https://www.talkingclimate.ca/p/climate-models-didnt-expect-this"
     },
     {
       "id": "voice-Ketan Joshi-0",
