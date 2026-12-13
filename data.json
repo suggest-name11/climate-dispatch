@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:24:37.778Z",
+  "updatedAt": "2026-12-13T07:53:25.590Z",
   "news": [
     {
       "id": "Carbon Brief-0",
@@ -50,47 +50,69 @@
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "10 Dec 2026",
+      "date": "12 Dec 2026",
       "readTime": "4 min read",
-      "title": "‘Truly alarming’: Met Office forecasts 2027 will be hottest year on record",
-      "summary": "&lt;p&gt;Global temperatures expected to average 1.7C above preindustrial levels, with El Niño adding to warming caused by greenhouse gases&lt;/p&gt;&lt;p&gt;Next year is forecast to be the hottest on record, with global...",
-      "url": "https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record"
+      "title": "Use of bee-killing pesticides in UK being approved ‘in secret’, campaigners say",
+      "summary": "&lt;p&gt;Wildlife Trusts call for transparency and raise alarm over gaps in Labour’s plans for ‘complete ban’ on neonicotinoids&lt;/p&gt;&lt;p&gt;The use of bee-killing pesticides in the UK is being approved “in secret” ...",
+      "url": "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts"
     },
     {
       "id": "The Guardian UK-1",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "11 Dec 2026",
+      "date": "12 Dec 2026",
       "readTime": "4 min read",
-      "title": "Why more failed talks leave a sinking feeling about the state of our seas",
-      "summary": "&lt;p&gt;In this week’s newsletter: The US, Russia and Saudi Arabia have been accused of weaponising science and holding hostage the progress in key climate conversations.&lt;br&gt;&lt;br&gt;• &lt;a href=\"https://www.the...",
-      "url": "https://www.theguardian.com/environment/2026/dec/10/why-more-failed-talks-leave-a-sinking-feeling-about-the-state-of-our-seas"
+      "title": "Female climate activists confirm rise in abuse as Thunberg denounces misogyny",
+      "summary": "&lt;p&gt;Women attest to rape threats and violence as Swedish campaigner calls out societies that want women ‘to be scared to speak up’&lt;/p&gt;&lt;p&gt;Women involved in the climate fight are experiencing a rise in “di...",
+      "url": "https://www.theguardian.com/environment/2026/dec/12/female-climate-activists-confirm-rise-in-abuse-as-thunberg-denounces-misogyny"
     },
     {
       "id": "The Guardian UK-2",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "11 Dec 2026",
+      "date": "12 Dec 2026",
       "readTime": "4 min read",
-      "title": "Fossil fuel industry banned from recruitment fairs at one in eight UK universities",
-      "summary": "&lt;p&gt;‘Incredible wins’ for student campaigns as survey finds most institutions have committed to divest from big oil&lt;/p&gt;&lt;p&gt;A growing number of UK universities have cut ties with fossil fuel companies in t...",
-      "url": "https://www.theguardian.com/education/2026/dec/11/fossil-fuel-industry-recruitment-fairs-uk-universities"
+      "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
+      "summary": "&lt;p&gt;A historical deluge has restored Lake Manly and transformed the dry and cracked salt flats into a silvery mirror&lt;/p&gt;&lt;p&gt;Death Valley national park, famed for its dramatic and harsh desert landscapes, ...",
+      "url": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly"
     },
     {
       "id": "The Guardian UK-3",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "11 Dec 2026",
+      "date": "12 Dec 2026",
       "readTime": "4 min read",
-      "title": "Week in wildlife: a swooping squirrel, a bison rescue and the world’s oldest gopher tortoise",
-      "summary": "&lt;p&gt;This week’s best wildlife photographs from around the world&lt;/p&gt; &lt;a href=\"https://www.theguardian.com/environment/gallery/2026/dec/11/week-in-wildlife-swooping-squirrel-bison-rescue-oldest-gopher-tortois...",
-      "url": "https://www.theguardian.com/environment/gallery/2026/dec/11/week-in-wildlife-swooping-squirrel-bison-rescue-oldest-gopher-tortoise"
+      "title": "‘It’s a climate war’: the Amazonian fire brigade fighting for the life of the forest and planet",
+      "summary": "&lt;p&gt;A volunteer firefighter movement is growing throughout the Amazon as Indigenous and riverine communities defend the rainforest &lt;/p&gt;&lt;p&gt;&lt;a href=\"https://guardian.ctdonate.org/\"&gt;• Donate to the 20...",
+      "url": "https://www.theguardian.com/society/2026/dec/12/amazonian-fire-brigade-fighting-rainforest"
     },
     {
       "id": "Inside Climate News-0",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "12 Dec 2026",
+      "readTime": "4 min read",
+      "title": "El Niño Stoked Haze in Southeast Asia. Humans Lit the Match.",
+      "summary": "Andy Huang usually spends his Saturday morning climbing Bukit Timah Hill, Singapore’s highest natural peak.&#160; Singapore bills itself as a “city in a garden” and is renowned for its greenery and clean air. But this fa...",
+      "url": "https://insideclimatenews.org/news/12122026/southeast-asia-el-nino-haze/"
+    },
+    {
+      "id": "Inside Climate News-1",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "12 Dec 2026",
+      "readTime": "4 min read",
+      "title": "The Story of the World’s Largest Wildlife Crossing",
+      "summary": "From our collaborating partner “Living on Earth,” public radio&#8217;s environmental news magazine, an interview by Jenni Doering with journalist Ben Goldfarb.&#160; The world’s largest wildlife crossing officially opene...",
+      "url": "https://insideclimatenews.org/news/12122026/worlds-largest-wildlife-crossing/"
+    },
+    {
+      "id": "Inside Climate News-2",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -101,7 +123,7 @@
       "url": "https://insideclimatenews.org/news/11122026/texas-oilfield-waste-discharge-permits/"
     },
     {
-      "id": "Inside Climate News-1",
+      "id": "Inside Climate News-3",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -110,28 +132,6 @@
       "title": "Lakes Across the Globe Face an ‘Unprecedented’ Rate of Warming",
       "summary": "Lakes worldwide are warming at a rate approximately 10 times faster now than average warming over the last 20,000 years, a study published Friday in the journal Science Advances concludes. The findings provide key contex...",
       "url": "https://insideclimatenews.org/news/11122026/global-lakes-warming-at-unprecedented-rate/"
-    },
-    {
-      "id": "Inside Climate News-2",
-      "type": "news",
-      "region": "Global",
-      "source": "Inside Climate News",
-      "date": "11 Dec 2026",
-      "readTime": "4 min read",
-      "title": "El Niños Can Trigger Disease Outbreaks. Can Surveillance Get Ahead of It?",
-      "summary": "Rainboots streaked the soggy mud path as Assaf Anyamba and Kenneth Linthicum walked the dirt road on a farm outside the city center in Nairobi, Kenya. They were headed to the dambos—shallow depressions in grassy wetlands...",
-      "url": "https://insideclimatenews.org/news/11122026/el-nino-disease-outbreaks/"
-    },
-    {
-      "id": "Inside Climate News-3",
-      "type": "news",
-      "region": "Global",
-      "source": "Inside Climate News",
-      "date": "10 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Southern California Will Make 90 Percent of Water Cuts State Needs to Meet Colorado River Plan",
-      "summary": "LAS VEGAS—The Metropolitan Water District of Southern California announced Wednesday it will shoulder more than 90 percent of California&#8217;s cuts in water allocations from the Colorado River over the next two years.&...",
-      "url": "https://insideclimatenews.org/news/10122026/colorado-river-plan-southern-california-water-cuts/"
     },
     {
       "id": "paper-0",
