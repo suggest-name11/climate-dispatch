@@ -1,8 +1,19 @@
 {
-  "updatedAt": "2026-12-13T07:53:25.590Z",
+  "updatedAt": "2026-12-14T08:10:48.240Z",
   "news": [
     {
       "id": "Carbon Brief-0",
+      "type": "news",
+      "region": "Global",
+      "source": "Carbon Brief",
+      "date": "14 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China&#8217;s CO2",
+      "summary": "When the fall in China’s carbon dioxide (CO2) emissions accelerated in the third quarter of 2026, the most surprising factor&#8230;\nThe post Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China&#8217...",
+      "url": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2"
+    },
+    {
+      "id": "Carbon Brief-1",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -13,7 +24,7 @@
       "url": "https://www.carbonbrief.org/petroleum-mafia-what-drove-panamas-contrary-positions-at-cop31-and-shipping-talks"
     },
     {
-      "id": "Carbon Brief-1",
+      "id": "Carbon Brief-2",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -24,7 +35,7 @@
       "url": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people"
     },
     {
-      "id": "Carbon Brief-2",
+      "id": "Carbon Brief-3",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -33,17 +44,6 @@
       "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
       "summary": "Fossil-fuel importing nations looking for new oil-and-gas supplies from volatile international markets in the wake of the Hormuz crisis “reminds&#8230;\nThe post Seeking new fossil-fuel imports after Hormuz ‘like Stockhol...",
       "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol"
-    },
-    {
-      "id": "Carbon Brief-3",
-      "type": "news",
-      "region": "Global",
-      "source": "Carbon Brief",
-      "date": "08 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Explainer: How climate change is affecting the Earth’s ‘carbon sinks’",
-      "summary": "Every year, billions of tonnes of carbon move between the land, atmosphere and ocean in a set of processes called&#8230;\nThe post Explainer: How climate change is affecting the Earth’s ‘carbon sinks’ appeared first on Ca...",
-      "url": "https://interactive.carbonbrief.org/carbon-sinks-explainer/index.html"
     },
     {
       "id": "The Guardian UK-0",
@@ -74,9 +74,9 @@
       "source": "The Guardian UK",
       "date": "12 Dec 2026",
       "readTime": "4 min read",
-      "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
-      "summary": "&lt;p&gt;A historical deluge has restored Lake Manly and transformed the dry and cracked salt flats into a silvery mirror&lt;/p&gt;&lt;p&gt;Death Valley national park, famed for its dramatic and harsh desert landscapes, ...",
-      "url": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly"
+      "title": "‘It’s a climate war’: the Amazonian fire brigade fighting for the life of the forest and planet",
+      "summary": "&lt;p&gt;A volunteer firefighter movement is growing throughout the Amazon as Indigenous and riverine communities defend the rainforest &lt;/p&gt;&lt;p&gt;&lt;a href=\"https://guardian.ctdonate.org/\"&gt;• Donate to the 20...",
+      "url": "https://www.theguardian.com/society/2026/dec/12/amazonian-fire-brigade-fighting-rainforest"
     },
     {
       "id": "The Guardian UK-3",
@@ -85,12 +85,23 @@
       "source": "The Guardian UK",
       "date": "12 Dec 2026",
       "readTime": "4 min read",
-      "title": "‘It’s a climate war’: the Amazonian fire brigade fighting for the life of the forest and planet",
-      "summary": "&lt;p&gt;A volunteer firefighter movement is growing throughout the Amazon as Indigenous and riverine communities defend the rainforest &lt;/p&gt;&lt;p&gt;&lt;a href=\"https://guardian.ctdonate.org/\"&gt;• Donate to the 20...",
-      "url": "https://www.theguardian.com/society/2026/dec/12/amazonian-fire-brigade-fighting-rainforest"
+      "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
+      "summary": "&lt;p&gt;A historical deluge has restored Lake Manly and transformed the dry and cracked salt flats into a silvery mirror&lt;/p&gt;&lt;p&gt;Death Valley national park, famed for its dramatic and harsh desert landscapes, ...",
+      "url": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly"
     },
     {
       "id": "Inside Climate News-0",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "13 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Are California Factory Farms Routinely Skirting Air Pollution Laws?",
+      "summary": "Feeding the Beast: Fourth in a series about factory farms in America and lax regulation of California’s powerful and heavily polluting dairy industry.&#160; PIXLEY, Calif.—Guadalupe Lopez says she prays that her youngest...",
+      "url": "https://insideclimatenews.org/news/13122026/california-factory-farms-air-pollution/"
+    },
+    {
+      "id": "Inside Climate News-1",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -101,7 +112,7 @@
       "url": "https://insideclimatenews.org/news/12122026/southeast-asia-el-nino-haze/"
     },
     {
-      "id": "Inside Climate News-1",
+      "id": "Inside Climate News-2",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -112,7 +123,7 @@
       "url": "https://insideclimatenews.org/news/12122026/worlds-largest-wildlife-crossing/"
     },
     {
-      "id": "Inside Climate News-2",
+      "id": "Inside Climate News-3",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -121,17 +132,6 @@
       "title": "Long-Awaited Permits Would Allow Discharges of Treated Oilfield Waste in Texas Rivers",
       "summary": "Texas regulators released draft permits this week to treat oilfield wastewater, known as produced water, for discharge into the Pecos River watershed. The draft permits were issued to two Texas-based companies, Texas Pac...",
       "url": "https://insideclimatenews.org/news/11122026/texas-oilfield-waste-discharge-permits/"
-    },
-    {
-      "id": "Inside Climate News-3",
-      "type": "news",
-      "region": "Global",
-      "source": "Inside Climate News",
-      "date": "11 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Lakes Across the Globe Face an ‘Unprecedented’ Rate of Warming",
-      "summary": "Lakes worldwide are warming at a rate approximately 10 times faster now than average warming over the last 20,000 years, a study published Friday in the journal Science Advances concludes. The findings provide key contex...",
-      "url": "https://insideclimatenews.org/news/11122026/global-lakes-warming-at-unprecedented-rate/"
     },
     {
       "id": "paper-0",
