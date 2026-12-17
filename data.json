@@ -1,8 +1,19 @@
 {
-  "updatedAt": "2026-12-16T06:49:28.722Z",
+  "updatedAt": "2026-12-17T06:50:03.773Z",
   "news": [
     {
       "id": "Carbon Brief-0",
+      "type": "news",
+      "region": "Global",
+      "source": "Carbon Brief",
+      "date": "16 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
+      "summary": "The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including&#8230;\nThe post Climate change will drive ‘catastrophic’ mass coral bleaching over next six...",
+      "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months"
+    },
+    {
+      "id": "Carbon Brief-1",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -13,7 +24,7 @@
       "url": "https://www.carbonbrief.org/qa-why-china-is-joining-corsia-and-what-it-means-for-aviation-emissions"
     },
     {
-      "id": "Carbon Brief-1",
+      "id": "Carbon Brief-2",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -24,7 +35,7 @@
       "url": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2"
     },
     {
-      "id": "Carbon Brief-2",
+      "id": "Carbon Brief-3",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -35,103 +46,92 @@
       "url": "https://www.carbonbrief.org/petroleum-mafia-what-drove-panamas-contrary-positions-at-cop31-and-shipping-talks"
     },
     {
-      "id": "Carbon Brief-3",
-      "type": "news",
-      "region": "Global",
-      "source": "Carbon Brief",
-      "date": "10 Dec 2026",
-      "readTime": "4 min read",
-      "title": "UN land report: Five key takeaways for climate, food, nature and people",
-      "summary": "Land degradation and desertification pose a “grave and immediate threat” to people and nature, according to a new UN report.&#8230;\nThe post UN land report: Five key takeaways for climate, food, nature and people appeare...",
-      "url": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people"
-    },
-    {
       "id": "The Guardian UK-0",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "15 Dec 2026",
+      "date": "16 Dec 2026",
       "readTime": "4 min read",
-      "title": "Burnham urged to hold Covid-style briefing on scale of climate crisis",
-      "summary": "&lt;p&gt;Seventy-five MPs tell PM that expert-led briefing is best way to explain threat and encourage public to act&lt;/p&gt;&lt;p&gt;The government must “level with people” about the scale of the threat posed by climat...",
-      "url": "https://www.theguardian.com/environment/2026/dec/15/calls-for-burnham-covid-style-briefing-climate-crisis"
+      "title": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
+      "summary": "&lt;p&gt;Warning comes as climate breakdown and cyber-attacks pose serious and growing risks to food security&lt;/p&gt;&lt;p&gt;MPs say they are “deeply disturbed” to learn the UK government has no plan to deal with seve...",
+      "url": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions"
     },
     {
       "id": "The Guardian UK-1",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "14 Dec 2026",
+      "date": "16 Dec 2026",
       "readTime": "4 min read",
-      "title": "‘I know what it means to wake up without water’: the growing crisis of scarcity",
-      "summary": "&lt;p&gt;State officials, philanthropic leaders and civil society groups met to try to address issue of water access in developing world&lt;/p&gt;&lt;p&gt;“I’m standing here as a minister of water, without water in my ow...",
-      "url": "https://www.theguardian.com/environment/2026/dec/14/un-water-conference-scarcity-access"
+      "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+      "summary": "&lt;p&gt;At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a year&lt;/p&gt;&lt;p&gt;The galloping pace of new datacenter ...",
+      "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany"
     },
     {
       "id": "The Guardian UK-2",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "15 Dec 2026",
+      "date": "16 Dec 2026",
       "readTime": "4 min read",
-      "title": "Jumbo squid may invade California waters warmed by El Niño",
-      "summary": "&lt;p&gt;Scientists near Monterey Bay have spotted at least one large group of the voracious eaters, which can weigh as much as a small person&lt;/p&gt;&lt;p&gt;The last time a major El Niño warmed the waters off the coa...",
-      "url": "https://www.theguardian.com/environment/2026/dec/15/jumbo-squid-california-el-nino"
+      "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
+      "summary": "&lt;p&gt;Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more intense wildfires&lt;/p&gt;&lt;p&gt;Areas protected for wildlife and ...",
+      "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk"
     },
     {
       "id": "The Guardian UK-3",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "14 Dec 2026",
+      "date": "15 Dec 2026",
       "readTime": "4 min read",
-      "title": "Storks and kingfishers to feature on redesigned euro banknotes",
-      "summary": "&lt;p&gt;Wildlife-themed design wins European Central Bank contest, with new notes expected by 2031&lt;/p&gt;&lt;p&gt;White storks, kingfishers and northern gannets soaring over European waterways will grace new euro ban...",
-      "url": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes"
+      "title": "SNP stands in way of Burnham’s plan to water down UK electric vehicle target",
+      "summary": "&lt;p&gt;Exclusive: Proposals hang in the balance as they need approval from all UK legislatures to take effect&lt;/p&gt;&lt;p&gt;Andy Burnham’s plans to cut the UK’s electric vehicle targets have been left in the balanc...",
+      "url": "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets"
     },
     {
       "id": "Inside Climate News-0",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
-      "date": "15 Dec 2026",
+      "date": "16 Dec 2026",
       "readTime": "4 min read",
-      "title": "We Can Pull Off Climate Solutions",
-      "summary": "The Earth is heating up, species are going extinct and floods and fires are more destructive now than ever before. It can be hard to keep up with all of the novel ways in which climate change is mutating and the millions...",
-      "url": "https://insideclimatenews.org/news/15122026/we-can-pull-off-climate-solutions/"
+      "title": "Unprecedented Rainfall in Florida Leads to Persistent Flooding",
+      "summary": "Floodwaters in Florida are unlikely to recede anytime soon, after unprecedented rainfall in November and December. “There has never been anything like this before in recorded history,” said Alan Harris, emergency manager...",
+      "url": "https://insideclimatenews.org/news/16122026/florida-el-nino-record-rainfall/"
     },
     {
       "id": "Inside Climate News-1",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
-      "date": "15 Dec 2026",
+      "date": "16 Dec 2026",
       "readTime": "4 min read",
-      "title": "A Major UN Report Says Land Degradation Is a Threat to Food and Political Security",
-      "summary": "A group of independent scientists is sounding an urgent alarm for the planet’s agricultural lands, saying in a major new report that one-quarter of crop and pasturelands is now so degraded that those soil conditions impe...",
-      "url": "https://insideclimatenews.org/news/15122026/land-degradation-threatens-crops/"
+      "title": "Sen. Warren Revives $2 Trillion ‘Buy Green’ and ‘Build Green’ Proposals",
+      "summary": "As Democrats prepare to take control of Congress in the new year, some climate advocates on Capitol Hill are reviving a push for big direct federal investment in clean energy. Sen. Elizabeth Warren (D-Mass.), who will ho...",
+      "url": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals/"
     },
     {
       "id": "Inside Climate News-2",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
-      "date": "15 Dec 2026",
+      "date": "16 Dec 2026",
       "readTime": "4 min read",
-      "title": "Groups Vie to Save Rare Oregon Plant ‘In Desperate Need of Protection’",
-      "summary": "Botanist Mark Darrach watched as two tourists headed off-trail on Mount Howard, a peak in the Wallowa Mountains of northeast Oregon, this past June.&#160; The pair stepped through a portion of Greenman’s biscuitroot—what...",
-      "url": "https://insideclimatenews.org/news/14122026/oregon-greenmans-biscuitroot-endangered-species-petition/"
+      "title": "Nearly 1,000 People Could Be at Risk if Lake Purdy Dam Fails. Many Didn&#8217;t Know.",
+      "summary": "The Dam Next Door: Third in a partnership with WBHM and Birmingham Watch about structural stability and safety issues at the Lake Purdy Dam in Jefferson County, Alabama. Read part one and part two of the series.&#160; Ma...",
+      "url": "https://insideclimatenews.org/news/16122026/lake-purdy-dam-breach-resident-risk/"
     },
     {
       "id": "Inside Climate News-3",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
-      "date": "14 Dec 2026",
+      "date": "16 Dec 2026",
       "readTime": "4 min read",
-      "title": "El costo tóxico de quemar residuos plásticos",
-      "summary": "Read this article in English. Prisioneros del Plástico: Segunda parte de una serie sobre los daños a la salud y al medio ambiente que provoca la quema de plástico al aire libre en países con escasos recursos, como Guatem...",
-      "url": "https://insideclimatenews.org/news/14122026/el-costo-toxico-de-quemar-residuos-plasticos/"
+      "title": "The Loophole Fueling Overfishing and Crew Abuse at Sea",
+      "summary": "Inside a beachfront Pacific Island resort, teams of global bureaucrats haggled this month over tuna quotas and wildlife protections. A world away from the large, rusted open-ocean fishing boats they were discussing, they...",
+      "url": "https://insideclimatenews.org/news/16122026/loophole-fuels-overfishing-and-crew-abuse-issues/"
     },
     {
       "id": "paper-0",
@@ -171,15 +171,15 @@
       "id": "paper-2",
       "type": "paper",
       "region": "Global",
-      "source": "University of the Sunshine Coast",
-      "journal": "University of the Sunshine Coast",
+      "source": "UniSC Research Bank (University of the Sunshine Coast)",
+      "journal": "UniSC Research Bank (University of the Sunshine Coast)",
       "date": "2027-11-23",
       "readTime": "Paper + Summary",
       "title": "New Methodologies in Measuring Carbon Flux and Wetland Resilience to Climate Change – Implications for Blue Carbon Sequestration in Restoring Wetlands and the Impact of Sea Level Rise",
       "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
       "url": "https://doi.org/10.25907/01142",
       "aiSummary": {
-        "keyFinding": "Published in University of the Sunshine Coast (2027-11-23). Open the full DOI link to inspect datasets and methodology.",
+        "keyFinding": "Published in UniSC Research Bank (University of the Sunshine Coast) (2027-11-23). Open the full DOI link to inspect datasets and methodology.",
         "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
         "confidence": "Indexed via OpenAlex · 0 citations"
       }
@@ -308,10 +308,10 @@
       "platform": "Substack",
       "region": "Global",
       "avatar": "KH",
-      "timestamp": "14 Dec 2026",
-      "title": "How much of global warming is human-caused? More than 100 percent!",
-      "excerpt": "Part 1 of 2 &#8211; Why we know natural cycles aren&#8217;t responsible for climate change today...",
-      "url": "https://www.talkingclimate.ca/p/how-much-of-global-warming-is-human"
+      "timestamp": "16 Dec 2026",
+      "title": "Fun and not-so-fun climate facts",
+      "excerpt": "18 things you might not know about climate change, from everyday impacts to unexpected solutions...",
+      "url": "https://www.talkingclimate.ca/p/fun-and-not-so-fun-climate-facts"
     },
     {
       "id": "voice-Katharine Hayhoe-1",
@@ -320,10 +320,10 @@
       "platform": "Substack",
       "region": "Global",
       "avatar": "KH",
-      "timestamp": "11 Dec 2026",
-      "title": "[UN]Filtered with Xiye Bastida and Charitie Ropati",
-      "excerpt": "Watch now (66 mins) | Indigenous perspectives on the future of climate and water...",
-      "url": "https://www.talkingclimate.ca/p/unfiltered-with-xiye-bastida-and"
+      "timestamp": "16 Dec 2026",
+      "title": "Live with Katharine Hayhoe & Sammy Roth",
+      "excerpt": "A recording from Katharine Hayhoe's live video...",
+      "url": "https://www.talkingclimate.ca/p/live-with-katharine-hayhoe-and-sammy"
     },
     {
       "id": "voice-Ketan Joshi-0",
@@ -332,10 +332,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "15 Dec 2026",
+      "timestamp": "17 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "&#34;What we saw with BAAJA, then, was not a split in the climate movement, but a co-opting of it and of climate framing by Abundance and Abundance-aligned groups that wrapped a fossil fuel and data center bill meant to ...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n4q4yklaw22j"
+      "excerpt": "1m space data centres is as absurd as Mars colonies, but the goal isn&#39;t to make sense. The goal is to throw a kilo of cooked spaghetti at the wall and see what sticks. &#xA;&#xA;Big tech uses this strategy and those ...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n4tf5hqgcb2w"
     },
     {
       "id": "voice-Ketan Joshi-1",
@@ -346,8 +346,8 @@
       "avatar": "KJ",
       "timestamp": "15 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "&#34;I made a new [dashboard / website / substack post / data visualisation], go check it out&#34;...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n4pjuz3wuj24"
+      "excerpt": "&#34;What we saw with BAAJA, then, was not a split in the climate movement, but a co-opting of it and of climate framing by Abundance and Abundance-aligned groups that wrapped a fossil fuel and data center bill meant to ...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n4q4yklaw22j"
     }
   ]
 }
