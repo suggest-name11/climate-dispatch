@@ -1,8 +1,19 @@
 {
-  "updatedAt": "2026-12-17T06:50:03.773Z",
+  "updatedAt": "2026-12-18T06:49:36.896Z",
   "news": [
     {
       "id": "Carbon Brief-0",
+      "type": "news",
+      "region": "Global",
+      "source": "Carbon Brief",
+      "date": "17 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Q&#038;A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
+      "summary": "UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security”&#8230;\nThe post Q&amp;A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and n...",
+      "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature"
+    },
+    {
+      "id": "Carbon Brief-1",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -13,7 +24,7 @@
       "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months"
     },
     {
-      "id": "Carbon Brief-1",
+      "id": "Carbon Brief-2",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -24,7 +35,7 @@
       "url": "https://www.carbonbrief.org/qa-why-china-is-joining-corsia-and-what-it-means-for-aviation-emissions"
     },
     {
-      "id": "Carbon Brief-2",
+      "id": "Carbon Brief-3",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -35,92 +46,81 @@
       "url": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2"
     },
     {
-      "id": "Carbon Brief-3",
-      "type": "news",
-      "region": "Global",
-      "source": "Carbon Brief",
-      "date": "11 Dec 2026",
-      "readTime": "4 min read",
-      "title": "‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks?",
-      "summary": "Panamanian environment minister Juan Carlos Navarro earned international praise for calling out the “petroleum mafia” at the COP31 climate summit.&#160;&#8230;\nThe post ‘Petroleum mafia’: What drove Panama’s contrary pos...",
-      "url": "https://www.carbonbrief.org/petroleum-mafia-what-drove-panamas-contrary-positions-at-cop31-and-shipping-talks"
-    },
-    {
       "id": "The Guardian UK-0",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "16 Dec 2026",
+      "date": "17 Dec 2026",
       "readTime": "4 min read",
-      "title": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
-      "summary": "&lt;p&gt;Warning comes as climate breakdown and cyber-attacks pose serious and growing risks to food security&lt;/p&gt;&lt;p&gt;MPs say they are “deeply disturbed” to learn the UK government has no plan to deal with seve...",
-      "url": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions"
+      "title": "2026 likely to have been UK’s hottest year on record, Met Office says",
+      "summary": "&lt;p&gt;Average mean temperature expected to be about 10.25C, beating record set last year&lt;/p&gt;&lt;p&gt;This year will be the UK’s warmest since records began in 1884, the Met Office predicted on Thursday, as scien...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts"
     },
     {
       "id": "The Guardian UK-1",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "16 Dec 2026",
+      "date": "17 Dec 2026",
       "readTime": "4 min read",
-      "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
-      "summary": "&lt;p&gt;At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a year&lt;/p&gt;&lt;p&gt;The galloping pace of new datacenter ...",
-      "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany"
+      "title": "Thames Water deliberately underinvested for years causing serious pollution, court rules",
+      "summary": "&lt;p&gt;Judge dismisses company’s attempt to blame series of environmental sewage events on regulator Ofwat&lt;/p&gt;&lt;p&gt;Thames Water deliberately underinvested in its ageing infrastructure over&lt;strong&gt; &lt;/...",
+      "url": "https://www.theguardian.com/business/2026/dec/17/thames-water-deliberately-underinvested-pollution-court-rules-ofwat"
     },
     {
       "id": "The Guardian UK-2",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "16 Dec 2026",
+      "date": "17 Dec 2026",
       "readTime": "4 min read",
-      "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
-      "summary": "&lt;p&gt;Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more intense wildfires&lt;/p&gt;&lt;p&gt;Areas protected for wildlife and ...",
-      "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk"
+      "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
+      "summary": "&lt;p&gt;Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Get our &lt;a href=\"https://www.thegua...",
+      "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event"
     },
     {
       "id": "The Guardian UK-3",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "15 Dec 2026",
+      "date": "17 Dec 2026",
       "readTime": "4 min read",
-      "title": "SNP stands in way of Burnham’s plan to water down UK electric vehicle target",
-      "summary": "&lt;p&gt;Exclusive: Proposals hang in the balance as they need approval from all UK legislatures to take effect&lt;/p&gt;&lt;p&gt;Andy Burnham’s plans to cut the UK’s electric vehicle targets have been left in the balanc...",
-      "url": "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets"
+      "title": "‘Mini-fracked’ gas could power Yorkshire datacentre despite fracking ban",
+      "summary": "&lt;p&gt;Permission granted for ‘proppant squeeze’ in West Newton despite local council voting unanimously against the plans&lt;/p&gt;&lt;p&gt;Permission has been granted for “mini-fracking” of gas on the site of a poten...",
+      "url": "https://www.theguardian.com/environment/2026/dec/17/west-newton-yorkshire-datacentre-bitcoin-fracking-ban"
     },
     {
       "id": "Inside Climate News-0",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
-      "date": "16 Dec 2026",
+      "date": "17 Dec 2026",
       "readTime": "4 min read",
-      "title": "Unprecedented Rainfall in Florida Leads to Persistent Flooding",
-      "summary": "Floodwaters in Florida are unlikely to recede anytime soon, after unprecedented rainfall in November and December. “There has never been anything like this before in recorded history,” said Alan Harris, emergency manager...",
-      "url": "https://insideclimatenews.org/news/16122026/florida-el-nino-record-rainfall/"
+      "title": "Georgia Regulators Are Beginning to Push Back on Data Center Boom",
+      "summary": "Georgia has become one of the country’s leading markets for data center development, and the industry’s growth shows little sign of slowing. But growing concerns over electricity costs and the demands of powering the ind...",
+      "url": "https://insideclimatenews.org/news/17122026/georgia-regulators-consider-data-center-moratorium/"
     },
     {
       "id": "Inside Climate News-1",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
-      "date": "16 Dec 2026",
+      "date": "17 Dec 2026",
       "readTime": "4 min read",
-      "title": "Sen. Warren Revives $2 Trillion ‘Buy Green’ and ‘Build Green’ Proposals",
-      "summary": "As Democrats prepare to take control of Congress in the new year, some climate advocates on Capitol Hill are reviving a push for big direct federal investment in clean energy. Sen. Elizabeth Warren (D-Mass.), who will ho...",
-      "url": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals/"
+      "title": "Closing the Book on a Tough Year for Rooftop Solar",
+      "summary": "For many rooftop solar companies, the best thing about 2026 is that it’s almost over. Tariffs, rising interest rates and a phaseout of tax credits have combined to make this year the worst of this decade for new generati...",
+      "url": "https://insideclimatenews.org/news/17122026/inside-clean-energy-rooftop-solar-tough-year/"
     },
     {
       "id": "Inside Climate News-2",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
-      "date": "16 Dec 2026",
+      "date": "17 Dec 2026",
       "readTime": "4 min read",
-      "title": "Nearly 1,000 People Could Be at Risk if Lake Purdy Dam Fails. Many Didn&#8217;t Know.",
-      "summary": "The Dam Next Door: Third in a partnership with WBHM and Birmingham Watch about structural stability and safety issues at the Lake Purdy Dam in Jefferson County, Alabama. Read part one and part two of the series.&#160; Ma...",
-      "url": "https://insideclimatenews.org/news/16122026/lake-purdy-dam-breach-resident-risk/"
+      "title": "Trump Aims to Cement Lax Methane Rules for Oil and Gas",
+      "summary": "Even oil companies have acknowledged a need for rules on handling methane, the main component of natural gas and a significant driver of global warming. If written the right way, they’d be good for business. Yet, at the ...",
+      "url": "https://insideclimatenews.org/news/17122026/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
     },
     {
       "id": "Inside Climate News-3",
@@ -129,9 +129,9 @@
       "source": "Inside Climate News",
       "date": "16 Dec 2026",
       "readTime": "4 min read",
-      "title": "The Loophole Fueling Overfishing and Crew Abuse at Sea",
-      "summary": "Inside a beachfront Pacific Island resort, teams of global bureaucrats haggled this month over tuna quotas and wildlife protections. A world away from the large, rusted open-ocean fishing boats they were discussing, they...",
-      "url": "https://insideclimatenews.org/news/16122026/loophole-fuels-overfishing-and-crew-abuse-issues/"
+      "title": "Unprecedented Rainfall in Florida Leads to Persistent Flooding",
+      "summary": "Floodwaters in Florida are unlikely to recede anytime soon, after unprecedented rainfall in November and December. “There has never been anything like this before in recorded history,” said Alan Harris, emergency manager...",
+      "url": "https://insideclimatenews.org/news/16122026/florida-el-nino-record-rainfall/"
     },
     {
       "id": "paper-0",
@@ -334,8 +334,8 @@
       "avatar": "KJ",
       "timestamp": "17 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "1m space data centres is as absurd as Mars colonies, but the goal isn&#39;t to make sense. The goal is to throw a kilo of cooked spaghetti at the wall and see what sticks. &#xA;&#xA;Big tech uses this strategy and those ...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n4tf5hqgcb2w"
+      "excerpt": "Great to see my analysis of Amazon&#39;s deeply strange new &#34;climate target&#34; covered in Financial Times&#39; Moral Money newsletter (Simon Mundy), which you can read here: https://www.ft.com/content/428f9fe5-a88e...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n4vbmtzglm2c"
     },
     {
       "id": "voice-Ketan Joshi-1",
@@ -344,10 +344,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "15 Dec 2026",
+      "timestamp": "17 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "&#34;What we saw with BAAJA, then, was not a split in the climate movement, but a co-opting of it and of climate framing by Abundance and Abundance-aligned groups that wrapped a fossil fuel and data center bill meant to ...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n4q4yklaw22j"
+      "excerpt": "This is a good post. It is very far from pragmatic to argue that a safety threat / engineering failure in energy should be dealt with through circumstance and free-market ideology&#xA;&#xA;There is a basic urgency to sto...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n4v7cr7yps2o"
     }
   ]
 }
