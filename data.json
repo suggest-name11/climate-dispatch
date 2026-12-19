@@ -1,8 +1,30 @@
 {
-  "updatedAt": "2026-12-18T06:49:36.896Z",
+  "updatedAt": "2026-12-19T06:42:24.463Z",
   "news": [
     {
       "id": "Carbon Brief-0",
+      "type": "news",
+      "region": "Global",
+      "source": "Carbon Brief",
+      "date": "18 Dec 2026",
+      "readTime": "4 min read",
+      "title": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
+      "summary": "The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035.&#160; The&#8230;\nThe post What the Democratic Republic of the Congo’s 2035 climate pledge means for forests  appe...",
+      "url": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests"
+    },
+    {
+      "id": "Carbon Brief-1",
+      "type": "news",
+      "region": "Global",
+      "source": "Carbon Brief",
+      "date": "18 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Revealed: UK falls £170m short of forest-finance pledge – after claiming it was ‘exceeded’",
+      "summary": "The UK has fallen nearly £170m short of a funding pledge to protect forests in developing countries, according to data&#8230;\nThe post Revealed: UK falls £170m short of forest-finance pledge – after claiming it was ‘exce...",
+      "url": "https://www.carbonbrief.org/revealed-uk-falls-170m-short-of-forest-finance-pledge-after-claiming-it-was-exceeded"
+    },
+    {
+      "id": "Carbon Brief-2",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -13,7 +35,7 @@
       "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature"
     },
     {
-      "id": "Carbon Brief-1",
+      "id": "Carbon Brief-3",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -24,114 +46,92 @@
       "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months"
     },
     {
-      "id": "Carbon Brief-2",
-      "type": "news",
-      "region": "Global",
-      "source": "Carbon Brief",
-      "date": "15 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Q&#038;A: Why China is joining ‘Corsia’ – and what it means for aviation emissions",
-      "summary": "China’s aviation regulator has announced that the country will participate in global efforts to offset international flight emissions in 2027-2029.&#8230;\nThe post Q&amp;A: Why China is joining ‘Corsia’ – and what it mea...",
-      "url": "https://www.carbonbrief.org/qa-why-china-is-joining-corsia-and-what-it-means-for-aviation-emissions"
-    },
-    {
-      "id": "Carbon Brief-3",
-      "type": "news",
-      "region": "Global",
-      "source": "Carbon Brief",
-      "date": "14 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China&#8217;s CO2",
-      "summary": "When the fall in China’s carbon dioxide (CO2) emissions accelerated in the third quarter of 2026, the most surprising factor&#8230;\nThe post Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China&#8217...",
-      "url": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2"
-    },
-    {
       "id": "The Guardian UK-0",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "17 Dec 2026",
+      "date": "18 Dec 2026",
       "readTime": "4 min read",
-      "title": "2026 likely to have been UK’s hottest year on record, Met Office says",
-      "summary": "&lt;p&gt;Average mean temperature expected to be about 10.25C, beating record set last year&lt;/p&gt;&lt;p&gt;This year will be the UK’s warmest since records began in 1884, the Met Office predicted on Thursday, as scien...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts"
+      "title": "Plenty to cheer for climate in 10-year plan but key questions left unanswered",
+      "summary": "&lt;p&gt;Plans on energy and low-carbon housing are welcome but there is little mention of net zero or nature&lt;/p&gt;&lt;p&gt;Cutting energy bills, building low-carbon council houses, reducing train fares and helping N...",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/10-year-plan-climate-environment-nature"
     },
     {
       "id": "The Guardian UK-1",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "17 Dec 2026",
+      "date": "18 Dec 2026",
       "readTime": "4 min read",
-      "title": "Thames Water deliberately underinvested for years causing serious pollution, court rules",
-      "summary": "&lt;p&gt;Judge dismisses company’s attempt to blame series of environmental sewage events on regulator Ofwat&lt;/p&gt;&lt;p&gt;Thames Water deliberately underinvested in its ageing infrastructure over&lt;strong&gt; &lt;/...",
-      "url": "https://www.theguardian.com/business/2026/dec/17/thames-water-deliberately-underinvested-pollution-court-rules-ofwat"
+      "title": "‘Worst dengue season in history’: El Niño fuels health emergency in Peru",
+      "summary": "&lt;p&gt;Hospitals near breaking point as extreme heat and floods create perfect conditions for mosquito-borne disease&lt;/p&gt;&lt;p&gt;Recovering from a serious bout of dengue fever in one of Peru’s major hospitals, Ke...",
+      "url": "https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito"
     },
     {
       "id": "The Guardian UK-2",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "17 Dec 2026",
+      "date": "18 Dec 2026",
       "readTime": "4 min read",
-      "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
-      "summary": "&lt;p&gt;Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Get our &lt;a href=\"https://www.thegua...",
-      "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event"
+      "title": "Billionaire’s £40m land gift paves way for vast rewilding reserve in Scotland",
+      "summary": "&lt;p&gt;Donation from financier Alex Gerko will enable Scottish Wildlife Trust to restore woodland, peatland and salmon rivers across four estates&lt;/p&gt;&lt;p&gt;A rewilding charity hopes to create one of the UK’s la...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland"
     },
     {
       "id": "The Guardian UK-3",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "17 Dec 2026",
+      "date": "18 Dec 2026",
       "readTime": "4 min read",
-      "title": "‘Mini-fracked’ gas could power Yorkshire datacentre despite fracking ban",
-      "summary": "&lt;p&gt;Permission granted for ‘proppant squeeze’ in West Newton despite local council voting unanimously against the plans&lt;/p&gt;&lt;p&gt;Permission has been granted for “mini-fracking” of gas on the site of a poten...",
-      "url": "https://www.theguardian.com/environment/2026/dec/17/west-newton-yorkshire-datacentre-bitcoin-fracking-ban"
+      "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
+      "summary": "&lt;p&gt;Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people&lt;/p&gt;&lt;p&gt;A big storm system swept across the eastern US on Monday and Tuesday, bringing heav...",
+      "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake"
     },
     {
       "id": "Inside Climate News-0",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
-      "date": "17 Dec 2026",
+      "date": "18 Dec 2026",
       "readTime": "4 min read",
-      "title": "Georgia Regulators Are Beginning to Push Back on Data Center Boom",
-      "summary": "Georgia has become one of the country’s leading markets for data center development, and the industry’s growth shows little sign of slowing. But growing concerns over electricity costs and the demands of powering the ind...",
-      "url": "https://insideclimatenews.org/news/17122026/georgia-regulators-consider-data-center-moratorium/"
+      "title": "Divided Arizona Utility Regulators Pass Major Rate Increase Requested by Arizona Public Service",
+      "summary": "PHOENIX—The Arizona Corporation Commission voted Thursday to allow Arizona Public Service to raise the rates it charges its roughly 1.4 million customers and granted the utility the ability to annually raise rates withou...",
+      "url": "https://insideclimatenews.org/news/18122026/arizona-utility-major-rate-increase/"
     },
     {
       "id": "Inside Climate News-1",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
-      "date": "17 Dec 2026",
+      "date": "18 Dec 2026",
       "readTime": "4 min read",
-      "title": "Closing the Book on a Tough Year for Rooftop Solar",
-      "summary": "For many rooftop solar companies, the best thing about 2026 is that it’s almost over. Tariffs, rising interest rates and a phaseout of tax credits have combined to make this year the worst of this decade for new generati...",
-      "url": "https://insideclimatenews.org/news/17122026/inside-clean-energy-rooftop-solar-tough-year/"
+      "title": "Commercial Deep-Sea Mining Moves One Step Closer to Reality",
+      "summary": "The Trump administration has cleared a first-of-its-kind hurdle to scour the Pacific Ocean seabed for increasingly coveted, metal-rich rocks. The National Oceanic and Atmospheric Administration certified a deep-sea minin...",
+      "url": "https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan/"
     },
     {
       "id": "Inside Climate News-2",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
-      "date": "17 Dec 2026",
+      "date": "18 Dec 2026",
       "readTime": "4 min read",
-      "title": "Trump Aims to Cement Lax Methane Rules for Oil and Gas",
-      "summary": "Even oil companies have acknowledged a need for rules on handling methane, the main component of natural gas and a significant driver of global warming. If written the right way, they’d be good for business. Yet, at the ...",
-      "url": "https://insideclimatenews.org/news/17122026/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
+      "title": "Climate Fund of Last Resort Approves First Grants for Developing Nations",
+      "summary": "Developing countries have pushed for decades to have wealthy nations help them pay the costs they are facing from climate change. This week marked a historic—though very small—step in that direction. The United Nations F...",
+      "url": "https://insideclimatenews.org/news/18122026/un-loss-damage-fund-approves-first-grants-for-developing-nations/"
     },
     {
       "id": "Inside Climate News-3",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
-      "date": "16 Dec 2026",
+      "date": "18 Dec 2026",
       "readTime": "4 min read",
-      "title": "Unprecedented Rainfall in Florida Leads to Persistent Flooding",
-      "summary": "Floodwaters in Florida are unlikely to recede anytime soon, after unprecedented rainfall in November and December. “There has never been anything like this before in recorded history,” said Alan Harris, emergency manager...",
-      "url": "https://insideclimatenews.org/news/16122026/florida-el-nino-record-rainfall/"
+      "title": "Alabama Regulators Wrote New Data Center Rules. Average Alabamians Had Little Say.",
+      "summary": "Wired for Profit: Seventh in a series about Alabama Power’s influence over electric rates, renewable energy, pollution and politics in the Yellowhammer State. Lucille Kimble-Foster was determined.&#160; A longtime nurse ...",
+      "url": "https://insideclimatenews.org/news/18122026/alabama-residents-left-out-of-new-data-center-rules/"
     },
     {
       "id": "paper-0",
@@ -332,10 +332,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "17 Dec 2026",
+      "timestamp": "18 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "Great to see my analysis of Amazon&#39;s deeply strange new &#34;climate target&#34; covered in Financial Times&#39; Moral Money newsletter (Simon Mundy), which you can read here: https://www.ft.com/content/428f9fe5-a88e...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n4vbmtzglm2c"
+      "excerpt": "Thank you Simon Clark for covering my Climate Action Against Disinformation chapter quantifying the climate damage from big tech discarding their climate promises! &#xA;&#xA;Watch the vid: https://www.youtube.com/shorts/...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n4whdmx3fq2a"
     },
     {
       "id": "voice-Ketan Joshi-1",
@@ -346,8 +346,8 @@
       "avatar": "KJ",
       "timestamp": "17 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "This is a good post. It is very far from pragmatic to argue that a safety threat / engineering failure in energy should be dealt with through circumstance and free-market ideology&#xA;&#xA;There is a basic urgency to sto...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n4v7cr7yps2o"
+      "excerpt": "Great to see my analysis of Amazon&#39;s deeply strange new &#34;climate target&#34; covered in Financial Times&#39; Moral Money newsletter (Simon Mundy), which you can read here: https://www.ft.com/content/428f9fe5-a88e...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n4vbmtzglm2c"
     }
   ]
 }
