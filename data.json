@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T06:42:24.463Z",
+  "updatedAt": "2026-12-20T06:45:04.804Z",
   "news": [
     {
       "id": "Carbon Brief-0",
@@ -50,22 +50,22 @@
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "18 Dec 2026",
+      "date": "19 Dec 2026",
       "readTime": "4 min read",
-      "title": "Plenty to cheer for climate in 10-year plan but key questions left unanswered",
-      "summary": "&lt;p&gt;Plans on energy and low-carbon housing are welcome but there is little mention of net zero or nature&lt;/p&gt;&lt;p&gt;Cutting energy bills, building low-carbon council houses, reducing train fares and helping N...",
-      "url": "https://www.theguardian.com/environment/2026/dec/18/10-year-plan-climate-environment-nature"
+      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "summary": "&lt;p&gt;Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay&lt;/p&gt;&lt;p&gt;A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 ho...",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
     },
     {
       "id": "The Guardian UK-1",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "18 Dec 2026",
+      "date": "19 Dec 2026",
       "readTime": "4 min read",
-      "title": "‘Worst dengue season in history’: El Niño fuels health emergency in Peru",
-      "summary": "&lt;p&gt;Hospitals near breaking point as extreme heat and floods create perfect conditions for mosquito-borne disease&lt;/p&gt;&lt;p&gt;Recovering from a serious bout of dengue fever in one of Peru’s major hospitals, Ke...",
-      "url": "https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito"
+      "title": "Tell-tail signs: urban fox monitoring app aims to map their comings and goings",
+      "summary": "&lt;p&gt;Hannah Usher became fascinated with the animals after moving to London and hopes Fox O’Clock will change their ‘sly’ reputation&lt;/p&gt;&lt;p&gt;When Hannah Usher heard that Wonky Tail, an affectionately named ...",
+      "url": "https://www.theguardian.com/environment/2026/dec/19/urban-fox-monitoring-app-map"
     },
     {
       "id": "The Guardian UK-2",
@@ -74,23 +74,34 @@
       "source": "The Guardian UK",
       "date": "18 Dec 2026",
       "readTime": "4 min read",
-      "title": "Billionaire’s £40m land gift paves way for vast rewilding reserve in Scotland",
-      "summary": "&lt;p&gt;Donation from financier Alex Gerko will enable Scottish Wildlife Trust to restore woodland, peatland and salmon rivers across four estates&lt;/p&gt;&lt;p&gt;A rewilding charity hopes to create one of the UK’s la...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland"
+      "title": "Scientists discover first new land mammal in the US for 88 years",
+      "summary": "&lt;p&gt;Tiny shrew has probably been around since Pleistocene era, scientists say, and is thriving in Colorado mountains&lt;/p&gt;&lt;p&gt;Scientists have discovered the first new US land mammal in more than 80 years – ...",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered"
     },
     {
       "id": "The Guardian UK-3",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "18 Dec 2026",
+      "date": "19 Dec 2026",
       "readTime": "4 min read",
-      "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
-      "summary": "&lt;p&gt;Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people&lt;/p&gt;&lt;p&gt;A big storm system swept across the eastern US on Monday and Tuesday, bringing heav...",
-      "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake"
+      "title": "Country diary: As a vicar, mid-December is the calm before the Christmas storm | Rev Simon Lockett",
+      "summary": "&lt;p&gt;&lt;strong&gt;Golden Valley, Herefordshire:&lt;/strong&gt; The last few weeks have been a whirlwind of preparation, before the flurry of services begins&lt;/p&gt;&lt;p&gt;As I write, I am in the lull. Soon the l...",
+      "url": "https://www.theguardian.com/environment/2026/dec/19/country-diary-as-a-vicar-mid-december-is-the-calm-before-the-christmas-storm"
     },
     {
       "id": "Inside Climate News-0",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "19 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Alabama’s Attorney General Is the State’s Utility Ratepayer Advocate—but the State Hasn’t Delivered Required Funding for 13 Years",
+      "summary": "Wired for Profit: Eighth in a series about Alabama Power’s influence over electric rates, renewable energy, pollution and politics in the Yellowhammer State. Earlier this year, the Alabama attorney general’s office spent...",
+      "url": "https://insideclimatenews.org/news/19122026/alabama-attorney-general-utility-advocate-funding/"
+    },
+    {
+      "id": "Inside Climate News-1",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -101,7 +112,7 @@
       "url": "https://insideclimatenews.org/news/18122026/arizona-utility-major-rate-increase/"
     },
     {
-      "id": "Inside Climate News-1",
+      "id": "Inside Climate News-2",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -112,7 +123,7 @@
       "url": "https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan/"
     },
     {
-      "id": "Inside Climate News-2",
+      "id": "Inside Climate News-3",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -121,17 +132,6 @@
       "title": "Climate Fund of Last Resort Approves First Grants for Developing Nations",
       "summary": "Developing countries have pushed for decades to have wealthy nations help them pay the costs they are facing from climate change. This week marked a historic—though very small—step in that direction. The United Nations F...",
       "url": "https://insideclimatenews.org/news/18122026/un-loss-damage-fund-approves-first-grants-for-developing-nations/"
-    },
-    {
-      "id": "Inside Climate News-3",
-      "type": "news",
-      "region": "Global",
-      "source": "Inside Climate News",
-      "date": "18 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Alabama Regulators Wrote New Data Center Rules. Average Alabamians Had Little Say.",
-      "summary": "Wired for Profit: Seventh in a series about Alabama Power’s influence over electric rates, renewable energy, pollution and politics in the Yellowhammer State. Lucille Kimble-Foster was determined.&#160; A longtime nurse ...",
-      "url": "https://insideclimatenews.org/news/18122026/alabama-residents-left-out-of-new-data-center-rules/"
     },
     {
       "id": "paper-0",
