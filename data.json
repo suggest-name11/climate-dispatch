@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T06:45:04.804Z",
+  "updatedAt": "2026-12-21T07:12:34.421Z",
   "news": [
     {
       "id": "Carbon Brief-0",
@@ -50,6 +50,17 @@
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
+      "date": "20 Dec 2026",
+      "readTime": "4 min read",
+      "title": "EV owners on how ditching petrol has improved their finances: ‘It’s a huge saving’",
+      "summary": "&lt;p&gt;Drivers say lower charging prices have eased cost of living pressure, but the UK government may still slash ZEV target&lt;/p&gt;&lt;p&gt;“We don’t pay road tax, we don’t pay certain congestion charges and we als...",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/ev-electric-cars-ditching-petrol-improved-finances-save-money"
+    },
+    {
+      "id": "The Guardian UK-1",
+      "type": "news",
+      "region": "UK",
+      "source": "The Guardian UK",
       "date": "19 Dec 2026",
       "readTime": "4 min read",
       "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
@@ -57,7 +68,7 @@
       "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
     },
     {
-      "id": "The Guardian UK-1",
+      "id": "The Guardian UK-2",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
@@ -68,7 +79,7 @@
       "url": "https://www.theguardian.com/environment/2026/dec/19/urban-fox-monitoring-app-map"
     },
     {
-      "id": "The Guardian UK-2",
+      "id": "The Guardian UK-3",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
@@ -79,18 +90,29 @@
       "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered"
     },
     {
-      "id": "The Guardian UK-3",
+      "id": "Inside Climate News-0",
       "type": "news",
-      "region": "UK",
-      "source": "The Guardian UK",
-      "date": "19 Dec 2026",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "20 Dec 2026",
       "readTime": "4 min read",
-      "title": "Country diary: As a vicar, mid-December is the calm before the Christmas storm | Rev Simon Lockett",
-      "summary": "&lt;p&gt;&lt;strong&gt;Golden Valley, Herefordshire:&lt;/strong&gt; The last few weeks have been a whirlwind of preparation, before the flurry of services begins&lt;/p&gt;&lt;p&gt;As I write, I am in the lull. Soon the l...",
-      "url": "https://www.theguardian.com/environment/2026/dec/19/country-diary-as-a-vicar-mid-december-is-the-calm-before-the-christmas-storm"
+      "title": "The Federal Government Has the Power to Rescue Animals From Abuse. Why Do Officials Rarely Use It?",
+      "summary": "It was just after midnight and 5-year-old Havok was dying.&#160; The young beluga whale showed signs of distress for several hours in his tank at a Connecticut aquarium: rolling more than 40 times, flipping upside down a...",
+      "url": "https://insideclimatenews.org/news/20122026/federal-regulators-fail-to-enforce-animal-welfare-act/"
     },
     {
-      "id": "Inside Climate News-0",
+      "id": "Inside Climate News-1",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "20 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Texas Companies Report ‘Significant Reductions’ in Unpermitted Air Pollution",
+      "summary": "Oil and gas companies and other industrial plant operators in Texas reported far fewer instances of unpermitted pollution emissions caused by equipment malfunctions or system failures from fiscal year 2023 to 2025, accor...",
+      "url": "https://insideclimatenews.org/news/20122026/texas-unpermitted-air-pollution-decline/"
+    },
+    {
+      "id": "Inside Climate News-2",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -101,7 +123,7 @@
       "url": "https://insideclimatenews.org/news/19122026/alabama-attorney-general-utility-advocate-funding/"
     },
     {
-      "id": "Inside Climate News-1",
+      "id": "Inside Climate News-3",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -110,28 +132,6 @@
       "title": "Divided Arizona Utility Regulators Pass Major Rate Increase Requested by Arizona Public Service",
       "summary": "PHOENIX—The Arizona Corporation Commission voted Thursday to allow Arizona Public Service to raise the rates it charges its roughly 1.4 million customers and granted the utility the ability to annually raise rates withou...",
       "url": "https://insideclimatenews.org/news/18122026/arizona-utility-major-rate-increase/"
-    },
-    {
-      "id": "Inside Climate News-2",
-      "type": "news",
-      "region": "Global",
-      "source": "Inside Climate News",
-      "date": "18 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Commercial Deep-Sea Mining Moves One Step Closer to Reality",
-      "summary": "The Trump administration has cleared a first-of-its-kind hurdle to scour the Pacific Ocean seabed for increasingly coveted, metal-rich rocks. The National Oceanic and Atmospheric Administration certified a deep-sea minin...",
-      "url": "https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan/"
-    },
-    {
-      "id": "Inside Climate News-3",
-      "type": "news",
-      "region": "Global",
-      "source": "Inside Climate News",
-      "date": "18 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Climate Fund of Last Resort Approves First Grants for Developing Nations",
-      "summary": "Developing countries have pushed for decades to have wealthy nations help them pay the costs they are facing from climate change. This week marked a historic—though very small—step in that direction. The United Nations F...",
-      "url": "https://insideclimatenews.org/news/18122026/un-loss-damage-fund-approves-first-grants-for-developing-nations/"
     },
     {
       "id": "paper-0",
