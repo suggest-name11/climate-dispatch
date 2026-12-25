@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T06:55:06.562Z",
+  "updatedAt": "2026-12-25T06:56:59.902Z",
   "news": [
     {
       "id": "Carbon Brief-0",
@@ -50,47 +50,69 @@
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "22 Dec 2026",
+      "date": "24 Dec 2026",
       "readTime": "4 min read",
-      "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
-      "summary": "&lt;p&gt;Exclusive: Treasury warns liabilities for England and Wales’s water sector will be added to government balance sheet&lt;/p&gt;&lt;p&gt;Greater state control of water companies and tough new rules are likely to b...",
-      "url": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told"
+      "title": "Charity plans to restore Devon rainforest ‘where wildlife doesn’t just survive but thrives’",
+      "summary": "&lt;p&gt;Devon Wildlife Trust given first option to buy 50-hectare Muxworthy site in Exmoor national park, where it proposes to plant 39,000 trees&lt;/p&gt;&lt;p&gt;A wooded ravine in Exmoor national park could become a ...",
+      "url": "https://www.theguardian.com/environment/2026/dec/24/devon-plans-for-39000-trees-to-restore-rainforest"
     },
     {
       "id": "The Guardian UK-1",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "23 Dec 2026",
+      "date": "24 Dec 2026",
       "readTime": "4 min read",
-      "title": "‘What has been achieved is remarkable’: has an English seaside town found the answer to tackling children’s mental health?",
-      "summary": "&lt;p&gt;Thrive Fleetwood, a community-led initiative, has seen the number of A&amp;amp;E attendances for mental health in under-16s in the Lancashire town drop by 59%&lt;/p&gt;&lt;p&gt;Tommy Turner would not recommend h...",
-      "url": "https://www.theguardian.com/environment/2026/dec/23/english-seaside-town-childrens-mental-health-thrive-fleetwood"
+      "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
+      "summary": "&lt;p&gt;Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costs&lt;/p&gt;&lt;p&gt;Sending &lt;a href=\"https://www.theguardian.com/us-news/datacente...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms"
     },
     {
       "id": "The Guardian UK-2",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "23 Dec 2026",
+      "date": "24 Dec 2026",
       "readTime": "4 min read",
-      "title": "‘Feisty little things’: chiffchaffs adapt to warmer winters – by moving to Scotland",
-      "summary": "&lt;p&gt;Songbird’s numbers have risen 1,400% in past 30 years, in what RSPB says is nonetheless a concerning trend&lt;/p&gt;&lt;p&gt;Chiffchaff populations have increased by more than 1,400% in Scotland over the past 30...",
-      "url": "https://www.theguardian.com/environment/2026/dec/23/chiffchaffs-scotland-warmer-winters-climate-crisis"
+      "title": "Curb chemicals linked to infertility, cancer and brain damage, UN urges",
+      "summary": "&lt;p&gt;Endocrine-disrupting chemicals are having disastrous impact on human health, says UN environment chief&lt;/p&gt;&lt;p&gt;The UN environment chief has called for urgent action to curb the production of chemicals ...",
+      "url": "https://www.theguardian.com/business/2026/dec/24/endocrine-disrupting-chemicals-infertility-cancer-brain-damage-children-un-report"
     },
     {
       "id": "The Guardian UK-3",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "23 Dec 2026",
+      "date": "24 Dec 2026",
       "readTime": "4 min read",
-      "title": "What happened when one of Scotland’s most deprived towns built a community-owned wind turbine?",
-      "summary": "&lt;p&gt;After a decade of hurdles, Kilbirnie in North Ayrshire has built the country’s first subsidy-free turbine, forecast to earn £15m over 25 years&lt;/p&gt;&lt;p&gt;Wind turbines line the green hills beyond the ​Nor...",
-      "url": "https://www.theguardian.com/environment/2026/dec/23/wind-turbine-kilbirnie-scotland"
+      "title": "‘It’s an odd feeling to be studied by a wild animal’: life at a remote penguin research station in Antarctica",
+      "summary": "&lt;p&gt;Close encounters, a chick’s first cry and heartbreaking loss, one researcher describes the highs and lows of monitoring emperor and Adélie colonies on Petrel Island as Christmas approaches&lt;/p&gt;&lt;p&gt;When...",
+      "url": "https://www.theguardian.com/environment/2026/dec/24/remote-penguin-research-station-antarctica-petrel-island"
     },
     {
       "id": "Inside Climate News-0",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "24 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Hurricanes in Hawai‘i Trigger First Payouts From Novel Coral Reef Insurance",
+      "summary": "Five days after Hurricane Lala unleashed torrential rains and fierce winds across Hawai‘i in August, triggering catastrophic flooding and mass power outages across the state, Julia Rose snorkeled offshore Hawai‘i Island ...",
+      "url": "https://insideclimatenews.org/news/24122026/hawaii-hurricanes-coral-reef-insurance-payouts/"
+    },
+    {
+      "id": "Inside Climate News-1",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "24 Dec 2026",
+      "readTime": "4 min read",
+      "title": "In North Carolina, Millions in Future Environmental Grants Could Be Redirected to Public Schools",
+      "summary": "A protracted legal dispute over who can receive funding from a historic agreement between the state of North Carolina and Smithfield Foods has tentatively been resolved, releasing more than $11 million in grant money for...",
+      "url": "https://insideclimatenews.org/news/24122026/north-carolina-smithfield-agreement-settlement/"
+    },
+    {
+      "id": "Inside Climate News-2",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -101,7 +123,7 @@
       "url": "https://insideclimatenews.org/news/23122026/a-mining-company-wanted-a-law-passed-its-private-foundation-helped-drum-up-support/"
     },
     {
-      "id": "Inside Climate News-1",
+      "id": "Inside Climate News-3",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -110,28 +132,6 @@
       "title": "The Year in Climate: The Planet Kept Warming. The UN Stalled. Voters Revolted.",
       "summary": "There is a saying, often repeated in climate debates: When you’re in a hole, stop digging. In 2026, the hole got frighteningly deep. The planet crossed a threshold for average temperature that scientists have long warned...",
       "url": "https://insideclimatenews.org/news/23122026/2026-year-in-climate/"
-    },
-    {
-      "id": "Inside Climate News-2",
-      "type": "news",
-      "region": "Global",
-      "source": "Inside Climate News",
-      "date": "23 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Plastic Recycling’s False Promise Swamps Developing Countries With Waste",
-      "summary": "Prisoners of Plastic: Third in a series about the health and environmental harms of open burning of plastic in low-resource countries like Guatemala. This story was supported by the Pulitzer Center. JALAPA, Guatemala—Nés...",
-      "url": "https://insideclimatenews.org/news/23122026/guatemala-plastic-recycling-false-promise/"
-    },
-    {
-      "id": "Inside Climate News-3",
-      "type": "news",
-      "region": "Global",
-      "source": "Inside Climate News",
-      "date": "23 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Making New York City’s Clean Energy Transition Affordable for All",
-      "summary": "New Yorkers pay some of the highest electricity prices in the country. As climate change intensifies cooling needs and winter brings increased demand for heating, many households struggle to afford the energy required to...",
-      "url": "https://insideclimatenews.org/news/23122026/making-new-york-citys-clean-energy-transition-affordable-for-all/"
     },
     {
       "id": "paper-0",
@@ -332,10 +332,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "23 Dec 2026",
+      "timestamp": "24 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "Gas plants planned for US data centers could rival Canada’s emissions&#xA;https://grist.org/business/gas-plants-planned-for-us-data-centers-could-rival-canadas-emissions/...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n5edfo5itj2i"
+      "excerpt": "we do not need to do a volunteer clean tech absolution narrative for the data centre industry. They are big boys and they should be held accountable and responsible for their damage. We already know what they COULD do. T...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n5g63cg2nn2l"
     },
     {
       "id": "voice-Ketan Joshi-1",
@@ -344,10 +344,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "23 Dec 2026",
+      "timestamp": "24 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "FERC approves natural gas pipeline set to power Oracle&#39;s 2.5GW Project Jupiter data center in New Mexico&#xA;https://www.datacenterdynamics.com/en/news/ferc-approves-natural-gas-pipeline-set-to-power-oracles-25gw-pro...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n5e55fq3u42l"
+      "excerpt": "&#34;The Environmental Integrity Project says that if all 130 of the plants above are built, they could emit more planet-warming pollution each year than Canada did in 2024. They’ll also spew lots of pollutants that cont...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n5fwauftue2e"
     }
   ]
 }
