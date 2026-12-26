@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T06:56:59.902Z",
+  "updatedAt": "2026-12-26T06:46:08.881Z",
   "news": [
     {
       "id": "Carbon Brief-0",
@@ -94,6 +94,17 @@
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
+      "date": "25 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Rare Earths Versus Reindeer",
+      "summary": "The throaty grunts and clicking hooves of hundreds of reindeer mingled with the voices of humans herding them in the Northern Sámi language. Powerful males with stately antlers walked in front of a few dozen members of t...",
+      "url": "https://insideclimatenews.org/news/25122026/rare-earths-versus-reindeer/"
+    },
+    {
+      "id": "Inside Climate News-1",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
       "date": "24 Dec 2026",
       "readTime": "4 min read",
       "title": "Hurricanes in Hawai‘i Trigger First Payouts From Novel Coral Reef Insurance",
@@ -101,7 +112,7 @@
       "url": "https://insideclimatenews.org/news/24122026/hawaii-hurricanes-coral-reef-insurance-payouts/"
     },
     {
-      "id": "Inside Climate News-1",
+      "id": "Inside Climate News-2",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -112,7 +123,7 @@
       "url": "https://insideclimatenews.org/news/24122026/north-carolina-smithfield-agreement-settlement/"
     },
     {
-      "id": "Inside Climate News-2",
+      "id": "Inside Climate News-3",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -121,17 +132,6 @@
       "title": "A Mining Company Wanted a Law Passed. Its Private Foundation Helped Drum Up Support.",
       "summary": "This story is a partnership between Inside Climate News and the Billings Gazette. A mining firm’s private foundation in Montana pushed tirelessly this year to generate local support for the Crow Revenue Act, a federal la...",
       "url": "https://insideclimatenews.org/news/23122026/a-mining-company-wanted-a-law-passed-its-private-foundation-helped-drum-up-support/"
-    },
-    {
-      "id": "Inside Climate News-3",
-      "type": "news",
-      "region": "Global",
-      "source": "Inside Climate News",
-      "date": "23 Dec 2026",
-      "readTime": "4 min read",
-      "title": "The Year in Climate: The Planet Kept Warming. The UN Stalled. Voters Revolted.",
-      "summary": "There is a saying, often repeated in climate debates: When you’re in a hole, stop digging. In 2026, the hole got frighteningly deep. The planet crossed a threshold for average temperature that scientists have long warned...",
-      "url": "https://insideclimatenews.org/news/23122026/2026-year-in-climate/"
     },
     {
       "id": "paper-0",
@@ -332,10 +332,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "24 Dec 2026",
+      "timestamp": "25 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "we do not need to do a volunteer clean tech absolution narrative for the data centre industry. They are big boys and they should be held accountable and responsible for their damage. We already know what they COULD do. T...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n5g63cg2nn2l"
+      "excerpt": "The effective altruist focus on data centre infrasound is nut-picking - communities largely don&#39;t raise this as a concern. But there is a deep history behind this claim that I lived directly, that I wrote about a few...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n5jistjjks2t"
     },
     {
       "id": "voice-Ketan Joshi-1",
@@ -346,8 +346,8 @@
       "avatar": "KJ",
       "timestamp": "24 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "&#34;The Environmental Integrity Project says that if all 130 of the plants above are built, they could emit more planet-warming pollution each year than Canada did in 2024. They’ll also spew lots of pollutants that cont...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n5fwauftue2e"
+      "excerpt": "we do not need to do a volunteer clean tech absolution narrative for the data centre industry. They are big boys and they should be held accountable and responsible for their damage. We already know what they COULD do. T...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n5g63cg2nn2l"
     }
   ]
 }
