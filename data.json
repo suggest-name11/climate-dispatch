@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:46:08.881Z",
+  "updatedAt": "2026-12-27T06:47:08.173Z",
   "news": [
     {
       "id": "Carbon Brief-0",
@@ -50,47 +50,69 @@
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "24 Dec 2026",
+      "date": "26 Dec 2026",
       "readTime": "4 min read",
-      "title": "Charity plans to restore Devon rainforest ‘where wildlife doesn’t just survive but thrives’",
-      "summary": "&lt;p&gt;Devon Wildlife Trust given first option to buy 50-hectare Muxworthy site in Exmoor national park, where it proposes to plant 39,000 trees&lt;/p&gt;&lt;p&gt;A wooded ravine in Exmoor national park could become a ...",
-      "url": "https://www.theguardian.com/environment/2026/dec/24/devon-plans-for-39000-trees-to-restore-rainforest"
+      "title": "One day in burning Britain: inside the wildfire crisis that took hold this summer",
+      "summary": "&lt;p&gt;In one 24-hour period in August, multiple wildfires raged across the UK – and when the call came in about an inferno in Stourbridge, there was only a single engine available. How can we adapt to this new normal?...",
+      "url": "https://www.theguardian.com/world/2026/dec/26/wildfires-britain-new-normal"
     },
     {
       "id": "The Guardian UK-1",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "24 Dec 2026",
+      "date": "26 Dec 2026",
       "readTime": "4 min read",
-      "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
-      "summary": "&lt;p&gt;Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costs&lt;/p&gt;&lt;p&gt;Sending &lt;a href=\"https://www.theguardian.com/us-news/datacente...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms"
+      "title": "Year in wildlife – in pictures",
+      "summary": "&lt;p&gt;We look back over the year’s wildlife photographs, and hand out some much-deserved gongs to brilliant and beautiful creatures around the world&lt;/p&gt; &lt;a href=\"https://www.theguardian.com/environment/galler...",
+      "url": "https://www.theguardian.com/environment/gallery/2026/dec/26/year-in-wildlife-in-pictures"
     },
     {
       "id": "The Guardian UK-2",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "24 Dec 2026",
+      "date": "26 Dec 2026",
       "readTime": "4 min read",
-      "title": "Curb chemicals linked to infertility, cancer and brain damage, UN urges",
-      "summary": "&lt;p&gt;Endocrine-disrupting chemicals are having disastrous impact on human health, says UN environment chief&lt;/p&gt;&lt;p&gt;The UN environment chief has called for urgent action to curb the production of chemicals ...",
-      "url": "https://www.theguardian.com/business/2026/dec/24/endocrine-disrupting-chemicals-infertility-cancer-brain-damage-children-un-report"
+      "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
+      "summary": "&lt;p&gt;Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lacking&lt;/p&gt;&lt;p&gt;One of the strongest El Niño events ever recorded has already brought...",
+      "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis"
     },
     {
       "id": "The Guardian UK-3",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "24 Dec 2026",
+      "date": "26 Dec 2026",
       "readTime": "4 min read",
-      "title": "‘It’s an odd feeling to be studied by a wild animal’: life at a remote penguin research station in Antarctica",
-      "summary": "&lt;p&gt;Close encounters, a chick’s first cry and heartbreaking loss, one researcher describes the highs and lows of monitoring emperor and Adélie colonies on Petrel Island as Christmas approaches&lt;/p&gt;&lt;p&gt;When...",
-      "url": "https://www.theguardian.com/environment/2026/dec/24/remote-penguin-research-station-antarctica-petrel-island"
+      "title": "Country diary: Here’s a local speciality – Christmas pudding in rock form | Nic Wilson",
+      "summary": "&lt;p&gt;&lt;strong&gt;Standon, Hertfordshire: &lt;/strong&gt;Puddingstone has a 55 million-year recipe and may have been considered sacred in pre-Christian times. And this village has a fine example on display&lt;/p&gt;...",
+      "url": "https://www.theguardian.com/environment/2026/dec/26/country-diary-heres-a-local-speciality-christmas-pudding-in-rock-form"
     },
     {
       "id": "Inside Climate News-0",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "26 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Florida Is at War with Mosquitoes. Beekeepers Are Worried.",
+      "summary": "A helicopter buzzed over Kayla Mabesoone’s house in the coastal community of Hudson in west central Florida, spraying a fine mist of pesticides over her acre of land and flying just over her backyard beehive.&#160; Honey...",
+      "url": "https://insideclimatenews.org/news/26122026/florida-dengue-fever-control-efforts-affecting-honeybees/"
+    },
+    {
+      "id": "Inside Climate News-1",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "26 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Local Leaders Are Cheering Chesapeake Pollution Grades. Scientists Say It’s Not So Simple",
+      "summary": "Virginia Gov. Abigail Spanberger’s recent election as chair of the Chesapeake Bay Program’s executive council has prompted fresh questions about whether the program’s governance, policies and progress indicators are adeq...",
+      "url": "https://insideclimatenews.org/news/26122026/local-leaders-are-cheering-chesapeake-pollution-grades-scientists-say-its-not-so-simple/"
+    },
+    {
+      "id": "Inside Climate News-2",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -101,7 +123,7 @@
       "url": "https://insideclimatenews.org/news/25122026/rare-earths-versus-reindeer/"
     },
     {
-      "id": "Inside Climate News-1",
+      "id": "Inside Climate News-3",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -110,28 +132,6 @@
       "title": "Hurricanes in Hawai‘i Trigger First Payouts From Novel Coral Reef Insurance",
       "summary": "Five days after Hurricane Lala unleashed torrential rains and fierce winds across Hawai‘i in August, triggering catastrophic flooding and mass power outages across the state, Julia Rose snorkeled offshore Hawai‘i Island ...",
       "url": "https://insideclimatenews.org/news/24122026/hawaii-hurricanes-coral-reef-insurance-payouts/"
-    },
-    {
-      "id": "Inside Climate News-2",
-      "type": "news",
-      "region": "Global",
-      "source": "Inside Climate News",
-      "date": "24 Dec 2026",
-      "readTime": "4 min read",
-      "title": "In North Carolina, Millions in Future Environmental Grants Could Be Redirected to Public Schools",
-      "summary": "A protracted legal dispute over who can receive funding from a historic agreement between the state of North Carolina and Smithfield Foods has tentatively been resolved, releasing more than $11 million in grant money for...",
-      "url": "https://insideclimatenews.org/news/24122026/north-carolina-smithfield-agreement-settlement/"
-    },
-    {
-      "id": "Inside Climate News-3",
-      "type": "news",
-      "region": "Global",
-      "source": "Inside Climate News",
-      "date": "23 Dec 2026",
-      "readTime": "4 min read",
-      "title": "A Mining Company Wanted a Law Passed. Its Private Foundation Helped Drum Up Support.",
-      "summary": "This story is a partnership between Inside Climate News and the Billings Gazette. A mining firm’s private foundation in Montana pushed tirelessly this year to generate local support for the Crow Revenue Act, a federal la...",
-      "url": "https://insideclimatenews.org/news/23122026/a-mining-company-wanted-a-law-passed-its-private-foundation-helped-drum-up-support/"
     },
     {
       "id": "paper-0",
@@ -332,10 +332,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "25 Dec 2026",
+      "timestamp": "26 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "The effective altruist focus on data centre infrasound is nut-picking - communities largely don&#39;t raise this as a concern. But there is a deep history behind this claim that I lived directly, that I wrote about a few...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n5jistjjks2t"
+      "excerpt": "Two things about this website&#xA;&#xA;- Remember when pre-vibe coded data viz was clear, purposeful and not stressfully over-designed? &#xA;&#xA;- How do I make a version of this for Oslo&#xA;&#xA;isithotrightnow.com&#x...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n5m5zzy3u22s"
     },
     {
       "id": "voice-Ketan Joshi-1",
@@ -344,10 +344,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "24 Dec 2026",
+      "timestamp": "25 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "we do not need to do a volunteer clean tech absolution narrative for the data centre industry. They are big boys and they should be held accountable and responsible for their damage. We already know what they COULD do. T...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n5g63cg2nn2l"
+      "excerpt": "The effective altruist focus on data centre infrasound is nut-picking - communities largely don&#39;t raise this as a concern. But there is a deep history behind this claim that I lived directly, that I wrote about a few...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n5jistjjks2t"
     }
   ]
 }
