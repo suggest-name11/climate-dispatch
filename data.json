@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T15:58:22.584Z",
+  "updatedAt": "2026-12-29T14:46:29.232Z",
   "news": [
     {
       "id": "Carbon Brief-0",
@@ -50,6 +50,39 @@
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
+      "date": "29 Dec 2026",
+      "readTime": "4 min read",
+      "title": "How our throwaway society is creating a ‘mounting wave’ of toxic battery waste",
+      "summary": "&lt;p&gt;UN report says the world is struggling to cope with the consequences of an ‘unprecedented boom’ in batteries&lt;/p&gt;&lt;p&gt;Rachel Speakman was filling up her car near her home in Widnes when she saw it. “A m...",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/throwaway-society-mounting-wave-toxic-battery-waste"
+    },
+    {
+      "id": "The Guardian UK-1",
+      "type": "news",
+      "region": "UK",
+      "source": "The Guardian UK",
+      "date": "29 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Ukraine on track to connect most renewable energy in almost five years",
+      "summary": "&lt;p&gt;Country expected to add enough new wind and solar projects to power the equivalent of nearly 2m homes&lt;/p&gt;&lt;p&gt;Ukraine is on track to connect more renewable energy capacity in 2026 than in any year sinc...",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power"
+    },
+    {
+      "id": "The Guardian UK-2",
+      "type": "news",
+      "region": "UK",
+      "source": "The Guardian UK",
+      "date": "29 Dec 2026",
+      "readTime": "4 min read",
+      "title": "It’s been a warm December, and the garden is changed | Nigel Brown",
+      "summary": "&lt;p&gt;&lt;strong&gt;Ynys Môn (Anglesey):&lt;/strong&gt; Primroses and snowdrops are emerging, and I record an unlikely visitor in my moth trap&lt;/p&gt;&lt;p&gt;If you are lucky enough to have a garden, take a close l...",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/country-diary-its-been-a-warm-december-and-the-garden-is-changed"
+    },
+    {
+      "id": "The Guardian UK-3",
+      "type": "news",
+      "region": "UK",
+      "source": "The Guardian UK",
       "date": "28 Dec 2026",
       "readTime": "4 min read",
       "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
@@ -57,40 +90,29 @@
       "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026"
     },
     {
-      "id": "The Guardian UK-1",
-      "type": "news",
-      "region": "UK",
-      "source": "The Guardian UK",
-      "date": "28 Dec 2026",
-      "readTime": "4 min read",
-      "title": "‘Young people bring ideas’: how a UK climate and nature service could help solve Neets crisis",
-      "summary": "&lt;p&gt;Ministers urged to back scheme that would tackle climate crisis and provide jobs that cannot be filled by AI&lt;/p&gt;&lt;p&gt;When Nina Stubbington left school at 16 she feared she would never be able to hold d...",
-      "url": "https://www.theguardian.com/environment/2026/dec/28/campaign-uk-climate-and-nature-service-neets-youth-jobs"
-    },
-    {
-      "id": "The Guardian UK-2",
-      "type": "news",
-      "region": "UK",
-      "source": "The Guardian UK",
-      "date": "28 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Land of fire and drought: how extreme weather affected UK wildlife in 2026",
-      "summary": "&lt;p&gt;Report lays bare devastation of heat and storms in England, Wales and Northern Ireland, but it is not all bad news&lt;/p&gt;&lt;p&gt;It was a year of thrilling sightings in the parks and gardens of the UK, from ...",
-      "url": "https://www.theguardian.com/environment/2026/dec/28/extreme-weather-uk-wildlife-2026-national-trust"
-    },
-    {
-      "id": "The Guardian UK-3",
-      "type": "news",
-      "region": "UK",
-      "source": "The Guardian UK",
-      "date": "27 Dec 2026",
-      "readTime": "4 min read",
-      "title": "‘Turtle doves have become the zeitgeist’: secrets of the rare bird revealed by Kent wildlife volunteers",
-      "summary": "&lt;p&gt;Citizen scientists use satellite tags, leg rings and acoustic monitoring to discover surprising facts about feeding habits of the endangered birds&lt;/p&gt;&lt;p&gt;It is a romantic symbol of true love – and a b...",
-      "url": "https://www.theguardian.com/environment/2026/dec/27/turtle-doves-have-become-the-zeitgeist-secrets-of-the-rare-bird-revealed-by-kent-wildlife-volunteers"
-    },
-    {
       "id": "Inside Climate News-0",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "29 Dec 2026",
+      "readTime": "4 min read",
+      "title": "How Many Sloths Are Left in the Wild? No One Knows—But Countries Export Them Anyway",
+      "summary": "Captive: Thirteenth in a series about the wildlife trade. IMBOTERO, Guyana—Rebecca Cliffe panned her spotlight through the dark, illuminating a few feet of vegetation in a forest that stretched hundreds of miles. The sma...",
+      "url": "https://insideclimatenews.org/news/29122026/wild-sloth-populations-collapse-unknown/"
+    },
+    {
+      "id": "Inside Climate News-1",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "29 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Vacancies Mount in Police Force Charged With Protecting New York City’s Drinking Water",
+      "summary": "Much of New York City’s drinking water is unfiltered, thanks to a system that relies on protecting the lakes, reservoirs and watersheds where it originates. That responsibility falls in part to the New York City Departme...",
+      "url": "https://insideclimatenews.org/news/29122026/new-york-city-environmental-protection-police-understaffed/"
+    },
+    {
+      "id": "Inside Climate News-2",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -101,7 +123,7 @@
       "url": "https://insideclimatenews.org/news/28122026/life-near-americas-deadliest-coal-plant/"
     },
     {
-      "id": "Inside Climate News-1",
+      "id": "Inside Climate News-3",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -110,28 +132,6 @@
       "title": "Immigration Crackdown Undermines a $20 Million Bid to Revive Texas Fishery",
       "summary": "The Resistance, Part 4: Diane Wilson, the renowned Texas environmental activist, wanted to help bring back the local oyster industry with $20 million from the proceeds of her landmark settlement with a giant petrochemica...",
       "url": "https://insideclimatenews.org/news/28122026/immigration-crackdown-undermines-a-20-million-bid-to-revive-texas-fishery/"
-    },
-    {
-      "id": "Inside Climate News-2",
-      "type": "news",
-      "region": "Global",
-      "source": "Inside Climate News",
-      "date": "28 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Rising Groundwater, High Costs Complicate Miami-Dade’s Septic System Overhaul",
-      "summary": "When Miami-Dade County launched its effort to replace septic systems with sewer connections in January 2022, the average cost to residents was about $7,500. Nearly five years later, county officials estimate that connect...",
-      "url": "https://insideclimatenews.org/news/28122026/rising-groundwater-high-costs-complicate-miami-dades-septic-system-overhaul/"
-    },
-    {
-      "id": "Inside Climate News-3",
-      "type": "news",
-      "region": "Global",
-      "source": "Inside Climate News",
-      "date": "27 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Gold Mines Ran Through It: Restoring Montana’s Ninemile Creek",
-      "summary": "MISSOULA, Mont.—The recent history of Montana’s Ninemile Valley is, as with so many other places in the West, one of extraction. In the late 19th century, settlers discovered gold in northwestern Montana, deposited in th...",
-      "url": "https://insideclimatenews.org/news/27122026/montana-ninemile-creek-restoration/"
     },
     {
       "id": "paper-0",
@@ -332,10 +332,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "28 Dec 2026",
+      "timestamp": "29 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "I get the feeling it is a joke (a badly done and pointless one), but also the entire carbon offsetting industry is this absurd but also an industry comprised of thousands of people globally who take it seriously&#xA;&#xA...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n5pii3fljk2e"
+      "excerpt": "A 70sqm site in Norway was meant to be a battery factory; something that helps the energy transition.&#xA;&#xA;It&#39;s going to be a data centre insteaad: &#xA;&#xA;https://www.nrk.no/artikkel/forventa-batterifabrikk-fe...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n5sqfv2xef2y"
     },
     {
       "id": "voice-Ketan Joshi-1",
@@ -344,10 +344,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "27 Dec 2026",
+      "timestamp": "29 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "Unfortunately, a bunch of trope we have debunked are repeated in this article, eg, &#34;AI can save climate if we just do it right&#34;&#xA;&#xA;The reality is simply that chatbots + ML are not what was missing from clim...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n5orwydhec22"
+      "excerpt": "If a data centre funds 10 new wind turbines, but also builds 50 new gas turbines and keeps a grid-connected coal plant open, that is not a climate benefit. &#xA;&#xA;If your mental shortcut is &#34;more clean energy = cl...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n5s4hgh6262y"
     }
   ]
 }
