@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T14:46:29.232Z",
+  "updatedAt": "2026-12-30T13:54:56.302Z",
   "news": [
     {
       "id": "Carbon Brief-0",
@@ -94,6 +94,28 @@
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
+      "date": "30 Dec 2026",
+      "readTime": "4 min read",
+      "title": "The Environmental Consequences of Desalination in Corpus Christi",
+      "summary": "PORT ARANSAS, Texas—The looming dusk calls small crowds and fishermen to Roberts Point Park, the northernmost end of a barrier island that makes a thin ribbon guarding the delicate bay systems and mainland of Texas from ...",
+      "url": "https://insideclimatenews.org/news/30122026/the-environmental-consequences-of-desalination-in-corpus-christi/"
+    },
+    {
+      "id": "Inside Climate News-1",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "30 Dec 2026",
+      "readTime": "4 min read",
+      "title": "How BAAJA Weakens State and Tribal Water Protection Powers",
+      "summary": "The recently passed permitting reform bill includes changes to the Clean Water Act that could weaken states’ and tribes’ authority to modify or deny federally permitted projects and delay the adoption of new water qualit...",
+      "url": "https://insideclimatenews.org/news/30122026/bipartisan-american-affordability-weakens-water-protection/"
+    },
+    {
+      "id": "Inside Climate News-2",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
       "date": "29 Dec 2026",
       "readTime": "4 min read",
       "title": "How Many Sloths Are Left in the Wild? No One Knows—But Countries Export Them Anyway",
@@ -101,7 +123,7 @@
       "url": "https://insideclimatenews.org/news/29122026/wild-sloth-populations-collapse-unknown/"
     },
     {
-      "id": "Inside Climate News-1",
+      "id": "Inside Climate News-3",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -110,28 +132,6 @@
       "title": "Vacancies Mount in Police Force Charged With Protecting New York City’s Drinking Water",
       "summary": "Much of New York City’s drinking water is unfiltered, thanks to a system that relies on protecting the lakes, reservoirs and watersheds where it originates. That responsibility falls in part to the New York City Departme...",
       "url": "https://insideclimatenews.org/news/29122026/new-york-city-environmental-protection-police-understaffed/"
-    },
-    {
-      "id": "Inside Climate News-2",
-      "type": "news",
-      "region": "Global",
-      "source": "Inside Climate News",
-      "date": "28 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Life Near America’s Deadliest Coal Plant",
-      "summary": "Unprotected: Ninth in a series about the Trump administration’s dismantling of environmental safeguards—and the consequences for public health. ST. LOUIS—When 8-year-old Ava Cole woke up the morning of Oct. 28, it felt l...",
-      "url": "https://insideclimatenews.org/news/28122026/life-near-americas-deadliest-coal-plant/"
-    },
-    {
-      "id": "Inside Climate News-3",
-      "type": "news",
-      "region": "Global",
-      "source": "Inside Climate News",
-      "date": "28 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Immigration Crackdown Undermines a $20 Million Bid to Revive Texas Fishery",
-      "summary": "The Resistance, Part 4: Diane Wilson, the renowned Texas environmental activist, wanted to help bring back the local oyster industry with $20 million from the proceeds of her landmark settlement with a giant petrochemica...",
-      "url": "https://insideclimatenews.org/news/28122026/immigration-crackdown-undermines-a-20-million-bid-to-revive-texas-fishery/"
     },
     {
       "id": "paper-0",
