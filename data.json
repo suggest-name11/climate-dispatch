@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T13:54:56.302Z",
+  "updatedAt": "2026-12-31T14:08:44.594Z",
   "news": [
     {
       "id": "Carbon Brief-0",
@@ -50,6 +50,39 @@
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
+      "date": "31 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea",
+      "summary": "&lt;p&gt;Incidences of jamming and spoofing are increasingly impeding research in the Baltic, including into chemical munitions dumped during the second world war&lt;/p&gt;&lt;p&gt;The Oceania is swaying gently on the Ba...",
+      "url": "https://www.theguardian.com/environment/2026/dec/31/russia-scientists-baltic-sea-chemical-munitions-gps-interference"
+    },
+    {
+      "id": "The Guardian UK-1",
+      "type": "news",
+      "region": "UK",
+      "source": "The Guardian UK",
+      "date": "31 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Wildcats breed in English countryside for first time in more than a century",
+      "summary": "&lt;p&gt;Kittens spotted in woods in Forest of Selwood in Somerset after landowners released 36 native animals into the wild&lt;/p&gt;&lt;p&gt;Wildcats have bred freely in the English countryside for the first time since...",
+      "url": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century"
+    },
+    {
+      "id": "The Guardian UK-2",
+      "type": "news",
+      "region": "UK",
+      "source": "The Guardian UK",
+      "date": "31 Dec 2026",
+      "readTime": "4 min read",
+      "title": "Country diary: Every time I come home, the slate heaps are a little bit smaller | Eben Muse",
+      "summary": "&lt;p&gt;&lt;strong&gt;Dyffryn Nantlle, Gwynedd:&lt;/strong&gt; The tips are part of our history and our landscape, but the slate is in demand&lt;/p&gt;&lt;p&gt;Mountains, to most, are timeless, unchanging. But where I g...",
+      "url": "https://www.theguardian.com/environment/2026/dec/31/country-diary-every-time-i-come-home-the-slate-heaps-are-a-little-bit-smaller"
+    },
+    {
+      "id": "The Guardian UK-3",
+      "type": "news",
+      "region": "UK",
+      "source": "The Guardian UK",
       "date": "29 Dec 2026",
       "readTime": "4 min read",
       "title": "How our throwaway society is creating a ‘mounting wave’ of toxic battery waste",
@@ -57,40 +90,18 @@
       "url": "https://www.theguardian.com/environment/2026/dec/29/throwaway-society-mounting-wave-toxic-battery-waste"
     },
     {
-      "id": "The Guardian UK-1",
-      "type": "news",
-      "region": "UK",
-      "source": "The Guardian UK",
-      "date": "29 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Ukraine on track to connect most renewable energy in almost five years",
-      "summary": "&lt;p&gt;Country expected to add enough new wind and solar projects to power the equivalent of nearly 2m homes&lt;/p&gt;&lt;p&gt;Ukraine is on track to connect more renewable energy capacity in 2026 than in any year sinc...",
-      "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power"
-    },
-    {
-      "id": "The Guardian UK-2",
-      "type": "news",
-      "region": "UK",
-      "source": "The Guardian UK",
-      "date": "29 Dec 2026",
-      "readTime": "4 min read",
-      "title": "It’s been a warm December, and the garden is changed | Nigel Brown",
-      "summary": "&lt;p&gt;&lt;strong&gt;Ynys Môn (Anglesey):&lt;/strong&gt; Primroses and snowdrops are emerging, and I record an unlikely visitor in my moth trap&lt;/p&gt;&lt;p&gt;If you are lucky enough to have a garden, take a close l...",
-      "url": "https://www.theguardian.com/environment/2026/dec/29/country-diary-its-been-a-warm-december-and-the-garden-is-changed"
-    },
-    {
-      "id": "The Guardian UK-3",
-      "type": "news",
-      "region": "UK",
-      "source": "The Guardian UK",
-      "date": "28 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
-      "summary": "&lt;p&gt;People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe&lt;/p&gt;&lt;p&gt;After the world’s hottest summer since records began in 1850, ...",
-      "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026"
-    },
-    {
       "id": "Inside Climate News-0",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "31 Dec 2026",
+      "readTime": "4 min read",
+      "title": "The Caviar Industry’s Criminal Underbelly",
+      "summary": "At first, nothing seemed amiss when researchers from Romania’s state environmental protection agency approved permits to catch endangered sturgeons in a bid to aid conservation studies last year. But the permits weren’t ...",
+      "url": "https://insideclimatenews.org/news/31122026/sturgeon-population-threatened-by-illegal-caviar/"
+    },
+    {
+      "id": "Inside Climate News-1",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -101,7 +112,7 @@
       "url": "https://insideclimatenews.org/news/30122026/the-environmental-consequences-of-desalination-in-corpus-christi/"
     },
     {
-      "id": "Inside Climate News-1",
+      "id": "Inside Climate News-2",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -112,7 +123,7 @@
       "url": "https://insideclimatenews.org/news/30122026/bipartisan-american-affordability-weakens-water-protection/"
     },
     {
-      "id": "Inside Climate News-2",
+      "id": "Inside Climate News-3",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -123,18 +134,24 @@
       "url": "https://insideclimatenews.org/news/29122026/wild-sloth-populations-collapse-unknown/"
     },
     {
-      "id": "Inside Climate News-3",
-      "type": "news",
+      "id": "paper-0",
+      "type": "paper",
       "region": "Global",
-      "source": "Inside Climate News",
-      "date": "29 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Vacancies Mount in Police Force Charged With Protecting New York City’s Drinking Water",
-      "summary": "Much of New York City’s drinking water is unfiltered, thanks to a system that relies on protecting the lakes, reservoirs and watersheds where it originates. That responsibility falls in part to the New York City Departme...",
-      "url": "https://insideclimatenews.org/news/29122026/new-york-city-environmental-protection-police-understaffed/"
+      "source": "Revista Şcolii Doctorale de Urbanism",
+      "journal": "Revista Şcolii Doctorale de Urbanism",
+      "date": "2027-12-31",
+      "readTime": "Paper + Summary",
+      "title": "Rezilienţa infrastructurilor edilitare/ Resilience of Urban Utilities Infrastructure",
+      "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
+      "url": "https://doi.org/10.54508/rsdu.2027.02",
+      "aiSummary": {
+        "keyFinding": "Published in Revista Şcolii Doctorale de Urbanism (2027-12-31). Open the full DOI link to inspect datasets and methodology.",
+        "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
+        "confidence": "Indexed via OpenAlex · 0 citations"
+      }
     },
     {
-      "id": "paper-0",
+      "id": "paper-1",
       "type": "paper",
       "region": "Global",
       "source": "Journal of Water and Climate Change",
@@ -151,7 +168,7 @@
       }
     },
     {
-      "id": "paper-1",
+      "id": "paper-2",
       "type": "paper",
       "region": "Global",
       "source": "Zenodo (CERN European Organization for Nuclear Research)",
@@ -168,7 +185,7 @@
       }
     },
     {
-      "id": "paper-2",
+      "id": "paper-3",
       "type": "paper",
       "region": "Global",
       "source": "Zenodo (CERN European Organization for Nuclear Research)",
@@ -180,23 +197,6 @@
       "url": "https://doi.org/10.5281/zenodo.21234800",
       "aiSummary": {
         "keyFinding": "Published in Zenodo (CERN European Organization for Nuclear Research) (2027-12-01). Open the full DOI link to inspect datasets and methodology.",
-        "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
-        "confidence": "Indexed via OpenAlex · 0 citations"
-      }
-    },
-    {
-      "id": "paper-3",
-      "type": "paper",
-      "region": "Global",
-      "source": "UniSC Research Bank (University of the Sunshine Coast)",
-      "journal": "UniSC Research Bank (University of the Sunshine Coast)",
-      "date": "2027-11-23",
-      "readTime": "Paper + Summary",
-      "title": "New Methodologies in Measuring Carbon Flux and Wetland Resilience to Climate Change – Implications for Blue Carbon Sequestration in Restoring Wetlands and the Impact of Sea Level Rise",
-      "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
-      "url": "https://doi.org/10.25907/01142",
-      "aiSummary": {
-        "keyFinding": "Published in UniSC Research Bank (University of the Sunshine Coast) (2027-11-23). Open the full DOI link to inspect datasets and methodology.",
         "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
         "confidence": "Indexed via OpenAlex · 0 citations"
       }
@@ -308,10 +308,10 @@
       "platform": "Substack",
       "region": "Global",
       "avatar": "KH",
-      "timestamp": "16 Dec 2026",
-      "title": "Fun and not-so-fun climate facts",
-      "excerpt": "18 things you might not know about climate change, from everyday impacts to unexpected solutions...",
-      "url": "https://www.talkingclimate.ca/p/fun-and-not-so-fun-climate-facts"
+      "timestamp": "30 Dec 2026",
+      "title": "Have we reached peak emissions?",
+      "excerpt": "Reasons for hope, nature&#8217;s changing colours, and a New Year&#8217;s resolution worth keeping...",
+      "url": "https://www.talkingclimate.ca/p/have-we-reached-peak-emissions"
     },
     {
       "id": "voice-Katharine Hayhoe-1",
@@ -321,9 +321,9 @@
       "region": "Global",
       "avatar": "KH",
       "timestamp": "16 Dec 2026",
-      "title": "Live with Katharine Hayhoe & Sammy Roth",
-      "excerpt": "A recording from Katharine Hayhoe's live video...",
-      "url": "https://www.talkingclimate.ca/p/live-with-katharine-hayhoe-and-sammy"
+      "title": "Fun and not-so-fun climate facts",
+      "excerpt": "18 things you might not know about climate change, from everyday impacts to unexpected solutions...",
+      "url": "https://www.talkingclimate.ca/p/fun-and-not-so-fun-climate-facts"
     },
     {
       "id": "voice-Ketan Joshi-0",
@@ -332,10 +332,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "29 Dec 2026",
+      "timestamp": "31 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "A 70sqm site in Norway was meant to be a battery factory; something that helps the energy transition.&#xA;&#xA;It&#39;s going to be a data centre insteaad: &#xA;&#xA;https://www.nrk.no/artikkel/forventa-batterifabrikk-fe...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n5sqfv2xef2y"
+      "excerpt": "- Cause a massive increase in emissions&#xA;- Do something to make that increase *slightly less* high&#xA;- Claim that as &#34;reducing emissions&#34;&#xA;&#xA;https://www.dtnext.in/edit/how-hyperscalers-could-help-cut-m...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n5xtxy34je2c"
     },
     {
       "id": "voice-Ketan Joshi-1",
@@ -344,10 +344,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "29 Dec 2026",
+      "timestamp": "31 Dec 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "If a data centre funds 10 new wind turbines, but also builds 50 new gas turbines and keeps a grid-connected coal plant open, that is not a climate benefit. &#xA;&#xA;If your mental shortcut is &#34;more clean energy = cl...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n5s4hgh6262y"
+      "excerpt": "&#34;The Privy Council document lists around 15.5 gigawatts of new gas capacity planned for data centres in Canada, “effectively undoing the past 15 years of emissions reductions in Canada,” according to climate analyst ...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n5wxud5xzk27"
     }
   ]
 }
