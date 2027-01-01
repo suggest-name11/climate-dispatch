@@ -1,8 +1,19 @@
 {
-  "updatedAt": "2026-12-31T14:08:44.594Z",
+  "updatedAt": "2027-01-01T14:45:05.934Z",
   "news": [
     {
       "id": "Carbon Brief-0",
+      "type": "news",
+      "region": "Global",
+      "source": "Carbon Brief",
+      "date": "01 Jan 2027",
+      "readTime": "4 min read",
+      "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+      "summary": "UK electricity demand rose for the third year in a row in 2026, after electric vehicle (EV) use surged, data&#8230;\nThe post Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026 appeared fir...",
+      "url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026"
+    },
+    {
+      "id": "Carbon Brief-1",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -13,7 +24,7 @@
       "url": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests"
     },
     {
-      "id": "Carbon Brief-1",
+      "id": "Carbon Brief-2",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -24,7 +35,7 @@
       "url": "https://www.carbonbrief.org/revealed-uk-falls-170m-short-of-forest-finance-pledge-after-claiming-it-was-exceeded"
     },
     {
-      "id": "Carbon Brief-2",
+      "id": "Carbon Brief-3",
       "type": "news",
       "region": "Global",
       "source": "Carbon Brief",
@@ -35,62 +46,62 @@
       "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature"
     },
     {
-      "id": "Carbon Brief-3",
-      "type": "news",
-      "region": "Global",
-      "source": "Carbon Brief",
-      "date": "16 Dec 2026",
-      "readTime": "4 min read",
-      "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
-      "summary": "The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including&#8230;\nThe post Climate change will drive ‘catastrophic’ mass coral bleaching over next six...",
-      "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months"
-    },
-    {
       "id": "The Guardian UK-0",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "31 Dec 2026",
+      "date": "01 Jan 2027",
       "readTime": "4 min read",
-      "title": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea",
-      "summary": "&lt;p&gt;Incidences of jamming and spoofing are increasingly impeding research in the Baltic, including into chemical munitions dumped during the second world war&lt;/p&gt;&lt;p&gt;The Oceania is swaying gently on the Ba...",
-      "url": "https://www.theguardian.com/environment/2026/dec/31/russia-scientists-baltic-sea-chemical-munitions-gps-interference"
+      "title": "Could we fix the climate crisis by 2050? This is what it would take",
+      "summary": "&lt;p&gt;Humanity could turn things around and temperatures could start falling by 2050. But what would that involve, and how could we get there? &lt;strong&gt;Ajit Niranjan&lt;/strong&gt; spoke to experts to find out&lt...",
+      "url": "https://www.theguardian.com/environment/2027/jan/01/could-we-fix-the-climate-crisis-by-2050-what-it-would-take"
     },
     {
       "id": "The Guardian UK-1",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "31 Dec 2026",
+      "date": "01 Jan 2027",
       "readTime": "4 min read",
-      "title": "Wildcats breed in English countryside for first time in more than a century",
-      "summary": "&lt;p&gt;Kittens spotted in woods in Forest of Selwood in Somerset after landowners released 36 native animals into the wild&lt;/p&gt;&lt;p&gt;Wildcats have bred freely in the English countryside for the first time since...",
-      "url": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century"
+      "title": "Nuclear plant could be built in south Wales without UK government signoff",
+      "summary": "&lt;p&gt;Untested area of devolved planning laws in Wales means plans for ‘micro’ plant are under way despite safety concerns&lt;/p&gt;&lt;p&gt;A “micro” nuclear energy plant could be built in south Wales without UK gove...",
+      "url": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff"
     },
     {
       "id": "The Guardian UK-2",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "31 Dec 2026",
+      "date": "01 Jan 2027",
       "readTime": "4 min read",
-      "title": "Country diary: Every time I come home, the slate heaps are a little bit smaller | Eben Muse",
-      "summary": "&lt;p&gt;&lt;strong&gt;Dyffryn Nantlle, Gwynedd:&lt;/strong&gt; The tips are part of our history and our landscape, but the slate is in demand&lt;/p&gt;&lt;p&gt;Mountains, to most, are timeless, unchanging. But where I g...",
-      "url": "https://www.theguardian.com/environment/2026/dec/31/country-diary-every-time-i-come-home-the-slate-heaps-are-a-little-bit-smaller"
+      "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
+      "summary": "&lt;p&gt;Green levies will initially cover aluminium, cement, fertiliser, hydrogen, iron and steel&lt;/p&gt;&lt;p&gt;High-carbon goods imported into the UK are to face financial penalties for the first time, based on the...",
+      "url": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports"
     },
     {
       "id": "The Guardian UK-3",
       "type": "news",
       "region": "UK",
       "source": "The Guardian UK",
-      "date": "29 Dec 2026",
+      "date": "01 Jan 2027",
       "readTime": "4 min read",
-      "title": "How our throwaway society is creating a ‘mounting wave’ of toxic battery waste",
-      "summary": "&lt;p&gt;UN report says the world is struggling to cope with the consequences of an ‘unprecedented boom’ in batteries&lt;/p&gt;&lt;p&gt;Rachel Speakman was filling up her car near her home in Widnes when she saw it. “A m...",
-      "url": "https://www.theguardian.com/environment/2026/dec/29/throwaway-society-mounting-wave-toxic-battery-waste"
+      "title": "EVs cause electricity use in Great Britain to climb for third year in a row",
+      "summary": "&lt;p&gt;Growing appetite for AI and air conditioning also behind rising power consumption, says Carbon Brief&lt;/p&gt;&lt;p&gt;Decades of falling electricity use have come to an end in Great Britain after the growing po...",
+      "url": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning"
     },
     {
       "id": "Inside Climate News-0",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
+      "date": "01 Jan 2027",
+      "readTime": "4 min read",
+      "title": "House Democrats Map Out Bipartisan Climate Agenda for 2027",
+      "summary": "Although Democrats will take control of Congress in January with commanding majorities—in the House, their largest in 30 years—climate action leaders in the Capitol are largely setting their sights on environmental legis...",
+      "url": "https://insideclimatenews.org/news/01012027/house-democrats-2027-bipartisan-climate-agenda/"
+    },
+    {
+      "id": "Inside Climate News-1",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -101,7 +112,7 @@
       "url": "https://insideclimatenews.org/news/31122026/sturgeon-population-threatened-by-illegal-caviar/"
     },
     {
-      "id": "Inside Climate News-1",
+      "id": "Inside Climate News-2",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -112,7 +123,7 @@
       "url": "https://insideclimatenews.org/news/30122026/the-environmental-consequences-of-desalination-in-corpus-christi/"
     },
     {
-      "id": "Inside Climate News-2",
+      "id": "Inside Climate News-3",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -121,17 +132,6 @@
       "title": "How BAAJA Weakens State and Tribal Water Protection Powers",
       "summary": "The recently passed permitting reform bill includes changes to the Clean Water Act that could weaken states’ and tribes’ authority to modify or deny federally permitted projects and delay the adoption of new water qualit...",
       "url": "https://insideclimatenews.org/news/30122026/bipartisan-american-affordability-weakens-water-protection/"
-    },
-    {
-      "id": "Inside Climate News-3",
-      "type": "news",
-      "region": "Global",
-      "source": "Inside Climate News",
-      "date": "29 Dec 2026",
-      "readTime": "4 min read",
-      "title": "How Many Sloths Are Left in the Wild? No One Knows—But Countries Export Them Anyway",
-      "summary": "Captive: Thirteenth in a series about the wildlife trade. IMBOTERO, Guyana—Rebecca Cliffe panned her spotlight through the dark, illuminating a few feet of vegetation in a forest that stretched hundreds of miles. The sma...",
-      "url": "https://insideclimatenews.org/news/29122026/wild-sloth-populations-collapse-unknown/"
     },
     {
       "id": "paper-0",
@@ -154,23 +154,6 @@
       "id": "paper-1",
       "type": "paper",
       "region": "Global",
-      "source": "Journal of Water and Climate Change",
-      "journal": "Journal of Water and Climate Change",
-      "date": "2027-12-21",
-      "readTime": "Paper + Summary",
-      "title": "Leveraging machine learning for enhanced crop production predictions amidst climate change in Quebec",
-      "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
-      "url": "https://doi.org/10.2166/wcc.2026.310",
-      "aiSummary": {
-        "keyFinding": "Published in Journal of Water and Climate Change (2027-12-21). Open the full DOI link to inspect datasets and methodology.",
-        "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
-        "confidence": "Indexed via OpenAlex · 0 citations"
-      }
-    },
-    {
-      "id": "paper-2",
-      "type": "paper",
-      "region": "Global",
       "source": "Zenodo (CERN European Organization for Nuclear Research)",
       "journal": "Zenodo (CERN European Organization for Nuclear Research)",
       "date": "2027-12-08",
@@ -185,7 +168,7 @@
       }
     },
     {
-      "id": "paper-3",
+      "id": "paper-2",
       "type": "paper",
       "region": "Global",
       "source": "Zenodo (CERN European Organization for Nuclear Research)",
@@ -197,6 +180,23 @@
       "url": "https://doi.org/10.5281/zenodo.21234800",
       "aiSummary": {
         "keyFinding": "Published in Zenodo (CERN European Organization for Nuclear Research) (2027-12-01). Open the full DOI link to inspect datasets and methodology.",
+        "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
+        "confidence": "Indexed via OpenAlex · 0 citations"
+      }
+    },
+    {
+      "id": "paper-3",
+      "type": "paper",
+      "region": "Global",
+      "source": "UniSC Research Bank (University of the Sunshine Coast)",
+      "journal": "UniSC Research Bank (University of the Sunshine Coast)",
+      "date": "2027-11-23",
+      "readTime": "Paper + Summary",
+      "title": "New Methodologies in Measuring Carbon Flux and Wetland Resilience to Climate Change – Implications for Blue Carbon Sequestration in Restoring Wetlands and the Impact of Sea Level Rise",
+      "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
+      "url": "https://doi.org/10.25907/01142",
+      "aiSummary": {
+        "keyFinding": "Published in UniSC Research Bank (University of the Sunshine Coast) (2027-11-23). Open the full DOI link to inspect datasets and methodology.",
         "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
         "confidence": "Indexed via OpenAlex · 0 citations"
       }
@@ -332,10 +332,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "31 Dec 2026",
+      "timestamp": "01 Jan 2027",
       "title": "Ketan Joshi update",
-      "excerpt": "- Cause a massive increase in emissions&#xA;- Do something to make that increase *slightly less* high&#xA;- Claim that as &#34;reducing emissions&#34;&#xA;&#xA;https://www.dtnext.in/edit/how-hyperscalers-could-help-cut-m...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n5xtxy34je2c"
+      "excerpt": "nnnnnnnnnnnnnnnnnoooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo&#xA;&#xA;https://www.ctvnews.ca/climate-and-environment/article/could-fossil-fuel-power-be-a-sustain...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n62eh25ihr27"
     },
     {
       "id": "voice-Ketan Joshi-1",
@@ -344,10 +344,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "31 Dec 2026",
+      "timestamp": "01 Jan 2027",
       "title": "Ketan Joshi update",
-      "excerpt": "&#34;The Privy Council document lists around 15.5 gigawatts of new gas capacity planned for data centres in Canada, “effectively undoing the past 15 years of emissions reductions in Canada,” according to climate analyst ...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n5wxud5xzk27"
+      "excerpt": "This is fascinating bc it has the standard AI slop alarm bells&#xA;&#xA;- Weird unnatural human sounds&#xA;- Too good to be true&#xA;- Drone shows don&#39;t have flat colours&#xA;&#xA;But, it also comes from a real news ...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n5zvuv42cc2f"
     }
   ]
 }
