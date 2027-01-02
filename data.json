@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T14:45:05.934Z",
+  "updatedAt": "2027-01-02T13:19:13.585Z",
   "news": [
     {
       "id": "Carbon Brief-0",
@@ -94,6 +94,17 @@
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
+      "date": "02 Jan 2027",
+      "readTime": "4 min read",
+      "title": "Can Plant-Based Meat Make a Comeback?",
+      "summary": "When the plant-based meat company Beyond Meat first went public in 2019, investors went bonkers, sending shares of the start-up soaring.&#160; But within a few years, it all toppled, in part because of high costs and slu...",
+      "url": "https://insideclimatenews.org/news/02012027/plant-based-meat-comeback/"
+    },
+    {
+      "id": "Inside Climate News-1",
+      "type": "news",
+      "region": "Global",
+      "source": "Inside Climate News",
       "date": "01 Jan 2027",
       "readTime": "4 min read",
       "title": "House Democrats Map Out Bipartisan Climate Agenda for 2027",
@@ -101,7 +112,7 @@
       "url": "https://insideclimatenews.org/news/01012027/house-democrats-2027-bipartisan-climate-agenda/"
     },
     {
-      "id": "Inside Climate News-1",
+      "id": "Inside Climate News-2",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -112,7 +123,7 @@
       "url": "https://insideclimatenews.org/news/31122026/sturgeon-population-threatened-by-illegal-caviar/"
     },
     {
-      "id": "Inside Climate News-2",
+      "id": "Inside Climate News-3",
       "type": "news",
       "region": "Global",
       "source": "Inside Climate News",
@@ -121,85 +132,6 @@
       "title": "The Environmental Consequences of Desalination in Corpus Christi",
       "summary": "PORT ARANSAS, Texas—The looming dusk calls small crowds and fishermen to Roberts Point Park, the northernmost end of a barrier island that makes a thin ribbon guarding the delicate bay systems and mainland of Texas from ...",
       "url": "https://insideclimatenews.org/news/30122026/the-environmental-consequences-of-desalination-in-corpus-christi/"
-    },
-    {
-      "id": "Inside Climate News-3",
-      "type": "news",
-      "region": "Global",
-      "source": "Inside Climate News",
-      "date": "30 Dec 2026",
-      "readTime": "4 min read",
-      "title": "How BAAJA Weakens State and Tribal Water Protection Powers",
-      "summary": "The recently passed permitting reform bill includes changes to the Clean Water Act that could weaken states’ and tribes’ authority to modify or deny federally permitted projects and delay the adoption of new water qualit...",
-      "url": "https://insideclimatenews.org/news/30122026/bipartisan-american-affordability-weakens-water-protection/"
-    },
-    {
-      "id": "paper-0",
-      "type": "paper",
-      "region": "Global",
-      "source": "Revista Şcolii Doctorale de Urbanism",
-      "journal": "Revista Şcolii Doctorale de Urbanism",
-      "date": "2027-12-31",
-      "readTime": "Paper + Summary",
-      "title": "Rezilienţa infrastructurilor edilitare/ Resilience of Urban Utilities Infrastructure",
-      "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
-      "url": "https://doi.org/10.54508/rsdu.2027.02",
-      "aiSummary": {
-        "keyFinding": "Published in Revista Şcolii Doctorale de Urbanism (2027-12-31). Open the full DOI link to inspect datasets and methodology.",
-        "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
-        "confidence": "Indexed via OpenAlex · 0 citations"
-      }
-    },
-    {
-      "id": "paper-1",
-      "type": "paper",
-      "region": "Global",
-      "source": "Zenodo (CERN European Organization for Nuclear Research)",
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "date": "2027-12-08",
-      "readTime": "Paper + Summary",
-      "title": "Nowhere to climb, nowhere to go: climate velocity, summit traps and protection gaps for threatened amphibians",
-      "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
-      "url": "https://doi.org/10.5281/zenodo.24945759",
-      "aiSummary": {
-        "keyFinding": "Published in Zenodo (CERN European Organization for Nuclear Research) (2027-12-08). Open the full DOI link to inspect datasets and methodology.",
-        "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
-        "confidence": "Indexed via OpenAlex · 0 citations"
-      }
-    },
-    {
-      "id": "paper-2",
-      "type": "paper",
-      "region": "Global",
-      "source": "Zenodo (CERN European Organization for Nuclear Research)",
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "date": "2027-12-01",
-      "readTime": "Paper + Summary",
-      "title": "Supplementary material for \"Runoff projection for alpine basin using combined hydrological models: A case study of Datong River Basin on the northeast Tibetan Plateau, China\"",
-      "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
-      "url": "https://doi.org/10.5281/zenodo.21234800",
-      "aiSummary": {
-        "keyFinding": "Published in Zenodo (CERN European Organization for Nuclear Research) (2027-12-01). Open the full DOI link to inspect datasets and methodology.",
-        "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
-        "confidence": "Indexed via OpenAlex · 0 citations"
-      }
-    },
-    {
-      "id": "paper-3",
-      "type": "paper",
-      "region": "Global",
-      "source": "UniSC Research Bank (University of the Sunshine Coast)",
-      "journal": "UniSC Research Bank (University of the Sunshine Coast)",
-      "date": "2027-11-23",
-      "readTime": "Paper + Summary",
-      "title": "New Methodologies in Measuring Carbon Flux and Wetland Resilience to Climate Change – Implications for Blue Carbon Sequestration in Restoring Wetlands and the Impact of Sea Level Rise",
-      "summary": "Newly indexed peer-reviewed climate research paper via OpenAlex.",
-      "url": "https://doi.org/10.25907/01142",
-      "aiSummary": {
-        "keyFinding": "Published in UniSC Research Bank (University of the Sunshine Coast) (2027-11-23). Open the full DOI link to inspect datasets and methodology.",
-        "whyItMatters": "Adds peer-reviewed empirical evidence to current climate modeling and policy assessments.",
-        "confidence": "Indexed via OpenAlex · 0 citations"
-      }
     }
   ],
   "events": [
@@ -332,10 +264,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "01 Jan 2027",
+      "timestamp": "02 Jan 2027",
       "title": "Ketan Joshi update",
-      "excerpt": "nnnnnnnnnnnnnnnnnoooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo&#xA;&#xA;https://www.ctvnews.ca/climate-and-environment/article/could-fossil-fuel-power-be-a-sustain...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n62eh25ihr27"
+      "excerpt": "happy new year...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n64rbm346r2e"
     },
     {
       "id": "voice-Ketan Joshi-1",
@@ -344,10 +276,10 @@
       "platform": "Bluesky",
       "region": "Global",
       "avatar": "KJ",
-      "timestamp": "01 Jan 2027",
+      "timestamp": "08 Apr 2026",
       "title": "Ketan Joshi update",
-      "excerpt": "This is fascinating bc it has the standard AI slop alarm bells&#xA;&#xA;- Weird unnatural human sounds&#xA;- Too good to be true&#xA;- Drone shows don&#39;t have flat colours&#xA;&#xA;But, it also comes from a real news ...",
-      "url": "https://bsky.app/profile/ketanjoshi.co/post/3n5zvuv42cc2f"
+      "excerpt": "The time between fossil fuel crises is just going to keep shrinking, until there&#39;s no discrete single &#34;crisis&#34; - just one unbroken prolonged state of global suffering due to fossil fuel unreliability&#xA;&#xA...",
+      "url": "https://bsky.app/profile/ketanjoshi.co/post/3mixnk4wf3y27"
     }
   ]
 }
